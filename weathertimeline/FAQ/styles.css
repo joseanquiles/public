@@ -308,3 +308,58 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 /* En oscuro, el botón de categoría elegido lleva el texto oscuro (sobre el azul claro) */
 :root[data-theme="dark"] .chip[aria-pressed="true"],
 :root[data-theme="dark"] .chip[aria-pressed="true"] svg { color: #0d1117; }
+
+/* ---------- Respuestas paso a paso ---------- */
+
+/* Pasos numerados con círculos */
+.a-inner ol.steps { list-style: none; padding: 0; margin: 14px 0; counter-reset: step; }
+.a-inner ol.steps > li {
+  position: relative;
+  counter-increment: step;
+  padding: 2px 0 12px 44px;
+  min-height: 32px;
+}
+.a-inner ol.steps > li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0;
+  width: 30px; height: 30px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-weight: 700; font-size: 15px;
+}
+:root[data-theme="dark"] .a-inner ol.steps > li::before { color: #0d1117; }
+/* Línea que une los pasos */
+.a-inner ol.steps > li:not(:last-child)::after {
+  content: "";
+  position: absolute; left: 14px; top: 34px; bottom: 2px;
+  width: 2px; border-radius: 2px;
+  background: var(--accent-soft);
+}
+
+/* Nombre de algo de la app: pestaña, botón, sección, gráfica… */
+.a-inner .ui {
+  font-weight: 600;
+  color: var(--text);
+  background: var(--accent-soft);
+  border-radius: 6px;
+  padding: 0 5px;
+  white-space: nowrap;
+}
+
+/* Lo que solo vale para un sistema: en la web pública, con su etiqueta (la pone app.js); desde la app, solo el suyo */
+.pf {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 0 7px;
+  border-radius: 999px;
+  font-size: 12px; font-weight: 700; line-height: 20px;
+  vertical-align: 1px;
+  color: #fff;
+  background: #6e7b8f;
+}
+.pf-android { background: #3ddc84; color: #0d3b20; }
+.app-ios .only-android, .app-android .only-ios { display: none !important; }
+/* Un paso distinto en cada sistema lleva el mismo número en los dos */
+.a-inner ol.steps > li.only-ios + li.only-android,
+.a-inner ol.steps > li.only-android + li.only-ios { counter-increment: none; }

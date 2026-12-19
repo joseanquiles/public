@@ -2,7 +2,7 @@
 // Parámetros (los pone la app al abrir la página):
 //   ?lang=es|en|fr|de|pt|it|nl|zh-Hans  idioma (si no, el del navegador)
 //   ?theme=light|dark                    claro u oscuro (si no, el del sistema)
-//   ?app=ios|android                     abierta desde la app: sin selector de idioma
+//   ?app=ios|android                     abierta desde la app: sin selector de idioma y solo lo de ese sistema
 // Las preguntas están en data/<idioma>.json; si falta un idioma, se usa el español.
 // Se puede enlazar a una pregunta con #<id> (se abre sola).
 
@@ -16,14 +16,14 @@
 
   // Textos de la página (las preguntas van en data/)
   const UI = {
-    es: { title: "Preguntas frecuentes", subtitle: "Respuestas rápidas sobre la app: de dónde salen los datos, qué significa cada cosa y cómo sacarle partido.", search: "Busca una pregunta", all: "Todas", results: n => n === 1 ? "1 pregunta" : `${n} preguntas`, empty: "No hay preguntas que coincidan. Prueba con otras palabras.", foot: "¿No encuentras lo que buscas? Mira el manual de usuario completo en la ayuda de la app.", error: "No se han podido cargar las preguntas. Comprueba la conexión e inténtalo de nuevo.", clear: "Borrar" },
-    en: { title: "Frequently asked questions", subtitle: "Quick answers about the app: where the data comes from, what everything means and how to make the most of it.", search: "Search for a question", all: "All", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "No questions match. Try other words.", foot: "Can't find what you're looking for? See the full user manual in the app's help.", error: "The questions couldn't be loaded. Check your connection and try again.", clear: "Clear" },
-    fr: { title: "Questions fréquentes", subtitle: "Des réponses rapides sur l'app : d'où viennent les données, ce que signifie chaque chose et comment en tirer parti.", search: "Rechercher une question", all: "Toutes", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "Aucune question ne correspond. Essayez d'autres mots.", foot: "Vous ne trouvez pas ? Consultez le manuel d'utilisation complet dans l'aide de l'app.", error: "Impossible de charger les questions. Vérifiez la connexion et réessayez.", clear: "Effacer" },
-    de: { title: "Häufige Fragen", subtitle: "Schnelle Antworten zur App: woher die Daten kommen, was alles bedeutet und wie du das Beste herausholst.", search: "Frage suchen", all: "Alle", results: n => n === 1 ? "1 Frage" : `${n} Fragen`, empty: "Keine passenden Fragen. Versuche andere Wörter.", foot: "Nicht gefunden, was du suchst? Sieh dir das vollständige Benutzerhandbuch in der Hilfe der App an.", error: "Die Fragen konnten nicht geladen werden. Prüfe die Verbindung und versuche es erneut.", clear: "Löschen" },
-    pt: { title: "Perguntas frequentes", subtitle: "Respostas rápidas sobre a app: de onde vêm os dados, o que significa cada coisa e como tirar partido dela.", search: "Procura uma pergunta", all: "Todas", results: n => n === 1 ? "1 pergunta" : `${n} perguntas`, empty: "Não há perguntas que coincidam. Experimenta outras palavras.", foot: "Não encontras o que procuras? Vê o manual do utilizador completo na ajuda da app.", error: "Não foi possível carregar as perguntas. Verifica a ligação e tenta de novo.", clear: "Apagar" },
-    it: { title: "Domande frequenti", subtitle: "Risposte rapide sull'app: da dove vengono i dati, cosa significa ogni cosa e come sfruttarla al meglio.", search: "Cerca una domanda", all: "Tutte", results: n => n === 1 ? "1 domanda" : `${n} domande`, empty: "Nessuna domanda corrisponde. Prova con altre parole.", foot: "Non trovi quello che cerchi? Guarda il manuale d'uso completo nell'aiuto dell'app.", error: "Impossibile caricare le domande. Controlla la connessione e riprova.", clear: "Cancella" },
-    nl: { title: "Veelgestelde vragen", subtitle: "Snelle antwoorden over de app: waar de gegevens vandaan komen, wat alles betekent en hoe je er het meeste uit haalt.", search: "Zoek een vraag", all: "Alle", results: n => n === 1 ? "1 vraag" : `${n} vragen`, empty: "Geen vragen gevonden. Probeer andere woorden.", foot: "Niet gevonden wat je zoekt? Bekijk de volledige handleiding in de hulp van de app.", error: "De vragen konden niet worden geladen. Controleer de verbinding en probeer het opnieuw.", clear: "Wissen" },
-    "zh-Hans": { title: "常见问题", subtitle: "关于本应用的快速解答：数据来自哪里、各项内容的含义，以及如何用好它。", search: "搜索问题", all: "全部", results: n => `${n} 个问题`, empty: "没有匹配的问题。试试其他词语。", foot: "没找到想要的内容？请查看应用帮助中的完整用户手册。", error: "无法加载问题。请检查网络连接后重试。", clear: "清除" },
+    es: { title: "Preguntas frecuentes", subtitle: "Cómo encontrar y hacer cada cosa en la app, paso a paso: qué pestaña, qué sección y qué gráfica.", search: "Busca una pregunta", all: "Todas", results: n => n === 1 ? "1 pregunta" : `${n} preguntas`, empty: "No hay preguntas que coincidan. Prueba con otras palabras.", foot: "¿No encuentras lo que buscas? Mira el manual de usuario completo en la ayuda de la app.", error: "No se han podido cargar las preguntas. Comprueba la conexión e inténtalo de nuevo.", clear: "Borrar" },
+    en: { title: "Frequently asked questions", subtitle: "How to find and do everything in the app, step by step: which tab, which section and which chart.", search: "Search for a question", all: "All", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "No questions match. Try other words.", foot: "Can't find what you're looking for? See the full user manual in the app's help.", error: "The questions couldn't be loaded. Check your connection and try again.", clear: "Clear" },
+    fr: { title: "Questions fréquentes", subtitle: "Comment trouver et faire chaque chose dans l'app, pas à pas : quel onglet, quelle section et quel graphique.", search: "Rechercher une question", all: "Toutes", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "Aucune question ne correspond. Essayez d'autres mots.", foot: "Vous ne trouvez pas ? Consultez le manuel d'utilisation complet dans l'aide de l'app.", error: "Impossible de charger les questions. Vérifiez la connexion et réessayez.", clear: "Effacer" },
+    de: { title: "Häufige Fragen", subtitle: "Wie du alles in der App findest und machst, Schritt für Schritt: welcher Tab, welcher Bereich und welches Diagramm.", search: "Frage suchen", all: "Alle", results: n => n === 1 ? "1 Frage" : `${n} Fragen`, empty: "Keine passenden Fragen. Versuche andere Wörter.", foot: "Nicht gefunden, was du suchst? Sieh dir das vollständige Benutzerhandbuch in der Hilfe der App an.", error: "Die Fragen konnten nicht geladen werden. Prüfe die Verbindung und versuche es erneut.", clear: "Löschen" },
+    pt: { title: "Perguntas frequentes", subtitle: "Como encontrar e fazer cada coisa na app, passo a passo: que separador, que secção e que gráfico.", search: "Procura uma pergunta", all: "Todas", results: n => n === 1 ? "1 pergunta" : `${n} perguntas`, empty: "Não há perguntas que coincidam. Experimenta outras palavras.", foot: "Não encontras o que procuras? Vê o manual do utilizador completo na ajuda da app.", error: "Não foi possível carregar as perguntas. Verifica a ligação e tenta de novo.", clear: "Apagar" },
+    it: { title: "Domande frequenti", subtitle: "Come trovare e fare ogni cosa nell'app, passo dopo passo: quale scheda, quale sezione e quale grafico.", search: "Cerca una domanda", all: "Tutte", results: n => n === 1 ? "1 domanda" : `${n} domande`, empty: "Nessuna domanda corrisponde. Prova con altre parole.", foot: "Non trovi quello che cerchi? Guarda il manuale d'uso completo nell'aiuto dell'app.", error: "Impossibile caricare le domande. Controlla la connessione e riprova.", clear: "Cancella" },
+    nl: { title: "Veelgestelde vragen", subtitle: "Hoe je alles in de app vindt en doet, stap voor stap: welk tabblad, welk onderdeel en welke grafiek.", search: "Zoek een vraag", all: "Alle", results: n => n === 1 ? "1 vraag" : `${n} vragen`, empty: "Geen vragen gevonden. Probeer andere woorden.", foot: "Niet gevonden wat je zoekt? Bekijk de volledige handleiding in de hulp van de app.", error: "De vragen konden niet worden geladen. Controleer de verbinding en probeer het opnieuw.", clear: "Wissen" },
+    "zh-Hans": { title: "常见问题", subtitle: "一步步教你在应用中找到并完成各项操作：哪个标签页、哪个板块、哪张图表。", search: "搜索问题", all: "全部", results: n => `${n} 个问题`, empty: "没有匹配的问题。试试其他词语。", foot: "没找到想要的内容？请查看应用帮助中的完整用户手册。", error: "无法加载问题。请检查网络连接后重试。", clear: "清除" },
   };
 
   // Iconos de las categorías (el JSON dice cuál usa cada una)
@@ -39,6 +39,9 @@
     settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
     privacy: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
     data: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    wind: '<path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/>',
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     question: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/>',
   };
   const CHEVRON = '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
@@ -57,7 +60,8 @@
   applyTheme();
   if (!forcedTheme && media.addEventListener) media.addEventListener("change", applyTheme);
 
-  if (params.get("app")) root.classList.add("in-app");
+  const app = params.get("app");
+  if (app) root.classList.add("in-app", `app-${app}`);
 
   // ----- Idioma -----
   function pickLanguage() {
@@ -96,12 +100,32 @@
   const plain = html => html.replace(/<[^>]+>/g, " ");
   const fold = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
+  // Quita de una respuesta lo que es solo del otro sistema (cuando se abre desde la app)
+  // (en la web pública deja las dos cosas, cada una con su etiqueta)
+  function forPlatform(html) {
+    const box = document.createElement("div");
+    box.innerHTML = html;
+    if (app) {
+      const other = app === "ios" ? "android" : "ios";
+      box.querySelectorAll(`.only-${other}`).forEach(el => el.remove());
+    } else {
+      for (const p of ["ios", "android"]) {
+        box.querySelectorAll(`.only-${p}`).forEach(el => el.insertAdjacentHTML("afterbegin", badge(p)));
+      }
+    }
+    return box.innerHTML;
+  }
+  const badge = p => `<span class="pf pf-${p}">${p === "ios" ? "iOS" : "Android"}</span>`;
+
   // ----- Carga -----
   async function load() {
     const ui = UI[lang];
     root.lang = lang;
     select.value = lang;
-    document.title = `Tiempo al tiempo · ${ui.title}`;
+    // El nombre de la app: «Tiempo al tiempo» en español y «Weather Then & Next» en los demás idiomas (app.name)
+    const appName = lang === "es" ? "Tiempo al tiempo" : "Weather Then & Next";
+    document.querySelector(".app-name").textContent = appName;
+    document.title = `${appName} · ${ui.title}`;
     $("title").textContent = ui.title;
     $("subtitle").textContent = ui.subtitle;
     search.placeholder = ui.search;
@@ -124,7 +148,7 @@
       return;
     }
     // Las búsquedas usan el texto de la pregunta y de la respuesta
-    for (const c of data.categories) for (const q of c.questions) q.index = fold(`${q.q} ${plain(q.a)}`);
+    for (const c of data.categories) for (const q of c.questions) q.index = fold(`${q.q} ${plain(app ? forPlatform(q.a) : q.a)}`);
     if (category && !data.categories.some(c => c.id === category)) category = null;
     renderChips();
     render();
@@ -180,7 +204,8 @@
     let total = 0;
     for (const c of data.categories) {
       if (category && c.id !== category) continue;
-      const qs = c.questions.filter(q => words.every(w => q.index.includes(w)));
+      // Desde la app, sin las preguntas que solo son del otro sistema
+      const qs = c.questions.filter(q => !(app && q.platform && q.platform !== app) && words.every(w => q.index.includes(w)));
       if (!qs.length) continue;
       total += qs.length;
       const sec = document.createElement("section");
@@ -203,8 +228,8 @@
     const answerId = `a-${q.id}`;
     el.innerHTML =
       `<h3 style="margin:0"><button class="q" type="button" aria-expanded="false" aria-controls="${answerId}">` +
-      `<span class="q-text">${highlight(escapeHtml(q.q), words)}</span><span class="chev">${CHEVRON}</span></button></h3>` +
-      `<div class="a" id="${answerId}" role="region"><div class="a-inner">${highlight(q.a, words)}</div></div>`;
+      `<span class="q-text">${q.platform && !app ? badge(q.platform) : ""}${highlight(escapeHtml(q.q), words)}</span><span class="chev">${CHEVRON}</span></button></h3>` +
+      `<div class="a" id="${answerId}" role="region"><div class="a-inner">${highlight(forPlatform(q.a), words)}</div></div>`;
     el.querySelector("button").addEventListener("click", () => {
       const open = !el.classList.contains("open");
       toggle(el, open, true);

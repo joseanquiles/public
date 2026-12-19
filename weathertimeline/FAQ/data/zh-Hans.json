@@ -1,43 +1,433 @@
 {
   "categories": [
     {
-      "id": "datos",
-      "title": "数据与来源",
-      "icon": "data",
+      "id": "hoy",
+      "title": "今天和未来几小时",
+      "icon": "cloud",
       "questions": [
         {
-          "id": "de-donde-salen-los-datos",
-          "q": "数据来自哪里？",
-          "a": "<p>示例问题：这里将放上正式回答。</p><p>回答可以包含<strong>粗体</strong>、链接、列表和提示：</p><ul><li>列表中的一项。</li><li>另一项。</li></ul><p class=\"tip\">这是一条醒目的提示。</p>"
+          "id": "lluvia-proxima-hora",
+          "q": "怎么知道未来 1 小时会不会下雨？",
+          "a": "<p>App 会精确到分钟，告诉你未来 2 小时内什么时候开始下雨或雨停。</p><ol class=\"steps\"><li>打开<span class=\"ui\">今天</span>标签页。</li><li>如果要下雨，当前天气下方会出现蓝色的<span class=\"ui\">未来 12 小时提醒</span>：轻点即可跳到这一部分。</li><li>第一张卡片是<span class=\"ui\">未来 2 小时降水</span>：一句话，例如“约 25 分钟后开始下雨。”或“1 小时 15 分钟后雨停。”</li><li>下方的图表以 15 分钟为一段显示降水；竖线表示现在。</li><li>如果想让 App 自动提醒你，请在<span class=\"ui\">设置</span>（齿轮图标）› <span class=\"ui\">提醒</span>中打开<span class=\"ui\">未来 1 小时降水</span>。</li></ol><p class=\"tip\">如果未来 2 小时内不会下雨，就不会显示这张卡片。每一段都会用降雨雷达进行核对。</p>"
         },
         {
-          "id": "desde-cuando-hay-datos",
-          "q": "过去的天气数据从什么时候开始？",
-          "a": "<p>示例问题：这里将放上正式回答。</p>"
+          "id": "que-ropa-me-pongo-esta-tarde",
+          "q": "今天下午出门该穿什么？",
+          "a": "<p>App 会根据你今天出门的时间，建议穿什么、带什么。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到<span class=\"ui\">如果现在出门</span>这句话：这是此刻出门的穿衣建议。</li><li>轻点<span class=\"ui\">如果稍后出门</span>，展开今天其他时间的建议（1 小时和 2 小时后，之后每 2 小时一次，直到 22:00）。</li><li>找到你出门的时间，例如“17:00：……”，其中有衣着和适合携带的物品（雨伞、太阳镜、防晒霜、水……）。</li><li>轻点旁边的<span class=\"ui\">ⓘ</span>，查看为什么这样建议。</li></ol><p class=\"tip\">如果你怕热或怕冷，轻点建议中的蓝色文字，选择<span class=\"ui\">穿太多了：觉得热</span>或<span class=\"ui\">穿太少了：觉得冷</span>：App 会记住你的感受。</p>"
+        },
+        {
+          "id": "avisos-oficiales-de-mi-zona",
+          "q": "在哪里查看我所在地区的官方预警？",
+          "a": "<p>当有生效中或即将生效的预警时，气象部门发布的黄色、橙色和红色预警会显示在“今天”中。</p><ol class=\"steps\"><li>打开<span class=\"ui\">今天</span>标签页。</li><li>在当前天气正下方的<span class=\"ui\">官方预警</span>中，每条预警都会显示天气现象、时间、发布机构和区域。</li><li>轻点预警的<span class=\"ui\">ⓘ</span>，查看该级别意味着什么以及完整描述。</li><li>如果想在有新预警发布时收到通知，请前往<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>，打开<span class=\"ui\">官方预警</span>。</li><li>预警也会保存在右上角铃铛的消息中。</li></ol><p class=\"tip\">如果一条都没有显示，说明你所在地区没有预警。在西班牙和法国，如果在<span class=\"ui\">设置</span>中填入国家气象部门（AEMET 或 Météo-France）的密钥，预警就来自它们；否则来自 MeteoAlarm。</p>"
+        },
+        {
+          "id": "hoy-hace-mas-calor-de-lo-normal",
+          "q": "怎么知道今天是否比往年同期更热？",
+          "a": "<p>“今天”会把今天的平均气温与这个日期的常年值（1991 至 2020 年的平均）进行对比。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到穿衣建议下方那几句对比当天天气的话。</li><li>第一句说明今天的平均气温比常年值高或低多少。</li><li>轻点它会打开<span class=\"ui\">今天与常年对比</span>：今天的平均、最高和最低气温及其常年值，并说明差距是大还是小。</li><li>想知道今天在 1940 年以来所有年份中排第几，请打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">历史上的今天</span>：今天的卡片会写着，例如“今天将是 1940 年以来第 40 冷的一天”。</li></ol><p class=\"tip\">另外两句分别把今天与昨天、明天与今天进行对比。</p>"
+        },
+        {
+          "id": "a-que-hora-habra-niebla-hoy",
+          "q": "今天几点会有雾？",
+          "a": "<p>App 会告诉你今天预计有几个小时有雾，以及在哪些时段。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，找到<span class=\"ui\">雾</span>格子，它在<span class=\"ui\">能见度</span>旁边：它显示今天有雾的小时数和时段，例如“0:00–5:00 · 预报”。</li><li>如果未来 12 小时内有雾，在页面最下方的<span class=\"ui\">未来 12 小时提醒</span>中会出现<span class=\"ui\">雾</span>卡片，显示有雾的时间和最低能见度。</li><li>如需逐小时查看到后天为止的情况，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">能见度</span>：深灰色柱子表示有雾（能见度低于 1 km）。</li></ol><p class=\"tip\">要查看未来几天，请在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>的选择器中选择<span class=\"ui\">雾的小时数</span>。</p>"
+        },
+        {
+          "id": "mejor-hora-para-hacer-deporte-por-el-aire",
+          "q": "几点出去运动，空气最干净？",
+          "a": "<p>逐小时的空气质量预报会告诉你未来 24 小时内什么时候空气最好。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到<span class=\"ui\">空气质量</span>。</li><li>查看<span class=\"ui\">欧洲指数逐小时预报</span>图表：每根柱子代表一小时；柱子越低、越绿，空气越好。</li><li>用手指在图表上滑动，查看每小时的数值和等级。</li><li>轻点它的<span class=\"ui\">ⓘ</span>：顶部会总结最差和最好的时段、空气会变好还是变差，必要时还会给出最适合户外运动的时间。</li></ol><p class=\"tip\">如果你有过敏，同一部分中还有花粉指数；在欧洲，“今天”的“逐小时”图表中也会逐小时显示花粉。</p>"
         }
       ]
     },
     {
       "id": "prevision",
-      "title": "预报",
-      "icon": "cloud",
+      "title": "未来几天的预报",
+      "icon": "chart",
       "questions": [
         {
-          "id": "por-que-cambia-la-prevision",
-          "q": "为什么预报每天都会变化？",
-          "a": "<p>示例问题：这里将放上正式回答。</p>"
+          "id": "prevision-hora-a-hora-pasado-manana",
+          "q": "怎么查看后天的逐小时预报？",
+          "a": "<p>“逐小时”视图会逐小时显示到后天结束。</p><ol class=\"steps\"><li>打开<span class=\"ui\">预报</span>标签页。</li><li>在顶部选择<span class=\"ui\">逐小时</span>。</li><li>把小时列表往下滑到后天：每一行有时间、天气、气温、降水和风。</li><li>在上方的图表中，灰色带表示列表中正在显示的时段；手指按住图表并滑动，可查看每小时的数据。</li><li>用图表选择器（上方那一排按钮）可以查看其他数据：降水概率、风、雷暴、能见度……</li></ol><p class=\"tip\">之后的日子没有逐小时详情：请使用<span class=\"ui\">未来几天</span>，轻点某一天打开它的详情页。</p>"
+        },
+        {
+          "id": "seguridad-de-que-llueva-un-dia",
+          "q": "怎么知道周六下雨的把握有多大？",
+          "a": "<p>每天的降水概率加上预计降水量，能告诉你该有多相信预报。</p><ol class=\"steps\"><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>中，在列表里找到周六：图标下方用蓝色显示降水概率（20% 及以上时才显示）。</li><li>在<span class=\"ui\">气温</span>图表中，浅蓝色柱表示概率，蓝色条表示预计毫米数：柱高条低表示很可能有毛毛雨；柱低条高表示可能有强阵雨，但不确定。</li><li>轻点周六打开它的详情页：当天的数据列表中有各小时中最高的<span class=\"ui\">降水概率</span>以及预计的<span class=\"ui\">降水量</span>。</li><li>想知道这里的降水预报在不同提前天数下有多准，请打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">可靠性</span>，查看<span class=\"ui\">降水报得准吗？</span>。</li></ol><p class=\"tip\">前 3 到 4 天相当可靠；一周以后的只能作为参考。</p>"
+        },
+        {
+          "id": "como-ha-cambiado-la-prevision-de-un-dia",
+          "q": "怎么查看某一天的预报是如何一步步变化的？",
+          "a": "<p>“预报如何变化”工具会显示从提前 15 天起对某一天的预报；如果那天已经过去，还会显示实际情况。</p><ol class=\"steps\"><li>打开<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>，轻点你关心的那一天，打开它的详情页。</li><li>滑到最下方，轻点<span class=\"ui\">这一天的预报如何变化</span>（该日期距今天 15 天以内时才会显示）。</li><li>在顶部选择数据标签：<span class=\"ui\">气温</span>、<span class=\"ui\">风</span>、<span class=\"ui\">降雨</span>、<span class=\"ui\">天空</span>或<span class=\"ui\">空气与花粉</span>。</li><li>线上的每个点代表某一天做出的预报；用手指滑动可查看预报值、实际值和误差。</li><li>如果是更早的日子，请从<span class=\"ui\">实用工具</span> › <span class=\"ui\">预报如何变化</span>打开它，然后轻点<span class=\"ui\">跳转到某天</span>。</li></ol><p class=\"tip\">使用<span class=\"ui\">对比</span>，可以同时查看你的另一个地点这一天的预报是如何变化的。</p>"
+        },
+        {
+          "id": "que-me-pongo-manana",
+          "q": "明天或后天该穿什么？",
+          "a": "<p>“未来几天”中有明天和后天上午、下午和晚上的穿衣建议。</p><ol class=\"steps\"><li>打开<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>。</li><li>在顶部那一窄行中，轻点<span class=\"ui\">穿衣建议</span>。</li><li>会打开<span class=\"ui\">穿衣建议</span>：每个时段的衣着，以及是否需要雨伞、靴子、太阳镜、防晒霜或水。</li><li>轻点<span class=\"ui\">关闭</span>返回预报。</li></ol><p class=\"tip\">你可以在<span class=\"ui\">设置</span> › <span class=\"ui\">穿衣建议</span>中更改每件衣物的界限。</p>"
+        },
+        {
+          "id": "habra-tormenta-esta-semana",
+          "q": "未来几天会有雷暴吗？",
+          "a": "<p>App 会计算每天和每小时的雷暴风险。</p><ol class=\"steps\"><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>中查看列表：某天旁边有橙色闪电表示可能有雷暴，红色表示很可能有。</li><li>在图表选择器中选择<span class=\"ui\">雷暴</span>：每根柱子是当天的风险，灰色为无风险，橙色为可能，红色为很可能。</li><li>想知道在几点，请前往<span class=\"ui\">逐小时</span>，同样选择<span class=\"ui\">雷暴</span>：逐小时显示到后天。</li><li>如果是在未来 12 小时内，<span class=\"ui\">今天</span>的<span class=\"ui\">未来 12 小时提醒</span>中还会出现<span class=\"ui\">雷暴</span>卡片，如有冰雹也会提醒。</li></ol>"
+        },
+        {
+          "id": "ajustar-prevision-a-mi-lugar",
+          "q": "这里总是比预报说的更冷。可以校正预报吗？",
+          "a": "<p>本地校正后的预报会根据模式在你所在地点的常见偏差，校正最高和最低气温。</p><ol class=\"steps\"><li>打开<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>。</li><li>在顶部那一窄行的右侧，打开<span class=\"ui\">本地校正</span>开关。</li><li>图表、列表和每天的详情页都会改为显示校正后的气温；详情页还会显示模式未经校正的数值。</li><li>轻点它的<span class=\"ui\">ⓘ</span>，查看这里的预报通常偏差多少。</li></ol><p class=\"tip\">如果没有出现这个开关，<span class=\"ui\">ⓘ</span>会说明原因：需要附近有气象站并有大约 20 天的实测数据，或者预报本来就已经很准。要逐日查看偏差，请使用<span class=\"ui\">预报与实况</span>标签页。</p>"
+        }
+      ]
+    },
+    {
+      "id": "comparar-anos",
+      "title": "对比年份和时期",
+      "icon": "history",
+      "questions": [
+        {
+          "id": "comparar-niebla-entre-dos-anos",
+          "q": "怎么对比两个年份的雾？",
+          "a": "<p>“年份对比”中有一张卡片，显示两个年份每个月的雾日。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>。</li><li>在顶部选择<span class=\"ui\">年</span>。</li><li>轻点第一个年份（蓝色）并选择一年；再轻点旁边的年份（橙色），选择另一年。</li><li>往下滑到<span class=\"ui\">雾日</span>卡片：两个年份每个月的柱状图、合计，以及一张显示差值的表格。</li></ol><p class=\"tip\">它只在两个年份之间对比，不与常年值对比。要查看某一年每个月有雾的小时数，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>，用箭头切换年份。</p>"
+        },
+        {
+          "id": "llovido-este-ano-mas-que-el-pasado",
+          "q": "今年的降水比去年多还是少？",
+          "a": "<p>“年份对比”一打开，就是今年与去年截至同一日期的对比。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>：一打开就是今年与去年的对比。</li><li>顶部的一句话会作总结，例如“截至 10 月 19 日，2026 目前比 2025 偏暖 1.0°，降水目前多 5%。”</li><li>数据表中有两年的降水量和雨日，下方是每年累计降水量的图表。</li><li>如果想与常年值对比，请打开<span class=\"ui\">今年与常年对比</span>；在那里，<span class=\"ui\">与另一年对比</span>会带你回到同样的对比。</li></ol><p class=\"tip\">如果想像水库蓄水那样从 10 月 1 日开始计算一年，请选择<span class=\"ui\">水文年</span>而不是<span class=\"ui\">年</span>。</p>"
+        },
+        {
+          "id": "comparar-invierno-con-los-anos-80",
+          "q": "怎么把今年冬天与 80 年代的冬天对比？",
+          "a": "<p>“年份对比”可以把一个季节与整整十年的平均值进行对比。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>。</li><li>在顶部选择<span class=\"ui\">季节</span>，再在下方选择<span class=\"ui\">冬季</span>。</li><li>在第一个选择器（蓝色）中保留你想要的冬季，例如“2025–26”。</li><li>轻点第二个选择器（橙色），选择<span class=\"ui\">1980–1989 平均</span>。</li><li>那句话、表格和图表会对比两者：气温、降水、霜冻日、采暖度日……</li></ol><p class=\"tip\">冬季是 12 月到 2 月。如果冬季还没结束，则截至同一日期进行对比。</p>"
+        },
+        {
+          "id": "se-ha-calentado-mi-zona-desde-1940",
+          "q": "怎么查看我所在地区自 1940 年以来是否变暖了？",
+          "a": "<p>“年度报告”显示 1940 年以来每年的气温，以及每十年上升了多少。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年度报告</span>（第一次使用时会下载 1940 年以来的数据）。</li><li>最上方是<span class=\"ui\">气候条纹</span>：每年一条，比常年冷为蓝色，比常年暖为红色。</li><li>往下滑到<span class=\"ui\">每年的平均气温</span>：下方会写出线性趋势，例如“自 1940 年以来每十年上升 0.4°”。</li><li>在<span class=\"ui\">全年</span>选择器中可以选择某个月，例如只看每年的 8 月。</li></ol><p class=\"tip\">最近 30 年的数字最可靠，因为早期年份的数据常常来自再分析。</p>"
+        },
+        {
+          "id": "este-mes-ha-sido-de-los-mas-calidos",
+          "q": "这个月是有记录以来最热或最多雨的月份之一吗？",
+          "a": "<p>“历史上的今天”和“纪录”会把一个月与 1940 年以来每年的同一个月进行比较。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">历史上的今天</span>：月份卡片说的是上一个完整的月份，例如“2022 年以来最暖（87 年中第 6）”，降水和云量也是如此。</li><li>要查看该地点的绝对纪录（最暖的月份、最多雨的月份……），请进入<span class=\"ui\">纪录</span>。</li><li>如果只想与去年的同一个月对比，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>，选择月份，查看与上一年相同天数的对比。</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "comparar-lugares",
+      "title": "对比地点",
+      "icon": "place",
+      "questions": [
+        {
+          "id": "tiempo-ahora-otro-lugar-sin-favoritos",
+          "q": "不把某个地点加入收藏，怎么查看那里现在的天气？",
+          "a": "<p>你可以在自己的地点旁边查看任何城市的天气，而不必把它加入收藏。</p><ol class=\"steps\"><li>打开底部的<span class=\"ui\">对比</span>标签页。</li><li>轻点右上方的按钮（蓝绿色的那个）：这是用来对比的地点。</li><li>选择<span class=\"ui\">搜索其他地点…</span>，输入城市名称。</li><li>上方会显示两个地点现在的天气，再往下是<span class=\"ui\">今日数据</span>、<span class=\"ui\">逐小时</span>和<span class=\"ui\">逐日</span>。</li></ol><p class=\"tip\">如果想在所有标签页中查看它，请轻点最上方的地点名称，选择<span class=\"ui\">搜索其他地点…</span>：它会成为主地点但不会加入收藏，并会带着放大镜图标留在该菜单中，方便你再切换回来。</p>"
+        },
+        {
+          "id": "donde-hara-mejor-tiempo-fin-de-semana",
+          "q": "这个周末，这里和老家哪里天气更好？",
+          "a": "<p>“对比”标签页会把两个地点未来 7 天的天气并排显示。</p><ol class=\"steps\"><li>打开<span class=\"ui\">对比</span>标签页。</li><li>轻点右上方的按钮，选择另一个地点：<span class=\"ui\">当前位置</span>、某个收藏的地点或<span class=\"ui\">搜索其他地点…</span>。</li><li>往下滑到<span class=\"ui\">逐日</span>，查看<span class=\"ui\">过去和未来几天</span>：每天在同一行中显示两个地点的图标、最高和最低气温。</li><li>下方的图表对比每天的最高和最低气温、风、降水、空气质量和花粉。手指按住并滑动，可在小窗口中查看两个地点的数据。</li></ol><p class=\"tip\">中间的 ⇄ 按钮可以互换两个地点。左边的是主地点：如果在这里更改它，<span class=\"ui\">今天</span>、<span class=\"ui\">预报</span>和<span class=\"ui\">历史</span>中也会随之更改。</p>"
+        },
+        {
+          "id": "llueve-mas-en-mi-ciudad-o-en-otra",
+          "q": "我的城市和父母所在的城市，哪里降水更多？",
+          "a": "<p>“按年份对比地点”工具会给出两地自 1940 年以来的平均降水量及其差值。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">按年份对比地点</span>。</li><li>在顶部轻点每个按钮，选择两个地点：从收藏中选择，或使用<span class=\"ui\">搜索其他地点…</span>。中间的箭头可以互换它们。</li><li>如果提示你下载某个地点 1940 年以来的数据，请轻点<span class=\"ui\">下载</span>（只需一次）。</li><li>阅读顶部的那句话（“……平均比……偏暖 5.8°，降水多 12%。”），并在<span class=\"ui\">数据一览</span>中查看<span class=\"ui\">降水</span>和<span class=\"ui\">雨日</span>两行及其<span class=\"ui\">差值</span>。</li><li>再往下，<span class=\"ui\">每年的降水量</span>图表逐年显示两个地点的降水量及其趋势。</li></ol><p class=\"tip\">如果一个地点附近有气象站而另一个没有，差异可能部分来自于此：工具下方会说明每个地点使用的是哪个气象站。</p>"
+        },
+        {
+          "id": "comparar-clima-dos-lugares-un-mes",
+          "q": "怎么对比两个地方在某个月份的气候，比如 8 月？",
+          "a": "<p>在“按年份对比地点”中，你可以只看每年的某一个月。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">按年份对比地点</span>，并在顶部选好两个地点。</li><li>在<span class=\"ui\">时段</span>选择器中，把<span class=\"ui\">全年</span>改为你关心的月份。</li><li>那句话、<span class=\"ui\">数据一览</span>和所有图表都会改为每年的这个月（例如 1940 年以来的每个 8 月）：平均气温、平均最高和最低气温、降水量和最大阵风。</li><li>手指在图表上横向拖动，可在小窗口中查看每个地点当年的数值。</li></ol><p class=\"tip\">只计算完整的月份：当月要等结束后才会计入。</p>"
+        },
+        {
+          "id": "donde-se-respira-mejor-aire",
+          "q": "两个地点中，哪里空气更好，或花粉更多？",
+          "a": "<p>“按年份对比地点”还会对比 2013 年以来的空气质量和 2021 年以来的花粉。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">按年份对比地点</span>，并在顶部选好两个地点。</li><li>往下滑到空气质量。如果缺少某个地点的数据，请轻点<span class=\"ui\">下载</span>（只需下载一次）。</li><li>一句话会说明哪个地点平均空气更好，并给出其欧洲指数；图表逐年对比指数、各项污染物和空气差的天数。</li><li>下方（仅限欧洲）是每年的<span class=\"ui\">平均花粉指数</span>和<span class=\"ui\">花粉偏高的天数</span>。</li></ol><p class=\"tip\">要查看今天和未来几天的空气和花粉，请使用<span class=\"ui\">对比</span>标签页：<span class=\"ui\">逐小时</span>和<span class=\"ui\">逐日</span>中都有两个地点的空气质量和花粉图表。</p>"
+        },
+        {
+          "id": "historico-records-de-otro-lugar",
+          "q": "怎么查看另一个地点的历史或纪录？",
+          "a": "<p>“历史”和“实用工具”使用的是主地点，也就是最上方显示的那个；只要切换它就行。</p><ol class=\"steps\"><li>在任一标签页中，轻点最上方的地点名称。</li><li>选择<span class=\"ui\">当前位置</span>、某个收藏的地点或<span class=\"ui\">搜索其他地点…</span>（搜索的地点不会加入收藏）。</li><li>打开<span class=\"ui\">历史</span>或<span class=\"ui\">实用工具</span>：现在一切都是该地点的数据，每个工具的标题下方都会显示它的名称。</li><li>看完后，再次轻点上方的名称，选回你常用的地点。</li></ol><p class=\"tip\">如果这是你第一次在“实用工具”的某个工具中查看该地点，它会请你下载该地点 1940 年以来的数据。</p>"
+        }
+      ]
+    },
+    {
+      "id": "pasado",
+      "title": "过去的天气",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "tiempo-que-hizo-el-dia-que-naci",
+          "q": "我出生那天天气怎么样？",
+          "a": "<p>可以查询 1940 年 1 月 1 日以来的任何一天，并查看它在历年同一天中的排名。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">那一天的天气…</span>。</li><li>轻点<span class=\"ui\">日期</span>一行中的日期，选择那一天（进入时默认是一年前的同一天）。</li><li>你会看到天空状况、最高和最低气温、降水、风、湿度、云量和气压，以及与常年值的对比和那一天的排名（“86 年中第 50 高”）。</li><li>最后是该日期的纪录：最高的最高气温、最低的最低气温和降水最多的一天。</li></ol><p class=\"tip\">如果你要查的那天在另一个城市，请先轻点最上方的名称切换地点。想让 App 每年提醒你，请在“实用工具”的<span class=\"ui\">重要日期</span>中记下它。</p>"
+        },
+        {
+          "id": "dia-mas-caluroso-desde-que-hay-datos",
+          "q": "有数据以来最热的一天是哪天？",
+          "a": "<p>“纪录”工具给出该地点 1940 年以来的绝对纪录：日、月、年和持续期。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">纪录</span>。如果提示下载 1940 年以来的数据，请轻点<span class=\"ui\">下载</span>。</li><li>在<span class=\"ui\">日</span>部分中，查看<span class=\"ui\">最热的一天（最高气温）</span>。那里还有最冷的一天、最暖的夜晚、降水最多的一天、降雪最多的一天和最强的阵风。</li><li>轻点某项纪录，可查看接下来的 4 项。</li><li>再往下，<span class=\"ui\">月</span>和<span class=\"ui\">年</span>给出最暖、最冷、最多雨、最干燥……的月份和年份，<span class=\"ui\">持续期</span>给出最长的连续无雨期。</li></ol><p class=\"tip\">用上方的日期（<span class=\"ui\">截至</span>）可以查看某一天当时的纪录。如果你要找的是一年中某个日期的纪录（最热的 8 月 15 日），请使用<span class=\"ui\">历史上的今天</span>。</p>"
+        },
+        {
+          "id": "dias-de-niebla-mes-pasado",
+          "q": "上个月有几天有雾？",
+          "a": "<p>“历史”的“年”视图会根据最近机场的观测报告，统计每个月的雾日。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">年</span>。</li><li>如果上个月属于另一年，请用箭头或轻点年份来切换。</li><li>往下滑到<span class=\"ui\">雾日</span>图表：每根柱子是一个月，上面标着天数。手指按住柱子，可在小窗口中查看数据。</li><li>紧接着下方的<span class=\"ui\">雾的小时数</span>给出每个月有雾的小时数。</li></ol><p class=\"tip\">要逐日查看，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>，选择月份，往下滑到<span class=\"ui\">雾的小时数</span>图表：每天一根柱子。需要 25 km 以内有机场；如果没有，则用模式估算小时数（2022 年起），并会有说明。</p>"
+        },
+        {
+          "id": "ultima-ola-de-frio",
+          "q": "上一次寒潮是什么时候？",
+          "a": "<p>热浪、寒潮与干旱期工具列出 1940 年以来的所有过程，包括最长的和最近的。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">热浪、寒潮与干旱期</span>。</li><li>在顶部轻点<span class=\"ui\">寒潮</span>（热浪请选<span class=\"ui\">热浪</span>，连续无雨期请选<span class=\"ui\">干旱</span>）。</li><li>往下滑到<span class=\"ui\">最近的</span>：最近 5 次，含日期、最低的最低气温和天数。</li><li><span class=\"ui\">最长的</span>中是 1940 年以来最长的 10 次，图表显示每年处于寒潮中的天数。</li></ol><p class=\"tip\">如果正处于一次寒潮中，顶部会有一张卡片说明。判定的阈值因地点而异，并会在该页面上注明。</p>"
+        },
+        {
+          "id": "tiempo-un-dia-concreto-reciente",
+          "q": "几周前某一天的天气具体怎么样？",
+          "a": "<p>“历史”保存了每一天的详情页，包括全部数据、常年值和当时的预报。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">月</span>。</li><li>用箭头切换月份，或轻点月份名称直接选择年月（最早到 1940 年）。</li><li>在日期列表中轻点你想看的那一天。</li><li>在它的详情页中可以看到降水、风、阵风、湿度、气压、云量和雾，以及<span class=\"ui\">与常年值对比</span>、<span class=\"ui\">预报与实况</span>（2024 年起）和<span class=\"ui\">前后几天</span>。</li></ol><p class=\"tip\">在列表中，每天的红色或蓝色标签（+4°、−2°）表示那天比该日期的常年值偏暖或偏冷多少。</p>"
+        },
+        {
+          "id": "cuantos-dias-sin-llover",
+          "q": "已经连续多少天没下雨了？最长的干旱期有多长？",
+          "a": "<p>干旱期工具会统计连续无雨的天数，并与 1940 年以来的所有年份进行比较。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">热浪、寒潮与干旱期</span>，在顶部轻点<span class=\"ui\">干旱</span>。</li><li>如果正处于 7 天或以上的干旱期，一张卡片会说明：“已连续 23 天无雨（自 10 月 2 日起）”。</li><li>图表显示每年最长的干旱期，灰线表示常年值；下方是今年最长的干旱期与常年值的对比。</li><li><span class=\"ui\">最长的</span>中是 1940 年以来最长的 10 次干旱期。</li></ol><p class=\"tip\">连续 10 天或以上没有下雨时，<span class=\"ui\">今天</span>中也会出现一句话；<span class=\"ui\">纪录</span> › <span class=\"ui\">持续期</span>给出整个历史中最长的连续无雨期。</p>"
+        }
+      ]
+    },
+    {
+      "id": "fiabilidad",
+      "title": "预报准吗？",
+      "icon": "target",
+      "questions": [
+        {
+          "id": "cuanto-falla-la-prevision-donde-vivo",
+          "q": "我住的地方预报误差有多大？",
+          "a": "<p>“可靠性”工具会把每一天的预报与你所在地点的实际情况进行对比。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择列表最后的<span class=\"ui\">可靠性</span>。</li><li>在顶部选择时段：<span class=\"ui\">7 天</span>、<span class=\"ui\">30 天</span>、<span class=\"ui\">90 天</span>或<span class=\"ui\">全部</span>。</li><li>摘要会说明提前 1、3 和 7 天时最高和最低气温的平均误差、有多少比例的日子预报准确（±2°），以及这里的预报通常是偏低还是偏高。</li><li>再往下，<span class=\"ui\">按天气类型</span>会说明预报在雨天、热天还是霜冻日误差更大。</li></ol><p class=\"tip\">实况是最近气象站的实测值；每天都有标记（“AEMET”“NOAA”“气象站”或“估算”）。最近几天在气象站发来数据之前显示为“待定”。</p>"
+        },
+        {
+          "id": "que-se-preveia-para-ayer",
+          "q": "昨天的预报是什么，最后实际怎样？",
+          "a": "<p>“预报如何变化”显示从提前 15 天起对某一天的预报，以及实际情况。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">预报如何变化</span>：它会直接打开昨天。</li><li>在顶部选择数据标签：<span class=\"ui\">气温</span>、<span class=\"ui\">风</span>、<span class=\"ui\">降雨</span>、<span class=\"ui\">天空</span>或<span class=\"ui\">空气与花粉</span>。</li><li>在每张图表中，线表示之前 15 天中每一天的预报，带虚线的菱形表示实际情况。手指滑动可查看每次预报、实况和误差。</li><li>每张图表下方有一句话，说明从提前几天起预报就准了。</li></ol><p class=\"tip\">也可以从<span class=\"ui\">历史</span>进入：轻点列表中的某一天，在其详情页中查看<span class=\"ui\">预报与实况</span>，或轻点<span class=\"ui\">这一天的预报如何变化</span>（距今天 15 天以内时）。</p>"
+        },
+        {
+          "id": "con-cuantos-dias-de-antelacion-fiarse",
+          "q": "提前几天的预报可以相信？",
+          "a": "<p>“可靠性”显示预报提前的天数越多，误差如何增大。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">可靠性</span>，在顶部选择较长的时段（<span class=\"ui\">90 天</span>或<span class=\"ui\">全部</span>）。</li><li>查看<span class=\"ui\">按提前天数的平均误差</span>图表：不同提前天数下最高气温（橙色）和最低气温（蓝色）的误差。</li><li>手指按住图表并滑动，查看每个提前天数的误差。曲线陡然上升的地方，就是在你所在地点预报开始不可靠的时候。</li><li>降水方面，请往下滑到<span class=\"ui\">降水报得准吗？</span>：在实际下雨的日子中，按不同提前天数，有多大比例预报了降水。</li></ol><p class=\"tip\">8 至 15 天预报的副本只从你开始使用 App 起才有，所以图表的这一部分会随时间逐渐填满。</p>"
+        },
+        {
+          "id": "acierta-la-lluvia-dia-a-dia",
+          "q": "怎么逐日查看预报的降水准不准？",
+          "a": "<p>“预报与实况”标签页会画出每天预报和实际的降水量及其误差。</p><ol class=\"steps\"><li>打开底部的<span class=\"ui\">预报与实况</span>标签页。</li><li>在顶部的<span class=\"ui\">提前</span>一行中，选择预报是提前几天做出的（从<span class=\"ui\">1 天</span>到<span class=\"ui\">15 天</span>；滑动这一行可查看全部）。</li><li>往下滑到<span class=\"ui\">降水</span>：实际降水为实线，预报为点线，下方是每天的误差。</li><li>手指在图表上滑动，查看每天的预报、实况和误差。</li><li>在这一部分的最后，摘要给出正确预报了是否下雨的日子所占的百分比。</li></ol><p class=\"tip\">同一标签页中还有<span class=\"ui\">气温</span>、<span class=\"ui\">风</span>、<span class=\"ui\">雾</span>、<span class=\"ui\">雷暴</span>、<span class=\"ui\">空气质量</span>和<span class=\"ui\">花粉</span>，结构相同。</p>"
+        },
+        {
+          "id": "acerto-la-prevision-de-tormentas",
+          "q": "预报说有雷暴时，报准了吗？",
+          "a": "<p>“预报与实况”中的“雷暴”部分会把每一天标为报准、误报或未预报到的雷暴。</p><ol class=\"steps\"><li>打开<span class=\"ui\">预报与实况</span>标签页。</li><li>在<span class=\"ui\">提前</span>中选择 7 天或更少（过去的雷暴预报只保存到这个范围）。</li><li>往下滑到<span class=\"ui\">雷暴</span>：日期条中绿色为报准，橙色为误报，红色为没有预报到的雷暴。</li><li>手指在日期条上滑动，查看每天的日期和结果；上方的一句话和摘要给出百分比。</li></ol><p class=\"tip\">需要 25 km 以内有机场，雷暴就是在那里观测的。紧挨在上方的<span class=\"ui\">雾</span>部分对有雾的小时数做同样的对比。</p>"
+        }
+      ]
+    },
+    {
+      "id": "planificar",
+      "title": "规划出行和活动",
+      "icon": "map",
+      "questions": [
+        {
+          "id": "tiempo-habitual-semana-viaje",
+          "q": "罗马 5 月第二周通常是什么天气？",
+          "a": "<p>规划工具会根据最近 30 年的数据，告诉你任何地点在一年中某一周通常的天气。</p><ol class=\"steps\"><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>），进入<span class=\"ui\">出行与活动规划</span>。</li><li>轻点地点名称（带图钉图标），选择<span class=\"ui\">搜索其他地点…</span>；输入“罗马”。</li><li>在<span class=\"ui\">第一天</span>中选择这一周的第一天（例如 5 月 8 日）。下方会显示“……至……这一周”：适用于任何年份。</li><li>如果提示<span class=\"ui\">需要 1940 年以来的数据</span>，请轻点<span class=\"ui\">下载</span>：每个地点只需一次。</li><li>阅读顶部的那句话（“那一周的常态……”）和各行数据：<span class=\"ui\">平均最高气温</span>、<span class=\"ui\">平均最低气温</span>及其纪录、<span class=\"ui\">雨日概率</span>、<span class=\"ui\">晴天</span>、<span class=\"ui\">平均云量</span>……</li></ol><p class=\"tip\">这不是预报。要了解每个数字的来源，请轻点最上方的<span class=\"ui\">如何估算？轻点查看说明</span>。</p>"
+        },
+        {
+          "id": "mejor-semana-boda-aire-libre",
+          "q": "哪一周最适合办户外婚礼？",
+          "a": "<p>在规划工具中比较几个候选周，选降水最少、气温最宜人的那一周。</p><ol class=\"steps\"><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>）› <span class=\"ui\">出行与活动规划</span>，选择婚礼地点。</li><li>在<span class=\"ui\">第一天</span>中填入你考虑的第一周的开始日期。</li><li>记下<span class=\"ui\">雨日概率</span>、<span class=\"ui\">大雨（10 mm 及以上）</span>、<span class=\"ui\">晴天</span>、<span class=\"ui\">平均最高气温</span>，如果有的话，还有<span class=\"ui\">炎热（30° 及以上）</span>和<span class=\"ui\">大风（阵风 60 km/h）</span>。</li><li>往下滑到<span class=\"ui\">雷暴</span>、<span class=\"ui\">冰雹</span>和<span class=\"ui\">沙尘霾</span>：这是最近气象站的概率。</li><li>把<span class=\"ui\">第一天</span>改为下一个候选周并进行比较。<span class=\"ui\">今天</span>按钮可回到本周。</li></ol><p class=\"tip\">雷暴、冰雹和沙尘霾按月计算：同一个月中的两周在这几行中结果相同。</p>"
+        },
+        {
+          "id": "polen-y-aire-en-una-fecha",
+          "q": "某个日期通常有多少花粉、空气质量如何？",
+          "a": "<p>规划工具还会根据往年的数据，给出那一周通常的花粉和空气质量。</p><ol class=\"steps\"><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>）› <span class=\"ui\">出行与活动规划</span>。</li><li>选择地点，并在<span class=\"ui\">第一天</span>中选择日期。</li><li>往下滑到<span class=\"ui\">往年空气质量</span>：最常见的等级、欧洲指数平均值，以及<span class=\"ui\">至少有一小时为中等或更差的天数</span>。</li><li>紧接着下方，以一条线隔开的是花粉：“那一周通常的花粉……”及其等级和<span class=\"ui\">花粉高的天数</span>。</li></ol><p class=\"tip\">花粉仅限欧洲，从 2021 年开始有数据；不在花粉季时显示为“无”。空气质量在欧洲从 2013 年开始有数据。</p>"
+        },
+        {
+          "id": "comparar-clima-mi-ciudad-y-destino",
+          "q": "怎么把我的城市与要搬去或去旅行的地方的气候进行对比？",
+          "a": "<p>“按年份对比地点”把两个地点放在一起，自 1940 年起逐年对比，可以看全年，也可以只看某个月。</p><ol class=\"steps\"><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>）› <span class=\"ui\">按年份对比地点</span>。</li><li>在顶部轻点每个地点按钮，选择两个地点（某个收藏的地点或<span class=\"ui\">搜索其他地点…</span>）；箭头可以互换它们。</li><li>在<span class=\"ui\">时段</span>中，保留<span class=\"ui\">全年</span>或选择旅行的月份。</li><li>阅读总结的那句话（哪里更暖、降水多多少或少多少）和数据表。</li><li>往下浏览气温、降水、阵风的图表，以及 2013 年起的空气质量和花粉图表；手指在图表上滑动可查看每一年。</li></ol>"
+        },
+        {
+          "id": "tiempo-destino-proximos-dias",
+          "q": "怎么在保留我所在城市预报的同时，查看目的地的预报？",
+          "a": "<p>“对比”标签页同时显示两个地点：现在的天气、未来几小时，以及前后各 7 天。</p><ol class=\"steps\"><li>前往<span class=\"ui\">对比</span>标签页。</li><li>轻点右边的地点按钮，为目的地选择一个收藏的地点或<span class=\"ui\">搜索其他地点…</span>。</li><li>往下滑到<span class=\"ui\">逐小时</span>，查看未来几小时（气温、降水、风、空气和花粉）。</li><li>再往下，在<span class=\"ui\">逐日</span>中有两个地点过去 7 天和未来 7 天的天气。</li></ol><p class=\"tip\">左边的地点是主地点：如果更改它，“今天”“预报”和“历史”中也会随之更改。</p>"
+        },
+        {
+          "id": "tiempo-que-hizo-en-destino-tal-dia",
+          "q": "往年的同一天，目的地天气怎么样？",
+          "a": "<p>用“那一天的天气…”可以查看 1940 年以来的任何一天，以及它在其他年份中的排名。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，轻点上方的地点名称，选择目的地（或<span class=\"ui\">搜索其他地点…</span>）。</li><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>）› <span class=\"ui\">那一天的天气…</span>。</li><li>在<span class=\"ui\">日期</span>中选择去年的这一天（或 1940 年以来任何一年的这一天）。</li><li>查看天空状况、最高和最低气温、降水和风与常年值的对比；如果已下载 1940 年以来的数据，还能看到该日期的纪录。</li></ol><p class=\"tip\">这个工具使用 App 中所选的地点；只有规划工具和对比地点的工具可以在工具内另选地点。</p>"
+        }
+      ]
+    },
+    {
+      "id": "aire",
+      "title": "空气、花粉与健康",
+      "icon": "wind",
+      "questions": [
+        {
+          "id": "ver-polen-hoy-y-proximos-dias",
+          "q": "怎么查看今天和未来几天的花粉？",
+          "a": "<p>现在的花粉在“今天”中，花粉预报在“预报”中（仅限欧洲）。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">空气质量</span>部分。</li><li>最后是<span class=\"ui\">花粉</span>：<span class=\"ui\">花粉指数</span>（0 到 5，并显示起主导作用的种类）以及各个种类：<span class=\"ui\">禾草</span>、<span class=\"ui\">橄榄</span>、<span class=\"ui\">桦树</span>……轻点某一种，查看达到多少会引起症状。</li><li>未来几小时：在“今天”的<span class=\"ui\">逐小时</span>中，每小时一根柱子显示花粉指数，还有一句话把它与昨天和明天进行对比。</li><li>未来几天：前往<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>，在图表行中选择<span class=\"ui\">花粉</span>。</li></ol><p class=\"tip\">花粉预报只覆盖大约 4 天。</p>"
+        },
+        {
+          "id": "aire-limpio-para-correr",
+          "q": "怎么知道现在的空气适不适合出去跑步？",
+          "a": "<p>“空气质量”部分会给出当前等级和建议，以及逐小时预报，帮你选择最佳时间。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">空气质量</span>。</li><li>查看等级（<span class=\"ui\">良好</span>、<span class=\"ui\">尚可</span>、<span class=\"ui\">中等</span>……）及随附的建议。</li><li>手指在<span class=\"ui\">欧洲指数逐小时预报</span>图表上滑动：柱子越低、越绿越好。</li><li>轻点它的 ⓘ 按钮：顶部会告诉你未来 24 小时中最差和最好的时段，必要时还会给出最适合户外运动的时间。</li></ol><p class=\"tip\">如果你有过敏，也请看看同一部分最后的花粉。</p>"
+        },
+        {
+          "id": "meses-con-mas-polen",
+          "q": "我所在地区哪几个月花粉通常最多？",
+          "a": "<p>“历史 › 年”显示每个月的平均花粉指数和花粉高的天数，以及已有年份的平均值。</p><ol class=\"steps\"><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>）› <span class=\"ui\">年度报告</span>，往下滑到<span class=\"ui\">每年的空气质量</span>：轻点<span class=\"ui\">下载</span>（每个地点只需一次）。</li><li>前往<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">年</span>。</li><li>往下滑，在污染物下方找到<span class=\"ui\">花粉指数</span>和<span class=\"ui\">花粉高的天数</span>。</li><li>每个月的灰线是有数据年份的平均值：灰线最高的月份就是花粉最多的月份。</li><li>轻点顶部的年份或用箭头查看其他年份。</li></ol><p class=\"tip\">花粉数据仅限欧洲，从 2021 年开始。</p>"
+        },
+        {
+          "id": "comparar-polen-entre-anos",
+          "q": "今年的花粉比去年多吗？",
+          "a": "<p>“年份对比”会对比两个年份同一时段的空气质量和花粉。</p><ol class=\"steps\"><li>轻点顶部的工具按钮（<span class=\"ui\">实用工具</span>）› <span class=\"ui\">年份对比</span>。</li><li>在顶部选择时段（全年、某个季节或某个月）和两个年份；一打开就是今年对比去年。</li><li>滑到最下方的<span class=\"ui\">空气质量</span>：那句话会说明哪一年空气更好。</li><li>下方的<span class=\"ui\">花粉</span>卡片对比两年的<span class=\"ui\">平均花粉指数</span>和<span class=\"ui\">花粉偏高的天数</span>。</li></ol><p class=\"tip\">如果年份还没结束，两年都截至同一日期进行对比。花粉仅限欧洲，从 2021 年开始。</p>"
+        },
+        {
+          "id": "aviso-polen-o-contaminacion",
+          "q": "怎么让 App 在花粉多或污染严重时提醒我？",
+          "a": "<p>有两种通知，可以在“设置”中打开。</p><ol class=\"steps\"><li>轻点顶部的齿轮（<span class=\"ui\">设置</span>），进入<span class=\"ui\">提醒</span>。</li><li>打开<span class=\"ui\">花粉偏高</span>，并在<span class=\"ui\">提醒起点</span>中选择等级：中、高或很高。</li><li>打开<span class=\"ui\">空气污染</span>：如果未来 12 小时内有污染物将达到其阈值，就会提醒。</li><li class=\"only-android\">如果 Android 请求通知权限，请允许，否则收不到提醒。</li></ol><p class=\"tip\">每天最多一次，不早于 7:00，针对 App 中所选的地点。</p>"
+        },
+        {
+          "id": "horas-peligrosas-al-sol",
+          "q": "今天几点晒太阳有危险？",
+          "a": "<p>太阳高度图会标出因紫外线指数或高温而有危险的时段。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>。</li><li>太阳下方是<span class=\"ui\">今天的太阳高度</span>图表。</li><li>黄色、橙色或红色的柱子标出危险时段；图例说明每种颜色的含义。</li><li>手指按住并滑动，查看时间和太阳高度。</li><li>如果想每天早上收到提醒，请在<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>中打开<span class=\"ui\">日晒危险 (紫外线与高温)</span>。</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "cielo",
+      "title": "天空：太阳、月亮和行星",
+      "icon": "sun",
+      "questions": [
+        {
+          "id": "hora-puesta-sol-dia-viaje",
+          "q": "我旅行那天太阳几点落山？",
+          "a": "<p>全年天文数据窗口会给出今年任何一天的日出和日落时间。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，轻点上方的地点名称，选择目的地（或<span class=\"ui\">搜索其他地点…</span>）。</li><li>往下滑到<span class=\"ui\">此刻的天空</span>，轻点指南针旁边那个太阳在地平线上的按钮。</li><li>在<span class=\"ui\">日出、日落和太阳正午</span>中，手指滑到旅行那一天。</li><li>上方会显示那一天的数据：日出、日落、太阳正午、白昼时长和月亮。</li></ol><p class=\"tip\">只涵盖今年。如果旅行就在未来几天，也可以在“预报 › 未来几天”中轻点那一天查看。</p>"
+        },
+        {
+          "id": "cuando-hay-luna-llena",
+          "q": "什么时候是满月？",
+          "a": "<p>下一次满月显示在“今天”中，今年其余的满月在“太阳和月亮”窗口中。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>：月亮旁边写着“下次满月”和“下次新月”。</li><li>要查看更远的日子，请轻点太阳在地平线上的按钮，找到<span class=\"ui\">月亮：被照亮的部分</span>图表。</li><li>左右滑动图表切换月份：满月和新月画得更大。</li><li>如果想收到提醒，请在<span class=\"ui\">设置</span> › <span class=\"ui\">事件</span>中打开<span class=\"ui\">满月</span>，并选择提前几天。</li></ol>"
+        },
+        {
+          "id": "que-planetas-se-ven-esta-noche",
+          "q": "今晚能看到哪些行星？",
+          "a": "<p>你可以查看此刻在地平线以上的行星，以及它们整夜的高度。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>：<span class=\"ui\">此刻地平线以上的行星</span>中会显示它们的方向和高度。</li><li>轻点某颗行星，可知道现在是否已经能看到、如何辨认，以及它是高还是低。</li><li>要查看今晚其余时间，请轻点太阳在地平线上的按钮，往下滑到<span class=\"ui\">行星高度</span>。</li><li>每条线代表一颗行星：在地平线那条线以上、且在白天的阴影区域之外时，就能看到。</li></ol><p class=\"tip\">要查看另一晚，手指在上方任一图表上滑到那一天；行星图表会切换到该日期。</p>"
+        },
+        {
+          "id": "encontrar-planeta-o-luna-en-el-cielo",
+          "q": "怎么在天空中找到一颗行星、恒星或月亮？",
+          "a": "<p>指南针会引导你找到天体：朝哪个方向看，以及手机要抬多高。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>，轻点指南针按钮。</li><li>在顶部选择要看的内容：行星、恒星或星座，以及“可见”或“全部”。</li><li>转动并抬起手机，直到天体出现在正前方；倾斜条会告诉你要抬多高。</li><li>如果出现橙色提示，请让手机画“8”字，或用太阳或月亮进行校准。</li></ol>"
+        },
+        {
+          "id": "noche-buena-para-ver-estrellas",
+          "q": "怎么知道哪天晚上适合观星？",
+          "a": "<p>App 可以提醒你晴朗、天色全黑、且没有月光干扰的夜晚。</p><ol class=\"steps\"><li>轻点齿轮（<span class=\"ui\">设置</span>），进入<span class=\"ui\">事件</span>。</li><li>在<span class=\"ui\">天象</span>中打开<span class=\"ui\">适合观星的夜晚</span>，并选择至少需要连续几个小时。</li><li>当这样的夜晚来临时（今天或明天），铃铛中会有一条消息告诉你，包括从几点到几点。</li><li>当晚，轻点<span class=\"ui\">此刻的天空</span>中的月亮：它会告诉你月光是否会盖过暗弱的星星。</li></ol>"
+        },
+        {
+          "id": "dia-mas-corto-y-horas-de-luz",
+          "q": "每天有多长白昼？一年中最短的一天是哪天？",
+          "a": "<p>白昼时长图表显示全年的情况，并标出了二分二至日。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>，轻点太阳在地平线上的按钮。</li><li>找到<span class=\"ui\">每天的白昼时长</span>图表：蓝线是今天，红线是春分、秋分、夏至和冬至。</li><li>手指在图表上滑动：上方会显示所指那天的白昼时长、日出和日落。</li><li>要回到今天，请轻点上方那个框中的<span class=\"ui\">今天</span>。</li></ol>"
         }
       ]
     },
     {
       "id": "avisos",
-      "title": "预警",
+      "title": "App 的提醒和消息",
       "icon": "bell",
       "questions": [
         {
-          "id": "que-avisos-salen-arriba",
-          "q": "“今天”顶部显示哪些预警？",
-          "a": "<p>示例问题：这里将放上正式回答。</p>"
+          "id": "avisar-si-va-a-llover",
+          "q": "怎么让 App 在快要下雨时提醒我？",
+          "a": "<p>打开这个提醒后，未来 1 小时内要开始下雨或下雪时，App 会给你发送通知。</p><ol class=\"steps\"><li>在任一标签页中轻点左上角的<span class=\"ui\">齿轮</span>，打开<span class=\"ui\">设置</span>。</li><li>轻点<span class=\"ui\">提醒</span>这一行。</li><li>打开<span class=\"ui\">未来 1 小时降水</span>开关。</li><li class=\"only-ios\">第一次时，iPhone 会请求通知权限：请允许。如果之前拒绝了，请轻点<span class=\"ui\">打开“设置”</span>进行更改。</li><li class=\"only-android\">如果 Android 请求通知权限，请允许。如果通知已关闭，请轻点<span class=\"ui\">打开“设置”</span>进行更改。</li></ol><p class=\"tip\">在同一页面的<span class=\"ui\">更多提醒</span>部分中，还有<span class=\"ui\">雨停提醒</span>（雨快停时）和<span class=\"ui\">强降雨</span>。所有提醒都针对 App 中所选的地点。</p>"
+        },
+        {
+          "id": "resumen-del-fin-de-semana",
+          "q": "怎么收到周末天气总结？",
+          "a": "<p>“周末”提醒会在周五下午告诉你周六和周日的天气，以及哪一天更适合出门。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，然后轻点<span class=\"ui\">提醒</span>。</li><li>往下滑到<span class=\"ui\">更多提醒</span>部分。</li><li>打开<span class=\"ui\">周末</span>。通过它的<span class=\"ui\">ⓘ</span>可以查看消息内容和发送时间。</li><li>它在周五 15:00 起发送（或周六 12:00 之前）；轻点它会打开<span class=\"ui\">预报</span>。</li></ol><p class=\"tip\">如果你更想要整周的总结，请在同一页面打开<span class=\"ui\">每周预报</span>（周一早上）和<span class=\"ui\">每周总结</span>（周日晚上）。</p>"
+        },
+        {
+          "id": "resumen-del-dia-por-la-noche",
+          "q": "怎么每晚收到当天天气的总结？",
+          "a": "<p>“今日总结”提醒会在晚上发给你最高和最低气温、降水，以及当天早上的预报准不准。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，然后轻点<span class=\"ui\">提醒</span>。</li><li>打开<span class=\"ui\">今日总结</span>。</li><li>在紧挨着下方的<span class=\"ui\">时间</span>中，选择从几点开始发送（20:00 至 23:00）。</li><li>如果还想在早上知道当天会怎样，请打开<span class=\"ui\">今日预报</span>。</li></ol><p class=\"tip\">轻点总结会打开“实用工具”中的<span class=\"ui\">可靠性</span>，查看你所在地点的预报有多准。</p>"
+        },
+        {
+          "id": "avisar-luna-llena-o-helada",
+          "q": "怎么让 App 提前几天提醒我满月、霜冻或多雨的日子？",
+          "a": "<p>“事件”会按你选择的提前天数提醒天象和天气方面的事情；它们以消息形式出现在铃铛中。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，然后轻点<span class=\"ui\">事件</span>这一行。</li><li>打开你想要的事件：<span class=\"ui\">满月</span>、<span class=\"ui\">今夜有霜冻</span>、<span class=\"ui\">多雨日</span>、<span class=\"ui\">适合观星的夜晚</span>、<span class=\"ui\">行星可见</span>……</li><li>在<span class=\"ui\">提前 … 天提醒</span>中选择提前多久（天象事件 0 至 30 天，天气事件最多 7 天）。</li><li>如果有阈值（例如<span class=\"ui\">降水量不低于</span>或<span class=\"ui\">最低气温不高于</span>），请在下方调整。</li><li>提醒会出现在右上角的<span class=\"ui\">铃铛</span>中；轻点<span class=\"ui\">在 App 中查看</span>可跳到那一天或“今天”中的天空。</li></ol><p class=\"tip\">事件不会以通知形式发送，只作为消息。每个事件都有自己的 ⓘ，里面有完整说明。</p>"
+        },
+        {
+          "id": "borrar-mensajes-antiguos",
+          "q": "怎么删除铃铛中的旧消息？",
+          "a": "<p>你可以逐条删除消息，也可以按类型和日期一次删除很多条。</p><ol class=\"steps\"><li>在任一标签页中轻点右上角的<span class=\"ui\">铃铛</span>。</li><li>轻点顶部的<span class=\"ui\">垃圾桶</span>，打开<span class=\"ui\">删除消息</span>。</li><li>在<span class=\"ui\">类型</span>中保留<span class=\"ui\">全部</span>，或只选一种类型（例如<span class=\"ui\">未来 1 小时降水</span>）。</li><li>调整<span class=\"ui\">从</span>和<span class=\"ui\">到</span>：打开时的范围是从最早的消息到昨天。</li><li>轻点<span class=\"ui\">删除 (N)</span>并确认。此操作无法撤销。</li><li class=\"only-ios\">要只删除一条，请向左滑动它，然后轻点<span class=\"ui\">删除</span>。</li><li class=\"only-android\">要只删除一条，请长按它，然后轻点<span class=\"ui\">删除</span>。</li></ol><p class=\"tip\">消息保存 90 天，之后会自动消失。排序菜单中还有<span class=\"ui\">全部标为已读</span>。</p>"
+        },
+        {
+          "id": "mensaje-sin-notificacion",
+          "q": "怎么关闭某个提醒的通知，但仍在铃铛中看到消息？",
+          "a": "<p>主要的提醒总会作为消息保留在铃铛中：它们的开关只决定是否同时发送通知。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，然后轻点<span class=\"ui\">提醒</span>。</li><li>关闭该提醒的开关，例如<span class=\"ui\">异常天气日</span>或<span class=\"ui\">花粉偏高</span>：你仍会在<span class=\"ui\">铃铛</span>中看到它的消息。</li><li class=\"only-ios\">如果想让它静音送达而不是关闭，请前往 iPhone 的“设置”›“通知”›“Weather Then &amp; Next”。</li><li class=\"only-android\">如果想让某类提醒静音送达而不是关闭，请前往 Android 的“设置”中本 App 的通知：每种提醒都有自己的通知类别，名称与其开关相同。</li></ol><p class=\"tip\">注意：<span class=\"ui\">今日预报</span>、<span class=\"ui\">每周预报</span>、<span class=\"ui\">每周总结</span>以及<span class=\"ui\">更多提醒</span>中的提醒只有打开后才会发送，无论是消息还是通知。</p>"
+        }
+      ]
+    },
+    {
+      "id": "widgets",
+      "title": "小组件、Siri 与分享",
+      "icon": "widget",
+      "questions": [
+        {
+          "id": "anadir-widget",
+          "q": "怎么把 App 的小组件添加到主屏幕？",
+          "a": "<p>小组件不用打开 App 就能显示天气；从手机的主屏幕添加。</p><ol class=\"steps\"><li class=\"only-ios\">在主屏幕的空白处长按，直到图标开始晃动，然后轻点<span class=\"ui\">编辑</span> › <span class=\"ui\">添加小组件</span>。</li><li class=\"only-android\">在主屏幕的空白处长按，然后轻点<span class=\"ui\">小组件</span>。</li><li>找到“Weather Then &amp; Next”这个 App。</li><li class=\"only-ios\">滑动选择小组件和尺寸，轻点<span class=\"ui\">添加小组件</span>并放好位置。轻点<span class=\"ui\">完成</span>结束。</li><li class=\"only-android\">长按小组件并把它拖到屏幕上（有些手机上是轻点它，再轻点<span class=\"ui\">添加</span>）。如果打开了<span class=\"ui\">小组件地点</span>，请选择它的地点。</li><li class=\"only-android\">要调整大小，请长按它并拖动边框。</li></ol><p class=\"tip\">“全年与常年对比”“历史上的今天”和“气候条纹”小组件需要该地点 1940 年以来的数据：请在“实用工具”中打开一次相应工具并轻点“下载”。</p>"
+        },
+        {
+          "id": "widget-con-otro-lugar",
+          "q": "怎么添加一个地点与 App 中不同的小组件？",
+          "a": "<p>每个小组件都可以固定自己的地点：例如一个显示你家，另一个显示你度假的地方。</p><ol class=\"steps\"><li>先把那个地点加入收藏（<span class=\"ui\">齿轮</span> › <span class=\"ui\">添加地点</span>）。</li><li class=\"only-ios\">在主屏幕上长按小组件，轻点<span class=\"ui\">编辑小组件</span>。</li><li class=\"only-android\">在主屏幕上长按小组件，轻点<span class=\"ui\">铅笔</span>图标（或小组件设置，视手机而定）。</li><li class=\"only-ios\">在<span class=\"ui\">地点</span>中，选择某个收藏的地点、<span class=\"ui\">当前位置</span>或<span class=\"ui\">App 中所选的地点</span>。</li><li class=\"only-android\">在<span class=\"ui\">小组件地点</span>中，选择某个收藏的地点、<span class=\"ui\">当前位置</span>或<span class=\"ui\">App 中所选的地点</span>。</li></ol><p class=\"tip\"><span class=\"only-ios\">如果刚添加的收藏地点没有出现在列表中，请打开一次 App。</span>选择“App 中所选的地点”时，每次你在 App 中切换地点，小组件也会随之切换。</p>"
+        },
+        {
+          "id": "widget-pantalla-de-bloqueo",
+          "platform": "ios",
+          "q": "怎么把气温放到锁定屏幕上？",
+          "a": "<p>iPhone 的锁定屏幕有两个小组件：当前气温和空气质量。</p><ol class=\"steps\"><li>在 iPhone 解锁的状态下，长按锁定屏幕，然后轻点<span class=\"ui\">自定</span>。</li><li>选择锁定屏幕，轻点时间下方的小组件框（或上方的日期，用于单行样式）。</li><li>搜索“Weather Then &amp; Next”，选择<span class=\"ui\">当前气温</span>或<span class=\"ui\">空气质量</span>，并选择你想要的样式（圆形、矩形或单行）。</li></ol><p class=\"tip\">“当前气温”还会显示最高和最低气温，以及未来 3 小时的天气。</p>"
+        },
+        {
+          "id": "preguntar-a-siri-si-va-a-llover",
+          "platform": "ios",
+          "q": "怎么问 Siri 会不会下雨？",
+          "a": "<p>Siri 不用打开 App 就能用 App 的数据回答；不需要任何设置。</p><ol class=\"steps\"><li>至少打开一次 App，让它保存你各个地点的数据。</li><li>说“嘿 Siri，Weather Then &amp; Next会下雨吗”。这句话必须包含 App 的名称。</li><li>要问你的另一个地点，请说出它的名字：“Weather Then &amp; Next塞维利亚会下雨吗”。</li><li>要查看 Siri 能理解的所有问题，请轻点<span class=\"ui\">齿轮</span>，然后在<span class=\"ui\">Siri 与快捷指令</span>中轻点 App 的快捷指令按钮：会打开“快捷指令”App，列出这九个问题。</li></ol><p class=\"tip\">其他实用的问题：“Weather Then &amp; Next我该穿什么”或“Weather Then &amp; Next今年下了多少雨”。在“快捷指令”App 中，你可以把它们放到主屏幕或操作按钮上。</p>"
+        },
+        {
+          "id": "compartir-tiempo-de-hoy",
+          "q": "怎么把今天的天气分享为图片？",
+          "a": "<p>当前天气卡片上有一个按钮，可以生成当天的图片，用来发送或保存。</p><ol class=\"steps\"><li>打开<span class=\"ui\">今天</span>标签页。</li><li>在显示当前天气的大卡片上，轻点左下角的<span class=\"ui\">分享</span>按钮（右边那个是地图）。</li><li>选择发送给谁或发到哪里，或者保存到照片中。</li></ol><p class=\"tip\">图片包含地点和日期、今天与常年和昨天的对比、现在的天气、最高和最低气温及其常年值，以及预计降水。</p>"
+        },
+        {
+          "id": "compartir-resumen-del-mes",
+          "q": "怎么分享某个月或某一周的天气总结？",
+          "a": "<p>“月度/每周总结”会生成一张卡片，包含该时段的一句话总结和数据，可直接发送。</p><ol class=\"steps\"><li>轻点右上角的工具按钮，打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">月度/每周总结</span>。</li><li>在顶部选择<span class=\"ui\">月</span>或<span class=\"ui\">周</span>，用箭头移动到你想要的时段（最早可到 1940 年）。</li><li>轻点<span class=\"ui\">分享为图片</span>。</li></ol><p class=\"tip\">其他工具也能分享图片：“年度报告”中的气候条纹，以及“预报如何变化”，用上方的分享按钮即可。</p>"
+        }
+      ]
+    },
+    {
+      "id": "ajustes",
+      "title": "地点与设置",
+      "icon": "settings",
+      "questions": [
+        {
+          "id": "anadir-lugar-a-favoritos",
+          "q": "怎么把地点加入收藏，以及怎么排序或删除？",
+          "a": "<p>收藏的地点在“设置”中管理，之后可以在任何标签页中选择。</p><ol class=\"steps\"><li>轻点左上角的<span class=\"ui\">齿轮</span>。</li><li>在地点列表中，轻点<span class=\"ui\">添加地点</span>。</li><li>输入城市或村镇的名称，从列表中选择正确的那个（每个都标有地区和国家）。</li><li class=\"only-ios\">要排序，请按住某个地点并拖动；要删除，请向左滑动它。</li><li class=\"only-android\">要排序或删除，请轻点地点右侧的<span class=\"ui\">⋮</span>菜单：<span class=\"ui\">上移</span>、<span class=\"ui\">下移</span>或<span class=\"ui\">删除</span>。</li></ol><p class=\"tip\">收藏地点有一些好处：App 每天都会保存一份它们的预报副本，用来评估预报有多准，而且可以固定到小组件中。</p>"
+        },
+        {
+          "id": "cambiar-a-fahrenheit-o-millas",
+          "q": "怎么改成华氏度、英里每小时或英寸？",
+          "a": "<p>每项数据的单位可以分别选择，适用于整个 App、小组件和提醒。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>。</li><li>往下滑到<span class=\"ui\">单位</span>。</li><li>在<span class=\"ui\">温度</span>中选择<span class=\"ui\">华氏度</span>。</li><li>在<span class=\"ui\">风速</span>中选择<span class=\"ui\">mph</span>（或 m/s、节）；在<span class=\"ui\">降水量</span>中选择<span class=\"ui\">英寸</span>；如果需要，在<span class=\"ui\">气压</span>中选择 inHg 或 mmHg。</li></ol><p class=\"tip\">提醒和穿衣建议的阈值（热天 30°、阵风 60 km/h……）会自动换算成所选单位。</p>"
+        },
+        {
+          "id": "que-estacion-usa",
+          "q": "当前气温来自哪个气象站？在哪里查看？",
+          "a": "<p>当前气温是最近气象站的实测值；App 会告诉你是哪个站，以及距离多远。</p><ol class=\"steps\"><li>打开<span class=\"ui\">今天</span>标签页：当前天气下方注明了气象站和测量时间。</li><li>轻点当前天气卡片，打开它的窗口。</li><li>往下滑到<span class=\"ui\">每项数据的来源</span>：在<span class=\"ui\">温度</span>中可以看到气象站、所属网络、距离多少公里、测量时间以及模式给出的数值。</li><li>要查看每天的实况来自哪里（例如“NOAA 在……实测”），请轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">已存数据</span>。</li></ol><p class=\"tip\">在西班牙和法国，只要在“设置”的<span class=\"ui\">气象站观测</span>中填入你的免费密钥，就可以使用 AEMET 或 Météo-France 的气象站。</p>"
+        },
+        {
+          "id": "poner-clave-aemet",
+          "q": "怎么填入我的 AEMET 密钥，以查看它的气象站和预警？",
+          "a": "<p>有了你的免费 AEMET 密钥，App 就会使用其气象站的实测值和官方预警。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，在<span class=\"ui\">气象站观测</span>中轻点<span class=\"ui\">AEMET（仅限西班牙）</span>。</li><li>按照“如何获取密钥”中的 4 个步骤操作：按钮会打开 AEMET OpenData 网站，你在那里用电子邮箱申请。</li><li>复制邮件中收到的密钥（一长串以“eyJ”开头的文字）。</li><li>回到 App，轻点<span class=\"ui\">粘贴</span>，然后轻点<span class=\"ui\">检查并保存</span>。</li></ol><p class=\"tip\">AEMET 密钥每 3 个月过期一次：App 会在铃铛中发消息提醒你。Météo-France（法国）和 OpenAQ（空气质量）的密钥也以同样方式填入。</p>"
+        },
+        {
+          "id": "ajustar-ropa-recomendada",
+          "q": "怎么让穿衣建议适应我怕冷或怕热的体质？",
+          "a": "<p>“今天”中的穿衣建议可以根据你来调整：告诉它你觉得冷还是热，或者更改它的界限。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，轻点某条建议中的蓝色文字（“如果现在出门”），说明你觉得热还是冷：App 会学习你的个人调整。</li><li>要手动更改界限，请轻点<span class=\"ui\">齿轮</span>，在<span class=\"ui\">穿衣建议</span>中轻点<span class=\"ui\">设置穿衣建议</span>。</li><li>用<span class=\"ui\">−</span>和<span class=\"ui\">+</span>更改每个界限（外套、毛衣、雨伞、太阳镜、防晒霜……）；改过的会显示为蓝色。</li><li>要全部撤销，请轻点最后的<span class=\"ui\">恢复默认值</span>。</li></ol><p class=\"tip\">Siri 回答“我该穿什么”时也会使用这些界限（仅限 iPhone）。</p>"
         }
       ]
     }

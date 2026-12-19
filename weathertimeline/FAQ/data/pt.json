@@ -1,43 +1,433 @@
 {
   "categories": [
     {
-      "id": "datos",
-      "title": "Dados e fontes",
-      "icon": "data",
+      "id": "hoy",
+      "title": "Hoje e as próximas horas",
+      "icon": "cloud",
       "questions": [
         {
-          "id": "de-donde-salen-los-datos",
-          "q": "De onde vêm os dados?",
-          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p><p>As respostas podem ter <strong>negrito</strong>, ligações, listas e notas:</p><ul><li>Um ponto de uma lista.</li><li>Outro ponto.</li></ul><p class=\"tip\">Isto é uma nota em destaque.</p>"
+          "id": "lluvia-proxima-hora",
+          "q": "Como sei se vai chover na próxima hora?",
+          "a": "<p>A app diz-te, ao minuto, quando começa ou para de chover nas próximas 2 horas.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Hoje</span>.</li><li>Se vai chover, por baixo do tempo de agora aparece a azul <span class=\"ui\">Avisos para as próximas 12 horas</span>: toca para desceres até essa secção.</li><li>O primeiro cartão é <span class=\"ui\">Chuva nas próximas 2 horas</span>: uma frase como «Começa a chover dentro de cerca de 25 minutos» ou «Para de chover dentro de 1 h 15 min».</li><li>O gráfico de baixo mostra a chuva em intervalos de 15 minutos; a linha vertical é agora.</li><li>Para que te avise sozinha, ativa <span class=\"ui\">Definições</span> (a roda dentada) › <span class=\"ui\">Avisos</span> › <span class=\"ui\">Chuva na próxima hora</span>.</li></ol><p class=\"tip\">Se não vai chover nas próximas 2 horas, o cartão não aparece. Os intervalos são confirmados com o radar de chuva.</p>"
         },
         {
-          "id": "desde-cuando-hay-datos",
-          "q": "Desde quando há dados do tempo passado?",
-          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p>"
+          "id": "que-ropa-me-pongo-esta-tarde",
+          "q": "Que roupa visto se sair esta tarde?",
+          "a": "<p>A app recomenda o que vestir e o que levar conforme a hora a que saíres hoje.</p><ol class=\"steps\"><li>No separador <span class=\"ui\">Hoje</span>, desce até à frase <span class=\"ui\">Se saíres agora</span>: é a roupa para sair neste momento.</li><li>Toca em <span class=\"ui\">Se saíres mais tarde</span> para abrir as recomendações para outras horas de hoje (daqui a 1 e 2 horas e depois de 2 em 2 horas, até às 22:00).</li><li>Procura a hora a que vais sair, por exemplo «Às 17:00: …», com a roupa e o que convém levar (guarda-chuva, óculos de sol, protetor, água…).</li><li>Toca no <span class=\"ui\">ⓘ</span> ao lado para veres porque te recomenda isso.</li></ol><p class=\"tip\">Se és calorento ou friorento, toca no texto azul da recomendação e escolhe <span class=\"ui\">Demasiado agasalhado: passei calor</span> ou <span class=\"ui\">Demasiado leve: passei frio</span>: a app aprende.</p>"
+        },
+        {
+          "id": "avisos-oficiales-de-mi-zona",
+          "q": "Onde vejo os avisos oficiais da minha zona?",
+          "a": "<p>Os avisos amarelos, laranja e vermelhos do serviço meteorológico aparecem em Hoje quando há algum em vigor ou previsto.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Hoje</span>.</li><li>Logo por baixo do tempo de agora, em <span class=\"ui\">Avisos oficiais</span>, aparece cada aviso com o fenómeno, quando, quem o emite e a zona.</li><li>Toca no <span class=\"ui\">ⓘ</span> de um aviso para veres o que significa o seu nível e a descrição completa.</li><li>Para receberes uma notificação quando for emitido um novo, vai a <span class=\"ui\">Definições</span> › <span class=\"ui\">Avisos</span> e ativa <span class=\"ui\">Avisos oficiais</span>.</li><li>Também ficam guardados nas mensagens do sino, em cima à direita.</li></ol><p class=\"tip\">Se não aparece nenhum, não há avisos para a tua zona. Em Espanha e França vêm do serviço nacional (AEMET ou Météo-France) se puseres a respetiva chave em <span class=\"ui\">Definições</span>; se não, da MeteoAlarm.</p>"
+        },
+        {
+          "id": "hoy-hace-mas-calor-de-lo-normal",
+          "q": "Como sei se hoje está mais calor do que o normal para a época?",
+          "a": "<p>Hoje compara a temperatura média do dia com o normal nesta data (média de 1991 a 2020).</p><ol class=\"steps\"><li>No separador <span class=\"ui\">Hoje</span>, desce até às frases que comparam o dia, por baixo da roupa recomendada.</li><li>A primeira diz quanto mais alta ou mais baixa do que o normal vai ser a média de hoje.</li><li>Toca nela para abrires <span class=\"ui\">Hoje face ao normal</span>: a média, a máxima e a mínima de hoje e as normais, e se a diferença é grande ou pequena.</li><li>Para saberes em que posição ficaria hoje face a todos os anos desde 1940, abre <span class=\"ui\">Coisas úteis</span> › <span class=\"ui\">Efemérides</span>: o cartão de hoje diz, por exemplo, «Hoje seria o 40.º mais frio desde 1940».</li></ol><p class=\"tip\">As outras duas frases comparam hoje com ontem e amanhã com hoje.</p>"
+        },
+        {
+          "id": "a-que-hora-habra-niebla-hoy",
+          "q": "A que horas vai haver nevoeiro hoje?",
+          "a": "<p>A app diz quantas horas de nevoeiro se preveem hoje e em que períodos.</p><ol class=\"steps\"><li>No separador <span class=\"ui\">Hoje</span>, procura a caixa <span class=\"ui\">Nevoeiro</span>, junto à de <span class=\"ui\">Visibilidade</span>: diz as horas de nevoeiro de hoje e os seus períodos, por exemplo «0:00–5:00 · previsão».</li><li>Se houver nevoeiro nas próximas 12 horas, lá em baixo, em <span class=\"ui\">Avisos para as próximas 12 horas</span>, aparece o cartão <span class=\"ui\">Nevoeiro</span>, com as horas e a visibilidade mais baixa.</li><li>Para o veres hora a hora até depois de amanhã, vai a <span class=\"ui\">Previsão</span> › <span class=\"ui\">Por horas</span> e escolhe <span class=\"ui\">Visibilidade</span> no seletor de gráficos: as barras cinzento-escuras são nevoeiro (menos de 1 km).</li></ol><p class=\"tip\">Para os próximos dias, em <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span> escolhe <span class=\"ui\">Horas de nevoeiro</span> no seletor.</p>"
+        },
+        {
+          "id": "mejor-hora-para-hacer-deporte-por-el-aire",
+          "q": "A que horas é melhor sair para fazer desporto e respirar ar mais limpo?",
+          "a": "<p>A previsão da qualidade do ar hora a hora diz-te quando o ar vai estar melhor nas próximas 24 horas.</p><ol class=\"steps\"><li>No separador <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">Qualidade do ar</span>.</li><li>Olha para o gráfico <span class=\"ui\">Previsão do índice europeu, hora a hora</span>: cada barra é uma hora; quanto mais baixa e mais verde, melhor o ar.</li><li>Desliza o dedo por ele para veres o valor e o nível de cada hora.</li><li>Toca no seu <span class=\"ui\">ⓘ</span>: em cima resume a pior e a melhor hora, se vai melhorar ou piorar e, se for preciso, o melhor momento para fazer exercício ao ar livre.</li></ol><p class=\"tip\">Se tens alergia, nessa mesma secção está o índice de pólen; na Europa, também aparece hora a hora no gráfico Hora a hora de Hoje.</p>"
         }
       ]
     },
     {
       "id": "prevision",
-      "title": "Previsão",
-      "icon": "cloud",
+      "title": "A previsão dos próximos dias",
+      "icon": "chart",
       "questions": [
         {
-          "id": "por-que-cambia-la-prevision",
-          "q": "Porque muda a previsão de um dia para o outro?",
-          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p>"
+          "id": "prevision-hora-a-hora-pasado-manana",
+          "q": "Como vejo a previsão hora a hora de depois de amanhã?",
+          "a": "<p>A vista Por horas chega, hora a hora, até ao fim de depois de amanhã.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Previsão</span>.</li><li>Em cima, escolhe <span class=\"ui\">Por horas</span>.</li><li>Desloca a lista de horas para baixo até depois de amanhã: cada linha tem a hora, o tempo, a temperatura, a chuva e o vento.</li><li>No gráfico de cima, a faixa cinzenta marca as horas que se veem na lista; mantém o dedo sobre o gráfico e desliza-o para veres os dados de cada hora.</li><li>Com o seletor de gráficos (a fila de botões de cima) podes ver outro dado: probabilidade de chuva, vento, trovoadas, visibilidade…</li></ol><p class=\"tip\">Para os dias seguintes não há detalhe por horas: usa <span class=\"ui\">Próximos dias</span> e toca no dia para abrires a sua ficha.</p>"
+        },
+        {
+          "id": "seguridad-de-que-llueva-un-dia",
+          "q": "Como sei se é certo que vai chover no sábado?",
+          "a": "<p>A probabilidade de chuva de cada dia, junto com a quantidade prevista, diz-te quanto podes confiar.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span>, procura o sábado na lista: por baixo do ícone aparece a azul a probabilidade de chuva (se for de 20 % ou mais).</li><li>No gráfico <span class=\"ui\">Temperatura</span>, a coluna azul-clara é a probabilidade e a barra azul, os mm previstos: coluna alta e barra baixa é chuvisco provável; coluna baixa e barra alta, aguaceiros fortes mas incertos.</li><li>Toca no sábado para abrires a sua ficha: na lista de dados do dia está a <span class=\"ui\">Probabilidade de chuva</span> mais alta das suas horas e a <span class=\"ui\">Precipitação</span> prevista.</li><li>Para saberes quanto acerta aqui a chuva conforme a antecedência, abre <span class=\"ui\">Coisas úteis</span> › <span class=\"ui\">Fiabilidade</span> e olha para <span class=\"ui\">Acerta na chuva?</span>.</li></ol><p class=\"tip\">Os primeiros 3 ou 4 dias são bastante fiáveis; a partir de uma semana, toma-a como orientação.</p>"
+        },
+        {
+          "id": "como-ha-cambiado-la-prevision-de-un-dia",
+          "q": "Como vejo como foi mudando a previsão de um dia concreto?",
+          "a": "<p>A ferramenta Como mudou a previsão mostra o que se previa para um dia desde 15 dias antes e, se já passou, o que aconteceu.</p><ol class=\"steps\"><li>Abre <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span> e toca no dia que te interessa para abrires a sua ficha.</li><li>Desce até ao fim e toca em <span class=\"ui\">Como mudou a previsão deste dia</span> (aparece se o dia estiver a 15 dias ou menos de hoje).</li><li>Escolhe em cima o separador do dado: <span class=\"ui\">Temperatura</span>, <span class=\"ui\">Vento</span>, <span class=\"ui\">Chuva</span>, <span class=\"ui\">Céu</span> ou <span class=\"ui\">Ar e pólen</span>.</li><li>Cada ponto da linha é a previsão feita num dia; desliza o dedo para veres o previsto, o real e o erro.</li><li>Para um dia mais antigo, abre-a a partir de <span class=\"ui\">Coisas úteis</span> › <span class=\"ui\">Como mudou a previsão</span> e toca em <span class=\"ui\">Ir para um dia</span>.</li></ol><p class=\"tip\">Com <span class=\"ui\">Comparar com</span> podes ver ao mesmo tempo como mudou a previsão desse dia noutro dos teus locais.</p>"
+        },
+        {
+          "id": "que-me-pongo-manana",
+          "q": "Que roupa visto amanhã ou depois de amanhã?",
+          "a": "<p>Próximos dias tem a recomendação para vestir de amanhã e de depois de amanhã, de manhã, à tarde e ao fim do dia.</p><ol class=\"steps\"><li>Abre <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span>.</li><li>Na fila fina de cima, toca em <span class=\"ui\">O que vestir</span>.</li><li>Abre-se a <span class=\"ui\">Recomendação para vestir</span>: para cada período, a roupa e se é preciso guarda-chuva, botas, óculos de sol, protetor ou água.</li><li>Toca em <span class=\"ui\">Fechar</span> para voltares à previsão.</li></ol><p class=\"tip\">Podes mudar os limites de cada peça em <span class=\"ui\">Definições</span> › <span class=\"ui\">Roupa recomendada</span>.</p>"
+        },
+        {
+          "id": "habra-tormenta-esta-semana",
+          "q": "Vai haver trovoada nos próximos dias?",
+          "a": "<p>A app calcula o risco de trovoada de cada dia e de cada hora.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span>, olha para a lista: um raio laranja junto ao dia é trovoada possível, e vermelho, provável.</li><li>No seletor de gráficos, escolhe <span class=\"ui\">Trovoadas</span>: cada barra é o risco do dia, cinzenta sem risco, laranja possível e vermelha provável.</li><li>Para saberes a que horas, vai a <span class=\"ui\">Por horas</span> e escolhe também <span class=\"ui\">Trovoadas</span>: até depois de amanhã, hora a hora.</li><li>Se for nas próximas 12 horas, em <span class=\"ui\">Hoje</span> aparece também o cartão <span class=\"ui\">Trovoadas</span> em <span class=\"ui\">Avisos para as próximas 12 horas</span>, com aviso de granizo se houver.</li></ol>"
+        },
+        {
+          "id": "ajustar-prevision-a-mi-lugar",
+          "q": "Aqui está sempre mais frio do que diz a previsão. Posso corrigi-la?",
+          "a": "<p>A previsão ajustada corrige a máxima e a mínima com o que o modelo costuma falhar no teu local.</p><ol class=\"steps\"><li>Abre <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span>.</li><li>Na fila fina de cima, à direita, ativa o interruptor <span class=\"ui\">Ajustada</span>.</li><li>O gráfico, a lista e a ficha de cada dia passam a mostrar as temperaturas corrigidas; a ficha diz também o que dá o modelo sem ajuste.</li><li>Toca no seu <span class=\"ui\">ⓘ</span> para veres quanto costuma falhar aqui a previsão.</li></ol><p class=\"tip\">Se o interruptor não aparece, o <span class=\"ui\">ⓘ</span> explica porquê: é preciso uma estação próxima e uns 20 dias medidos, ou a previsão já acerta bem. Para veres quanto falha dia a dia, usa o separador <span class=\"ui\">Previsto vs real</span>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "comparar-anos",
+      "title": "Comparar anos e épocas",
+      "icon": "history",
+      "questions": [
+        {
+          "id": "comparar-niebla-entre-dos-anos",
+          "q": "Como comparo o nevoeiro de um ano com o de outro?",
+          "a": "<p>Comparar anos tem um cartão com os dias de nevoeiro de cada mês nos dois anos.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa e a chave de fendas), em cima à direita em qualquer separador.</li><li class=\"only-android\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa), em cima à direita em qualquer separador.</li><li>Entra em <span class=\"ui\">Comparar anos</span>.</li><li>Em cima, escolhe <span class=\"ui\">Ano</span>.</li><li>Toca no primeiro ano (a azul) e escolhe um; depois toca no do lado (a laranja) e escolhe o outro ano.</li><li>Desce até ao cartão <span class=\"ui\">Dias de nevoeiro</span>: barras de cada mês dos dois anos, o total e uma tabela com a diferença.</li></ol><p class=\"tip\">Só compara entre dois anos, não com o normal. Para veres as horas de nevoeiro de cada mês de um ano, vai a <span class=\"ui\">Histórico</span> › <span class=\"ui\">Ano</span> e muda de ano com as setas.</p>"
+        },
+        {
+          "id": "llovido-este-ano-mas-que-el-pasado",
+          "q": "Choveu este ano mais ou menos do que no ano passado?",
+          "a": "<p>Comparar anos abre com o ano em curso face ao anterior, até à mesma data.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa e a chave de fendas), em cima à direita em qualquer separador.</li><li class=\"only-android\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa), em cima à direita em qualquer separador.</li><li>Entra em <span class=\"ui\">Comparar anos</span>: ao abrir já compara este ano com o anterior.</li><li>A frase de cima resume-o: por exemplo, «Até 19 de outubro, 2026 vai 1,0° mais quente do que 2025 e tem chovido 5 % mais».</li><li>Na tabela de números tens a chuva e os dias de chuva dos dois e, por baixo, o gráfico da chuva acumulada de cada ano.</li><li>Se preferires compará-lo com o normal, abre <span class=\"ui\">O ano face ao normal</span>; a partir daí, <span class=\"ui\">Comparar com outro ano</span> leva-te à mesma comparação.</li></ol><p class=\"tip\">Para contar o ano como as reservas de água, desde 1 de outubro, escolhe <span class=\"ui\">Hidrológico</span> em vez de <span class=\"ui\">Ano</span>.</p>"
+        },
+        {
+          "id": "comparar-invierno-con-los-anos-80",
+          "q": "Como comparo este inverno com os dos anos 80?",
+          "a": "<p>Comparar anos pode pôr uma estação frente à média de uma década inteira.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa e a chave de fendas), em cima à direita em qualquer separador.</li><li class=\"only-android\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa), em cima à direita em qualquer separador.</li><li>Entra em <span class=\"ui\">Comparar anos</span>.</li><li>Em cima, escolhe <span class=\"ui\">Estação</span> e, por baixo, <span class=\"ui\">Inverno</span>.</li><li>No primeiro seletor (a azul) deixa o inverno que quiseres, por exemplo «2025–26».</li><li>Toca no segundo seletor (a laranja) e escolhe <span class=\"ui\">Média 1980–1989</span>.</li><li>A frase, a tabela e os gráficos comparam os dois: temperatura, chuva, dias de geada, graus-dia de aquecimento…</li></ol><p class=\"tip\">O inverno vai de dezembro a fevereiro. Se estiver em curso, compara-se até à mesma data.</p>"
+        },
+        {
+          "id": "se-ha-calentado-mi-zona-desde-1940",
+          "q": "Como vejo se a minha zona aqueceu desde 1940?",
+          "a": "<p>Relatórios anuais mostra a temperatura de cada ano desde 1940 e quanto subiu por década.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa e a chave de fendas), em cima à direita em qualquer separador.</li><li class=\"only-android\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa), em cima à direita em qualquer separador.</li><li>Entra em <span class=\"ui\">Relatórios anuais</span> (da primeira vez, descarrega os dados desde 1940).</li><li>Mesmo em cima, <span class=\"ui\">As riscas do clima</span>: uma faixa por ano, azul se foi mais frio do que o normal e vermelha se foi mais quente.</li><li>Desce até <span class=\"ui\">Temperatura média de cada ano</span>: por baixo diz a tendência linear, por exemplo «sobe 0,4° por década desde 1940».</li><li>No seletor <span class=\"ui\">Ano completo</span> podes escolher um mês, para veres, por exemplo, só os meses de agosto.</li></ol><p class=\"tip\">O número dos últimos 30 anos é o mais fiável, porque os primeiros anos vêm muitas vezes da reanálise.</p>"
+        },
+        {
+          "id": "este-mes-ha-sido-de-los-mas-calidos",
+          "q": "Este mês foi dos mais quentes ou chuvosos de que há memória?",
+          "a": "<p>Efemérides e Recordes situam um mês face ao mesmo mês de todos os anos desde 1940.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa e a chave de fendas), em cima à direita em qualquer separador.</li><li class=\"only-android\">Toca no botão de <span class=\"ui\">Coisas úteis</span> (a chave inglesa), em cima à direita em qualquer separador.</li><li>Entra em <span class=\"ui\">Efemérides</span>: o cartão do mês fala do último mês completo e diz, por exemplo, «o mais quente desde 2022 (6.º de 87)», e o mesmo com a chuva e as nuvens.</li><li>Para veres os recordes absolutos do local (o mês mais quente, o mais chuvoso…), entra em <span class=\"ui\">Recordes</span>.</li><li>Para o comparares só com o mesmo mês do ano passado, vai a <span class=\"ui\">Histórico</span> › <span class=\"ui\">Mês</span>, escolhe o mês e olha para a comparação com o ano anterior, com os mesmos dias.</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "comparar-lugares",
+      "title": "Comparar locais",
+      "icon": "place",
+      "questions": [
+        {
+          "id": "tiempo-ahora-otro-lugar-sin-favoritos",
+          "q": "Que tempo faz agora noutro local sem o adicionar aos favoritos?",
+          "a": "<p>Podes ver o tempo de qualquer cidade, ao lado do teu, sem a guardar nos favoritos.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Comparar</span>, em baixo.</li><li>Toca no botão da direita, em cima (o verde-azulado): é o local com que se compara.</li><li>Escolhe <span class=\"ui\">Procurar outro local…</span> e escreve o nome da cidade.</li><li>Em cima vês o tempo de agora nos dois locais e, mais abaixo, <span class=\"ui\">Dados de hoje</span>, <span class=\"ui\">Hora a hora</span> e <span class=\"ui\">Dia a dia</span>.</li></ol><p class=\"tip\">Se o quiseres ver com todos os separadores, toca no nome do local mesmo em cima e escolhe <span class=\"ui\">Procurar outro local…</span>: passa a ser o local principal sem ser adicionado aos favoritos, e fica nesse menu com uma lupa para voltares a ele.</p>"
+        },
+        {
+          "id": "donde-hara-mejor-tiempo-fin-de-semana",
+          "q": "Onde vai estar melhor tempo este fim de semana, aqui ou na terra?",
+          "a": "<p>O separador Comparar põe os próximos 7 dias dos dois locais lado a lado.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Comparar</span>.</li><li>Toca no botão da direita, em cima, e escolhe o outro local: <span class=\"ui\">Localização atual</span>, um favorito ou <span class=\"ui\">Procurar outro local…</span>.</li><li>Desce até <span class=\"ui\">Dia a dia</span> e olha para <span class=\"ui\">Dias anteriores e próximos</span>: cada dia tem o ícone, a máxima e a mínima dos dois locais na mesma linha.</li><li>Por baixo, os gráficos comparam as máximas e mínimas, o vento, a precipitação, a qualidade do ar e o pólen de cada dia. Mantém o dedo e desliza-o para veres os dados dos dois locais numa pequena janela.</li></ol><p class=\"tip\">O botão ⇄ do centro troca os dois locais. O da esquerda é o local principal: se o mudares aqui, muda também em <span class=\"ui\">Hoje</span>, <span class=\"ui\">Previsão</span> e <span class=\"ui\">Histórico</span>.</p>"
+        },
+        {
+          "id": "llueve-mas-en-mi-ciudad-o-en-otra",
+          "q": "Chove mais na minha cidade ou na dos meus pais?",
+          "a": "<p>A ferramenta Comparar lugares por anos dá-te a chuva média dos dois sítios desde 1940 e a sua diferença.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Comparar lugares por anos</span>.</li><li>Em cima, toca em cada botão para escolheres os dois locais: entre os teus favoritos ou com <span class=\"ui\">Procurar outro local…</span>. A seta do meio troca-os.</li><li>Se te pedir para descarregares os dados desde 1940 de algum local, toca em <span class=\"ui\">Descarregar</span> (é só uma vez).</li><li>Lê a frase de cima («…é em média 5,8° mais quente do que… e chove 12 % mais») e, em <span class=\"ui\">Em números</span>, as linhas <span class=\"ui\">Chuva</span> e <span class=\"ui\">Dias de chuva</span> com a sua <span class=\"ui\">Diferença</span>.</li><li>Mais abaixo, o gráfico <span class=\"ui\">Chuva de cada ano</span> mostra os dois locais ano a ano, com a sua tendência.</li></ol><p class=\"tip\">Se um local tem estação meteorológica próxima e o outro não, parte da diferença pode dever-se a isso: por baixo da ferramenta diz-se que estação usa cada local.</p>"
+        },
+        {
+          "id": "comparar-clima-dos-lugares-un-mes",
+          "q": "Como comparo o clima de dois sítios num mês concreto, por exemplo em agosto?",
+          "a": "<p>Em Comparar lugares por anos podes ficar só com um mês de cada ano.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Comparar lugares por anos</span> e põe em cima os dois locais.</li><li>No seletor <span class=\"ui\">Período</span>, troca <span class=\"ui\">Ano completo</span> pelo mês que te interessa.</li><li>A frase, <span class=\"ui\">Em números</span> e todos os gráficos passam a ser desse mês de cada ano (por exemplo, todos os meses de agosto desde 1940): temperatura média, máxima e mínima médias, chuva e rajada máxima.</li><li>Arrasta o dedo na horizontal sobre um gráfico para veres numa pequena janela o valor de cada local nesse ano.</li></ol><p class=\"tip\">Só contam os meses completos: o mês em curso não entra até terminar.</p>"
+        },
+        {
+          "id": "donde-se-respira-mejor-aire",
+          "q": "Em qual de dois locais se respira melhor ar ou há mais pólen?",
+          "a": "<p>Comparar lugares por anos compara também a qualidade do ar desde 2013 e o pólen desde 2021.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Comparar lugares por anos</span> e põe em cima os dois locais.</li><li>Desce até à qualidade do ar. Se faltar a de algum local, toca em <span class=\"ui\">Descarregar</span> (descarrega-se só uma vez).</li><li>Uma frase diz que local tem em média melhor ar, com o seu índice europeu, e os gráficos comparam ano a ano o índice, cada poluente e os dias de ar mau.</li><li>Por baixo, só na Europa, <span class=\"ui\">Índice de pólen médio</span> e <span class=\"ui\">Dias com pólen alto</span> de cada ano.</li></ol><p class=\"tip\">Para o ar e o pólen de hoje e dos próximos dias, usa o separador <span class=\"ui\">Comparar</span>: em <span class=\"ui\">Hora a hora</span> e em <span class=\"ui\">Dia a dia</span> há gráficos de qualidade do ar e de pólen dos dois locais.</p>"
+        },
+        {
+          "id": "historico-records-de-otro-lugar",
+          "q": "Como vejo o histórico ou os recordes de outro local?",
+          "a": "<p>O Histórico e as Coisas úteis trabalham com o local principal, o que aparece mesmo em cima; basta mudá-lo.</p><ol class=\"steps\"><li>Toca no nome do local, mesmo em cima, em qualquer separador.</li><li>Escolhe <span class=\"ui\">Localização atual</span>, um dos teus favoritos ou <span class=\"ui\">Procurar outro local…</span> (o local procurado não é adicionado aos favoritos).</li><li>Abre <span class=\"ui\">Histórico</span> ou <span class=\"ui\">Coisas úteis</span>: agora tudo é desse local, e cada ferramenta tem o seu nome por baixo do título.</li><li>Quando terminares, volta a tocar no nome de cima e escolhe o teu local de sempre.</li></ol><p class=\"tip\">Se for a primeira vez que vês esse local numa ferramenta de Coisas úteis, vai pedir-te para descarregares os seus dados desde 1940.</p>"
+        }
+      ]
+    },
+    {
+      "id": "pasado",
+      "title": "O tempo que fez",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "tiempo-que-hizo-el-dia-que-naci",
+          "q": "Que tempo fez no dia em que nasci?",
+          "a": "<p>Pode consultar-se qualquer dia desde 1 de janeiro de 1940, com a sua posição face ao mesmo dia de todos os anos.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">O tempo que fez no dia…</span>.</li><li>Toca na data da linha <span class=\"ui\">Dia</span> e escolhe o dia (ao entrar está o mesmo dia de há um ano).</li><li>Vês o céu, a máxima e a mínima, a chuva, o vento, a humidade, as nuvens e a pressão, face ao normal e com a posição desse dia («a 50.ª mais alta em 86 anos»).</li><li>No fim, os recordes dessa data: a máxima mais alta, a mínima mais baixa e o dia de mais chuva.</li></ol><p class=\"tip\">Se o dia que procuras foi noutra cidade, muda antes o local tocando no seu nome mesmo em cima. Para que a app to lembre todos os anos, aponta-o em <span class=\"ui\">Datas a recordar</span>, em Coisas úteis.</p>"
+        },
+        {
+          "id": "dia-mas-caluroso-desde-que-hay-datos",
+          "q": "Qual foi o dia mais quente desde que há dados?",
+          "a": "<p>A ferramenta Recordes dá os recordes absolutos do local desde 1940: dias, meses, anos e períodos.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Recordes</span>. Se te pedir para descarregares os dados desde 1940, toca em <span class=\"ui\">Descarregar</span>.</li><li>No bloco <span class=\"ui\">Dias</span>, olha para <span class=\"ui\">O dia mais quente (máxima)</span>. Aí estão também o mais frio, a noite mais quente, o dia mais chuvoso, o de mais neve ou a rajada de vento mais forte.</li><li>Toca no recorde para veres os 4 seguintes.</li><li>Mais abaixo, <span class=\"ui\">Meses</span> e <span class=\"ui\">Anos</span> dão o mês e o ano mais quente, frio, chuvoso, seco… e <span class=\"ui\">Períodos</span>, o período mais longo sem chover.</li></ol><p class=\"tip\">Com a data de cima (<span class=\"ui\">Até</span>) vês os recordes tal como estavam num dia concreto. Se o que procuras é o recorde de uma data do ano (o 15 de agosto mais quente), usa <span class=\"ui\">Efemérides</span>.</p>"
+        },
+        {
+          "id": "dias-de-niebla-mes-pasado",
+          "q": "Quantos dias de nevoeiro houve no mês passado?",
+          "a": "<p>A vista Ano do Histórico conta os dias de nevoeiro de cada mês, com as observações do aeroporto mais próximo.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Histórico</span> e, em cima, escolhe <span class=\"ui\">Ano</span>.</li><li>Se o mês passado era de outro ano, muda o ano com as setas ou tocando nele.</li><li>Desce até ao gráfico <span class=\"ui\">Dias de nevoeiro</span>: cada barra é um mês, com o seu número de dias por cima. Mantém o dedo sobre a barra para veres o dado numa pequena janela.</li><li>Logo por baixo, <span class=\"ui\">Horas de nevoeiro</span> dá as horas de nevoeiro de cada mês.</li></ol><p class=\"tip\">Para o veres dia a dia, vai a <span class=\"ui\">Histórico</span> › <span class=\"ui\">Mês</span>, escolhe o mês e desce até ao gráfico <span class=\"ui\">Horas de nevoeiro</span>: uma barra por dia. É preciso um aeroporto a menos de 25 km; se não houver, as horas são estimadas com o modelo (desde 2022) e uma nota indica-o.</p>"
+        },
+        {
+          "id": "ultima-ola-de-frio",
+          "q": "Quando foi a última onda de frio?",
+          "a": "<p>A ferramenta de ondas e períodos lista todos os episódios desde 1940, os mais longos e os mais recentes.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Ondas de calor, de frio e períodos secos</span>.</li><li>Em cima, toca em <span class=\"ui\">Frio</span> (ou <span class=\"ui\">Calor</span> para as ondas de calor e <span class=\"ui\">Seca</span> para os períodos sem chover).</li><li>Desce até <span class=\"ui\">As últimas</span>: as 5 mais recentes, com as suas datas, a mínima mais baixa e os seus dias.</li><li>Em <span class=\"ui\">As mais longas</span> estão as 10 mais longas desde 1940, e o gráfico mostra os dias de onda de cada ano.</li></ol><p class=\"tip\">Se houver uma onda em curso, um cartão indica-o em cima. O limiar de onda depende de cada local e é indicado no próprio ecrã.</p>"
+        },
+        {
+          "id": "tiempo-un-dia-concreto-reciente",
+          "q": "Que tempo fez exatamente num dia de há umas semanas?",
+          "a": "<p>O Histórico guarda a ficha de cada dia com todos os seus dados, o normal e o que estava previsto.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Histórico</span> e, em cima, escolhe <span class=\"ui\">Mês</span>.</li><li>Muda de mês com as setas ou toca no nome do mês para escolheres mês e ano diretamente (até 1940).</li><li>Na lista de dias, toca no dia que queres.</li><li>Na sua ficha vês a chuva, o vento, as rajadas, a humidade, a pressão, a nebulosidade e o nevoeiro, <span class=\"ui\">Comparado com o normal</span>, <span class=\"ui\">Previsão e realidade</span> (desde 2024) e <span class=\"ui\">Os dias à volta</span>.</li></ol><p class=\"tip\">Na lista, a etiqueta vermelha ou azul de cada dia (+4°, −2°) diz quanto mais quente ou mais frio foi do que o normal para essa data.</p>"
+        },
+        {
+          "id": "cuantos-dias-sin-llover",
+          "q": "Há quantos dias não chove e qual foi o período seco mais longo?",
+          "a": "<p>A ferramenta de períodos secos conta os dias seguidos sem chover e compara-os com todos os anos desde 1940.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Ondas de calor, de frio e períodos secos</span> e toca em <span class=\"ui\">Seca</span>, em cima.</li><li>Se houver um período em curso de 7 dias ou mais, um cartão indica-o: «Já são 23 dias sem chover (desde 2 de outubro)».</li><li>O gráfico mostra o período seco mais longo de cada ano, com o normal numa linha cinzenta; por baixo, o mais longo deste ano face ao normal.</li><li>Em <span class=\"ui\">As mais longas</span> estão os 10 períodos secos mais longos desde 1940.</li></ol><p class=\"tip\">Em <span class=\"ui\">Hoje</span> também aparece uma frase quando já são 10 dias ou mais sem chover, e <span class=\"ui\">Recordes</span> › <span class=\"ui\">Períodos</span> dá o período mais longo sem chover de todo o histórico.</p>"
+        }
+      ]
+    },
+    {
+      "id": "fiabilidad",
+      "title": "A previsão acerta?",
+      "icon": "target",
+      "questions": [
+        {
+          "id": "cuanto-falla-la-prevision-donde-vivo",
+          "q": "Quanto falha a previsão onde vivo?",
+          "a": "<p>A ferramenta Fiabilidade compara o que se previa para cada dia com o que aconteceu de facto no teu local.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Fiabilidade</span>, no fim da lista.</li><li>Em cima, escolhe o período: <span class=\"ui\">7 dias</span>, <span class=\"ui\">30 dias</span>, <span class=\"ui\">90 dias</span> ou <span class=\"ui\">Tudo</span>.</li><li>O resumo diz quanto falha em média a máxima e a mínima com 1, 3 e 7 dias de antecedência, em que parte dos dias acertou (±2°) e se aqui a previsão costuma ficar aquém ou passar-se.</li><li>Mais abaixo, <span class=\"ui\">Por tipo de dia</span> diz se falha mais nos dias de chuva, de calor ou de geada.</li></ol><p class=\"tip\">O real é o medido na estação mais próxima; cada dia tem a sua marca («AEMET», «NOAA», «Estação» ou «Estimativa»). Os dias mais recentes aparecem como «Pendente» até a estação enviar o seu dado.</p>"
+        },
+        {
+          "id": "que-se-preveia-para-ayer",
+          "q": "O que se previa para ontem e o que aconteceu afinal?",
+          "a": "<p>Como mudou a previsão mostra o que se previa para um dia desde 15 dias antes e o que aconteceu.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Como mudou a previsão</span>: abre-se diretamente em ontem.</li><li>Escolhe em cima o separador do dado: <span class=\"ui\">Temperatura</span>, <span class=\"ui\">Vento</span>, <span class=\"ui\">Chuva</span>, <span class=\"ui\">Céu</span> ou <span class=\"ui\">Ar e pólen</span>.</li><li>Em cada gráfico, a linha é o que se previa em cada um dos 15 dias anteriores e o losango com a linha tracejada, o que aconteceu. Desliza o dedo para veres cada previsão, o real e o erro.</li><li>Por baixo de cada gráfico, uma frase diz a partir de quantos dias antes a previsão acertou.</li></ol><p class=\"tip\">Também podes lá chegar a partir de <span class=\"ui\">Histórico</span>: toca num dia da lista e, na sua ficha, olha para <span class=\"ui\">Previsão e realidade</span> ou toca em <span class=\"ui\">Como mudou a previsão deste dia</span> (se estiver a 15 dias ou menos de hoje).</p>"
+        },
+        {
+          "id": "con-cuantos-dias-de-antelacion-fiarse",
+          "q": "Com quantos dias de antecedência posso confiar na previsão?",
+          "a": "<p>Fiabilidade mostra como cresce o erro à medida que a previsão é feita com mais dias de antecedência.</p><ol class=\"steps\"><li class=\"only-ios\">Toca no botão da chave inglesa e da chave de fendas, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li class=\"only-android\">Toca no botão da chave inglesa, em cima à direita (entre o sino e o <span class=\"ui\">?</span>), para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Fiabilidade</span> e, em cima, um período longo (<span class=\"ui\">90 dias</span> ou <span class=\"ui\">Tudo</span>).</li><li>Olha para o gráfico <span class=\"ui\">Erro médio segundo a antecedência</span>: o erro da máxima (laranja) e da mínima (azul) com cada número de dias de antecedência.</li><li>Mantém o dedo sobre o gráfico e desliza-o para veres o erro de cada antecedência. Onde a linha dispara é a partir de quando deixa de ser fiável no teu local.</li><li>Para a chuva, desce até <span class=\"ui\">Acerta na chuva?</span>: em que parte dos dias em que choveu se previa chuva, conforme a antecedência.</li></ol><p class=\"tip\">As cópias das previsões de 8 a 15 dias só existem desde que usas a app, por isso essa parte do gráfico vai-se preenchendo com o tempo.</p>"
+        },
+        {
+          "id": "acierta-la-lluvia-dia-a-dia",
+          "q": "Como vejo dia a dia se acertou a chuva que se anunciava?",
+          "a": "<p>O separador Previsto vs real desenha a chuva prevista e a real de cada dia, com o seu erro.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Previsto vs real</span>, em baixo.</li><li>Na fila <span class=\"ui\">Antecedência</span>, em cima, escolhe com quantos dias de antecedência foi feita a previsão (de <span class=\"ui\">1 dia</span> a <span class=\"ui\">15 dias</span>; desliza a fila para veres todas).</li><li>Desce até <span class=\"ui\">Chuva</span>: a chuva real em linha contínua e a prevista em linha pontilhada e, por baixo, o erro de cada dia.</li><li>Desliza o dedo pelo gráfico para veres o previsto, o real e o erro de cada dia.</li><li>No fim da secção, o resumo dá a percentagem de dias em que acertou se ia chover ou não.</li></ol><p class=\"tip\">No mesmo separador estão também <span class=\"ui\">Temperaturas</span>, <span class=\"ui\">Vento</span>, <span class=\"ui\">Nevoeiro</span>, <span class=\"ui\">Trovoadas</span>, <span class=\"ui\">Qualidade do ar</span> e <span class=\"ui\">Pólen</span>, com o mesmo esquema.</p>"
+        },
+        {
+          "id": "acerto-la-prevision-de-tormentas",
+          "q": "A previsão acertou quando anunciava trovoadas?",
+          "a": "<p>A secção Trovoadas de Previsto vs real marca cada dia como acerto, falso alarme ou trovoada não prevista.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Previsto vs real</span>.</li><li>Em <span class=\"ui\">Antecedência</span>, escolhe 7 dias ou menos (as previsões passadas de trovoada só chegam até aí).</li><li>Desce até <span class=\"ui\">Trovoadas</span>: a faixa de dias marca a verde os acertos, a laranja os falsos alarmes e a vermelho as trovoadas que não foram previstas.</li><li>Desliza o dedo pela faixa para veres a data e como correu cada dia; a frase de cima e o resumo dão as percentagens.</li></ol><p class=\"tip\">É preciso um aeroporto a menos de 25 km, que é onde se observam as trovoadas. A secção <span class=\"ui\">Nevoeiro</span>, logo acima, faz o mesmo com as horas de nevoeiro.</p>"
+        }
+      ]
+    },
+    {
+      "id": "planificar",
+      "title": "Planear viagens e eventos",
+      "icon": "map",
+      "questions": [
+        {
+          "id": "tiempo-habitual-semana-viaje",
+          "q": "Que tempo costuma fazer em Roma na segunda semana de maio?",
+          "a": "<p>O planeador diz-te o que costuma acontecer numa semana concreta do ano em qualquer local, com os últimos 30 anos.</p><ol class=\"steps\"><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) e entra em <span class=\"ui\">Planeador de viagens e eventos</span>.</li><li>Toca no nome do local (com o ícone do alfinete) e escolhe <span class=\"ui\">Procurar outro local…</span>; escreve «Roma».</li><li>Em <span class=\"ui\">Primeiro dia</span>, escolhe o primeiro dia da semana (por exemplo, 8 de maio). Por baixo vês «Semana de… a…»: vale qualquer ano.</li><li>Se te aparecer <span class=\"ui\">São precisos os dados desde 1940</span>, toca em <span class=\"ui\">Descarregar</span>: é só uma vez por local.</li><li>Lê a frase de cima («O normal nessa semana…») e as linhas: <span class=\"ui\">Máxima média</span>, <span class=\"ui\">Mínima média</span> com os seus recordes, <span class=\"ui\">Probabilidade de dia de chuva</span>, <span class=\"ui\">Dia de sol</span>, <span class=\"ui\">Nebulosidade média</span>…</li></ol><p class=\"tip\">Não é uma previsão. Para saberes de onde vem cada número, toca em <span class=\"ui\">Como se estima? Toca para ver a explicação</span> mesmo em cima.</p>"
+        },
+        {
+          "id": "mejor-semana-boda-aire-libre",
+          "q": "Que semana é melhor para um casamento ao ar livre?",
+          "a": "<p>Compara várias semanas candidatas no planeador e fica com a de menos chuva e temperaturas mais agradáveis.</p><ol class=\"steps\"><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) › <span class=\"ui\">Planeador de viagens e eventos</span> e escolhe o local do casamento.</li><li>Em <span class=\"ui\">Primeiro dia</span>, põe o início da primeira semana que te interessa.</li><li>Aponta <span class=\"ui\">Probabilidade de dia de chuva</span>, <span class=\"ui\">Chuva forte (10 mm ou mais)</span>, <span class=\"ui\">Dia de sol</span>, <span class=\"ui\">Máxima média</span> e, se aparecerem, <span class=\"ui\">Calor (30° ou mais)</span> e <span class=\"ui\">Vento forte (rajadas de 60 km/h)</span>.</li><li>Desce até <span class=\"ui\">Trovoada</span>, <span class=\"ui\">Granizo</span> e <span class=\"ui\">Poeira</span>: é a probabilidade na estação mais próxima.</li><li>Muda <span class=\"ui\">Primeiro dia</span> para a semana candidata seguinte e compara. O botão <span class=\"ui\">Hoje</span> volta à semana atual.</li></ol><p class=\"tip\">A trovoada, o granizo e a poeira são calculados por meses: duas semanas do mesmo mês dão o mesmo nessas linhas.</p>"
+        },
+        {
+          "id": "polen-y-aire-en-una-fecha",
+          "q": "Quanto pólen e que qualidade do ar costuma haver numa data concreta?",
+          "a": "<p>O planeador também dá o pólen e a qualidade do ar habituais dessa semana, com os anos anteriores.</p><ol class=\"steps\"><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) › <span class=\"ui\">Planeador de viagens e eventos</span>.</li><li>Escolhe o local e, em <span class=\"ui\">Primeiro dia</span>, a data.</li><li>Desce até <span class=\"ui\">Qualidade do ar habitual</span>: o nível mais frequente, o índice europeu médio e os <span class=\"ui\">Dias com alguma hora moderada ou pior</span>.</li><li>Logo por baixo, separado por uma linha, o pólen: «Pólen habitual nessa semana…» com o seu nível e os <span class=\"ui\">Dias com pólen alto</span>.</li></ol><p class=\"tip\">O pólen só existe na Europa e desde 2021; fora da época aparece «Nada». A qualidade do ar, desde 2013 na Europa.</p>"
+        },
+        {
+          "id": "comparar-clima-mi-ciudad-y-destino",
+          "q": "Como comparo o clima da minha cidade com o do sítio para onde me vou mudar ou viajar?",
+          "a": "<p>Comparar lugares por anos põe dois locais frente a frente, ano a ano desde 1940, no ano inteiro ou num mês.</p><ol class=\"steps\"><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) › <span class=\"ui\">Comparar lugares por anos</span>.</li><li>Em cima, toca em cada botão de local para escolheres os dois (um favorito ou <span class=\"ui\">Procurar outro local…</span>); a seta troca-os.</li><li>Em <span class=\"ui\">Período</span>, deixa <span class=\"ui\">Ano completo</span> ou escolhe o mês da viagem.</li><li>Lê a frase de resumo (qual é mais quente e quanto chove mais ou menos) e a tabela de números.</li><li>Desce pelos gráficos de temperatura, chuva, rajadas e, desde 2013, qualidade do ar e pólen; desliza o dedo por um para veres cada ano.</li></ol>"
+        },
+        {
+          "id": "tiempo-destino-proximos-dias",
+          "q": "Como vejo a previsão do meu destino sem perder a da minha cidade?",
+          "a": "<p>O separador Comparar mostra dois locais ao mesmo tempo: o de agora, as próximas horas e 7 dias antes e depois.</p><ol class=\"steps\"><li>Vai ao separador <span class=\"ui\">Comparar</span>.</li><li>Toca no botão do local da direita e escolhe um favorito ou <span class=\"ui\">Procurar outro local…</span> para o teu destino.</li><li>Desce até <span class=\"ui\">Hora a hora</span> para as próximas horas (temperatura, chuva, vento, ar e pólen).</li><li>Mais abaixo, em <span class=\"ui\">Dia a dia</span>, tens os 7 dias anteriores e os 7 próximos dos dois locais.</li></ol><p class=\"tip\">O local da esquerda é o principal: se o mudares, muda também em Hoje, Previsão e Histórico.</p>"
+        },
+        {
+          "id": "tiempo-que-hizo-en-destino-tal-dia",
+          "q": "Que tempo fez no meu destino nesse mesmo dia em anos anteriores?",
+          "a": "<p>Com «O tempo que fez no dia…» vês qualquer dia desde 1940 e em que posição ficou face aos outros anos.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, toca no nome do local em cima e escolhe o destino (ou <span class=\"ui\">Procurar outro local…</span>).</li><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) › <span class=\"ui\">O tempo que fez no dia…</span>.</li><li>Em <span class=\"ui\">Dia</span>, escolhe a data do ano passado (ou de qualquer ano desde 1940).</li><li>Olha para o céu, a máxima, a mínima, a chuva e o vento face ao normal, e os recordes dessa data se os dados desde 1940 estiverem descarregados.</li></ol><p class=\"tip\">Esta ferramenta usa o local da app; só o planeador e as de comparar locais deixam escolher outro lá dentro.</p>"
+        }
+      ]
+    },
+    {
+      "id": "aire",
+      "title": "Ar, pólen e saúde",
+      "icon": "wind",
+      "questions": [
+        {
+          "id": "ver-polen-hoy-y-proximos-dias",
+          "q": "Como vejo o pólen de hoje e o dos próximos dias?",
+          "a": "<p>O pólen de agora está em Hoje e a sua previsão, em Previsão (só na Europa).</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até à secção <span class=\"ui\">Qualidade do ar</span>.</li><li>No fim está <span class=\"ui\">Pólen</span>: o <span class=\"ui\">Índice de pólen</span> (de 0 a 5, com o tipo que predomina) e cada tipo: <span class=\"ui\">Gramíneas</span>, <span class=\"ui\">Oliveira</span>, <span class=\"ui\">Bétula</span>… Toca num para saberes a partir de quanto dá sintomas.</li><li>Para as próximas horas, em <span class=\"ui\">Hora a hora</span> de Hoje há uma barra por hora com o índice de pólen e uma frase que o compara com ontem e amanhã.</li><li>Para os próximos dias, vai a <span class=\"ui\">Previsão</span> › <span class=\"ui\">Próximos dias</span> e escolhe <span class=\"ui\">Pólen</span> na fila de gráficos.</li></ol><p class=\"tip\">A previsão do pólen só chega a uns 4 dias.</p>"
+        },
+        {
+          "id": "aire-limpio-para-correr",
+          "q": "Como sei se o ar está limpo para sair a correr?",
+          "a": "<p>A secção Qualidade do ar dá-te o nível de agora com um conselho e a previsão hora a hora para escolheres o melhor momento.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">Qualidade do ar</span>.</li><li>Olha para o nível (<span class=\"ui\">Boa</span>, <span class=\"ui\">Aceitável</span>, <span class=\"ui\">Moderada</span>…) e o conselho que o acompanha.</li><li>Desliza o dedo pelo gráfico <span class=\"ui\">Previsão do índice europeu, hora a hora</span>: quanto mais baixa e mais verde a barra, melhor.</li><li>Toca no seu botão ⓘ: em cima diz-te a pior e a melhor hora das próximas 24 e, se for preciso, o melhor momento para fazer exercício ao ar livre.</li></ol><p class=\"tip\">Se tens alergia, olha também para o pólen, no fim da mesma secção.</p>"
+        },
+        {
+          "id": "meses-con-mas-polen",
+          "q": "Em que meses costuma haver mais pólen na minha zona?",
+          "a": "<p>Histórico › Ano mostra o índice de pólen médio de cada mês e os dias com pólen alto, com a média dos anos que há.</p><ol class=\"steps\"><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) › <span class=\"ui\">Relatórios anuais</span> e desce até <span class=\"ui\">Qualidade do ar de cada ano</span>: toca em <span class=\"ui\">Descarregar</span> (só uma vez por local).</li><li>Vai ao separador <span class=\"ui\">Histórico</span> e escolhe <span class=\"ui\">Ano</span> em cima.</li><li>Desce, por baixo dos poluentes, até <span class=\"ui\">Índice de pólen</span> e <span class=\"ui\">Dias com pólen alto</span>.</li><li>A linha cinzenta de cada mês é a sua média nos anos com dados: os meses com a linha mais alta são os de mais pólen.</li><li>Toca no ano de cima ou usa as setas para veres outros anos.</li></ol><p class=\"tip\">Só há pólen na Europa e desde 2021.</p>"
+        },
+        {
+          "id": "comparar-polen-entre-anos",
+          "q": "Houve este ano mais pólen do que no ano passado?",
+          "a": "<p>Comparar anos põe frente a frente a qualidade do ar e o pólen de dois anos no mesmo período.</p><ol class=\"steps\"><li>Toca no botão de ferramentas de cima (<span class=\"ui\">Coisas úteis</span>) › <span class=\"ui\">Comparar anos</span>.</li><li>Em cima, escolhe o período (o ano, uma estação ou um mês) e os dois anos; abre com o ano em curso face ao anterior.</li><li>Desce até ao fim, a <span class=\"ui\">Qualidade do ar</span>: a frase diz qual teve melhor ar.</li><li>Por baixo, o cartão <span class=\"ui\">Pólen</span> compara o <span class=\"ui\">Índice de pólen médio</span> e os <span class=\"ui\">Dias com pólen alto</span> dos dois anos.</li></ol><p class=\"tip\">Se o ano estiver em curso, os dois comparam-se até à mesma data. O pólen, só na Europa e desde 2021.</p>"
+        },
+        {
+          "id": "aviso-polen-o-contaminacion",
+          "q": "Como faço para a app me avisar quando houver muito pólen ou poluição?",
+          "a": "<p>Há duas notificações que se ativam nas Definições.</p><ol class=\"steps\"><li>Toca na roda dentada de cima (<span class=\"ui\">Definições</span>) e entra em <span class=\"ui\">Avisos</span>.</li><li>Ativa <span class=\"ui\">Pólen alto</span> e escolhe em <span class=\"ui\">Avisar a partir de</span> o nível: moderado, alto ou muito alto.</li><li>Ativa <span class=\"ui\">Poluição do ar</span>: avisa se algum poluente vai chegar ao seu limiar nas próximas 12 horas.</li><li class=\"only-android\">Se o Android te pedir permissão para as notificações, aceita ou o aviso não chegará.</li></ol><p class=\"tip\">Chegam no máximo uma vez por dia, não antes das 7:00, para o local escolhido na app.</p>"
+        },
+        {
+          "id": "horas-peligrosas-al-sol",
+          "q": "A que horas é perigoso estar ao sol hoje?",
+          "a": "<p>O gráfico da altura do sol marca as horas de perigo pelo índice UV ou pelo calor.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">O céu agora</span>.</li><li>Por baixo do Sol está o gráfico <span class=\"ui\">Altura do sol hoje</span>.</li><li>As barras amarelas, laranja ou vermelhas marcam as horas de perigo; a legenda explica cada cor.</li><li>Mantém o dedo e desliza-o para veres a hora e a altura do sol.</li><li>Se quiseres um aviso todas as manhãs, ativa <span class=\"ui\">Perigo ao sol (UV e calor)</span> em <span class=\"ui\">Definições</span> › <span class=\"ui\">Avisos</span>.</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "cielo",
+      "title": "Céu: sol, lua e planetas",
+      "icon": "sun",
+      "questions": [
+        {
+          "id": "hora-puesta-sol-dia-viaje",
+          "q": "A que horas se põe o sol no dia da minha viagem?",
+          "a": "<p>A janela de dados astronómicos do ano dá o nascer e o pôr do sol de qualquer dia do ano em curso.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, toca no nome do local em cima e escolhe o teu destino (ou <span class=\"ui\">Procurar outro local…</span>).</li><li>Desce até <span class=\"ui\">O céu agora</span> e toca no botão do sol no horizonte, junto à bússola.</li><li>Em <span class=\"ui\">Nascer, pôr e meio-dia solar</span>, desliza o dedo até ao dia da viagem.</li><li>Em cima aparecem os dados desse dia: nascer, pôr, meio-dia solar, horas de luz e a Lua.</li></ol><p class=\"tip\">Só abrange o ano em curso. Se a viagem for nos próximos dias, também o vês em Previsão › Próximos dias, tocando no dia.</p>"
+        },
+        {
+          "id": "cuando-hay-luna-llena",
+          "q": "Quando há lua cheia?",
+          "a": "<p>A próxima lua cheia aparece em Hoje, e as do resto do ano, na janela do Sol e da Lua.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">O céu agora</span>: junto à Lua diz «Próxima lua cheia» e «Próxima lua nova».</li><li>Para veres mais à frente, toca no botão do sol no horizonte e procura o gráfico <span class=\"ui\">A Lua: parte iluminada</span>.</li><li>Desliza o gráfico para o lado para mudares de mês: a lua cheia e a nova são desenhadas maiores.</li><li>Se quiseres que te avise, em <span class=\"ui\">Definições</span> › <span class=\"ui\">Eventos</span> ativa <span class=\"ui\">Lua cheia</span> e escolhe com quantos dias de antecedência.</li></ol>"
+        },
+        {
+          "id": "que-planetas-se-ven-esta-noche",
+          "q": "Que planetas se veem esta noite?",
+          "a": "<p>Podes ver os planetas que estão agora acima do horizonte e a sua altura ao longo de toda a noite.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">O céu agora</span>: em <span class=\"ui\">Planetas acima do horizonte agora</span> aparecem com a sua direção e altura.</li><li>Toca num planeta para saberes se já se pode ver, como reconhecê-lo e se está alto ou baixo.</li><li>Para o resto da noite, toca no botão do sol no horizonte e desce até <span class=\"ui\">Altura dos planetas</span>.</li><li>Cada linha é um planeta: acima da linha do horizonte e fora da zona sombreada do dia, vê-se.</li></ol><p class=\"tip\">Para outra noite, desliza o dedo por qualquer gráfico de cima até esse dia; o dos planetas muda para essa data.</p>"
+        },
+        {
+          "id": "encontrar-planeta-o-luna-en-el-cielo",
+          "q": "Como encontro um planeta, uma estrela ou a Lua no céu?",
+          "a": "<p>A bússola guia-te até ao astro: para onde olhar e quanto levantar o telemóvel.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">O céu agora</span> e toca no botão da bússola.</li><li>Em cima escolhe o que ver: planetas, estrelas ou constelações, e «Visíveis» ou «Todos».</li><li>Roda e levanta o telemóvel até o astro ficar à frente; a barra de inclinação diz quanto o subir.</li><li>Se aparecer um aviso laranja, move o telemóvel desenhando um oito ou calibra-a com o Sol ou a Lua.</li></ol>"
+        },
+        {
+          "id": "noche-buena-para-ver-estrellas",
+          "q": "Como sei que noite é boa para ver estrelas?",
+          "a": "<p>A app pode avisar-te das noites limpas, de noite cerrada e sem Lua a incomodar.</p><ol class=\"steps\"><li>Toca na roda dentada (<span class=\"ui\">Definições</span>) e entra em <span class=\"ui\">Eventos</span>.</li><li>Em <span class=\"ui\">O céu</span>, ativa <span class=\"ui\">Boa noite para ver estrelas</span> e escolhe o mínimo de horas seguidas que queres.</li><li>Quando chegar uma noite assim (hoje ou amanhã), di-lo com uma mensagem no sino, com a hora de início e de fim.</li><li>Nesta mesma noite, toca na Lua em <span class=\"ui\">O céu agora</span>: diz-te se a sua luz tapa as estrelas mais fracas.</li></ol>"
+        },
+        {
+          "id": "dia-mas-corto-y-horas-de-luz",
+          "q": "Quantas horas de luz há cada dia e qual é o dia mais curto do ano?",
+          "a": "<p>O gráfico de horas de luz mostra o ano todo, com os solstícios e equinócios marcados.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, desce até <span class=\"ui\">O céu agora</span> e toca no botão do sol no horizonte.</li><li>Procura o gráfico <span class=\"ui\">Horas de luz cada dia</span>: a linha azul é hoje e as vermelhas, os equinócios e solstícios.</li><li>Desliza o dedo pelo gráfico: em cima aparecem as horas de luz, o nascer e o pôr do dia que assinalas.</li><li>Para voltares a hoje, toca em <span class=\"ui\">Hoje</span> nesse quadro de cima.</li></ol>"
         }
       ]
     },
     {
       "id": "avisos",
-      "title": "Avisos",
+      "title": "Avisos e mensagens da app",
       "icon": "bell",
       "questions": [
         {
-          "id": "que-avisos-salen-arriba",
-          "q": "Que avisos aparecem em cima em Hoje?",
-          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p>"
+          "id": "avisar-si-va-a-llover",
+          "q": "Como faço para me avisar se vai começar a chover?",
+          "a": "<p>Ativa o aviso que te envia uma notificação quando vai começar a chover ou a nevar na próxima hora.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span>, em cima à esquerda em qualquer separador, para abrires as <span class=\"ui\">Definições</span>.</li><li>Toca na linha <span class=\"ui\">Avisos</span>.</li><li>Ativa o interruptor <span class=\"ui\">Chuva na próxima hora</span>.</li><li class=\"only-ios\">Da primeira vez, o iPhone pede-te permissão para as notificações: permite-as. Se as recusaste, toca em <span class=\"ui\">Abrir Definições</span> para o mudar.</li><li class=\"only-android\">Se o Android te pedir permissão para as notificações, permite-as. Se estiverem desativadas, toca em <span class=\"ui\">Abrir Definições</span> para o mudar.</li></ol><p class=\"tip\">Na secção <span class=\"ui\">Mais avisos</span> do mesmo ecrã tens também <span class=\"ui\">A chuva vai parar</span> (quando vai parar) e <span class=\"ui\">Chuva muito intensa</span>. Todos são para o local escolhido na app.</p>"
+        },
+        {
+          "id": "resumen-del-fin-de-semana",
+          "q": "Como recebo um resumo do tempo do fim de semana?",
+          "a": "<p>O aviso Fim de semana conta-te na sexta-feira à tarde como vão ser o sábado e o domingo e qual é melhor para sair.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span> e depois em <span class=\"ui\">Avisos</span>.</li><li>Desce até à secção <span class=\"ui\">Mais avisos</span>.</li><li>Ativa <span class=\"ui\">Fim de semana</span>. Com o seu <span class=\"ui\">ⓘ</span> vês o que diz a mensagem e quando chega.</li><li>Chega na sexta-feira a partir das 15:00 (ou no sábado até às 12:00); ao tocares nele abre-se <span class=\"ui\">Previsão</span>.</li></ol><p class=\"tip\">Se preferires um resumo da semana toda, ativa <span class=\"ui\">Previsão da semana</span> (na segunda-feira de manhã) e <span class=\"ui\">Resumo da semana</span> (no domingo à noite), no mesmo ecrã.</p>"
+        },
+        {
+          "id": "resumen-del-dia-por-la-noche",
+          "q": "Como recebo todas as noites um resumo de como foi o dia?",
+          "a": "<p>O aviso Resumo do dia envia-te à noite a máxima, a mínima, a chuva e como acertou a previsão dessa manhã.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span> e depois em <span class=\"ui\">Avisos</span>.</li><li>Ativa <span class=\"ui\">Resumo do dia</span>.</li><li>Em <span class=\"ui\">Hora</span>, logo por baixo, escolhe a partir de que hora chega (das 20:00 às 23:00).</li><li>Se também quiseres saber de manhã como vai ser o dia, ativa <span class=\"ui\">Previsão do dia</span>.</li></ol><p class=\"tip\">Ao tocares no resumo abre-se <span class=\"ui\">Fiabilidade</span>, em Coisas úteis, para veres quanto acerta a previsão no teu local.</p>"
+        },
+        {
+          "id": "avisar-luna-llena-o-helada",
+          "q": "Como faço para me avisar com dias de antecedência de uma lua cheia, uma geada ou um dia muito chuvoso?",
+          "a": "<p>Os Eventos avisam-te com a antecedência que escolheres de coisas do céu e do tempo; chegam como mensagem ao sino.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span> e depois na linha <span class=\"ui\">Eventos</span>.</li><li>Ativa o evento que quiseres: <span class=\"ui\">Lua cheia</span>, <span class=\"ui\">Geada esta noite</span>, <span class=\"ui\">Dia muito chuvoso</span>, <span class=\"ui\">Boa noite para ver estrelas</span>, <span class=\"ui\">Planeta visível</span>…</li><li>Escolhe com quanta antecedência em <span class=\"ui\">Avisar … dias antes</span> (de 0 a 30 dias os do céu e até 7 os do tempo).</li><li>Se tiver limiar (por exemplo <span class=\"ui\">Chuva a partir de</span> ou <span class=\"ui\">Mínima até</span>), ajusta-o por baixo.</li><li>O aviso aparece no <span class=\"ui\">sino</span>, em cima à direita; com <span class=\"ui\">Ver na app</span> vais ao dia ou ao céu de Hoje.</li></ol><p class=\"tip\">Os eventos não chegam como notificação, só como mensagem. Cada um tem o seu ⓘ com a explicação completa.</p>"
+        },
+        {
+          "id": "borrar-mensajes-antiguos",
+          "q": "Como apago as mensagens antigas do sino?",
+          "a": "<p>Podes apagar as mensagens uma a uma ou muitas de uma vez, por tipo e por datas.</p><ol class=\"steps\"><li>Toca no <span class=\"ui\">sino</span>, em cima à direita em qualquer separador.</li><li>Toca no <span class=\"ui\">caixote do lixo</span> de cima para abrires <span class=\"ui\">Apagar mensagens</span>.</li><li>Em <span class=\"ui\">Tipo</span>, deixa <span class=\"ui\">Todas</span> ou escolhe só um tipo (por exemplo, <span class=\"ui\">Chuva na próxima hora</span>).</li><li>Ajusta <span class=\"ui\">Desde</span> e <span class=\"ui\">Até</span>: ao abrir vão da mensagem mais antiga até ontem.</li><li>Toca em <span class=\"ui\">Apagar (N)</span> e confirma. Não se pode desfazer.</li><li class=\"only-ios\">Para apagares só uma, desliza-a para a esquerda e toca em <span class=\"ui\">Apagar</span>.</li><li class=\"only-android\">Para apagares só uma, mantém-na premida e toca em <span class=\"ui\">Apagar</span>.</li></ol><p class=\"tip\">As mensagens ficam guardadas 90 dias e depois desaparecem sozinhas. No menu de ordenação tens também <span class=\"ui\">Marcar todas como lidas</span>.</p>"
+        },
+        {
+          "id": "mensaje-sin-notificacion",
+          "q": "Como tiro a notificação de um aviso mas continuo a ver a mensagem no sino?",
+          "a": "<p>Os avisos principais ficam sempre como mensagem no sino: o seu interruptor só decide se, além disso, chega a notificação.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span> e depois em <span class=\"ui\">Avisos</span>.</li><li>Desativa o interruptor do aviso, por exemplo <span class=\"ui\">Dias pouco habituais</span> ou <span class=\"ui\">Pólen alto</span>: continuas a vê-lo como mensagem no <span class=\"ui\">sino</span>.</li><li class=\"only-ios\">Para que chegue sem som em vez de a tirares, vai às Definições do iPhone › Notificações › Weather Then &amp; Next.</li><li class=\"only-android\">Para que um tipo de aviso chegue sem som em vez de o tirares, vai às Definições do Android, às notificações da app: cada aviso tem o seu próprio canal com o mesmo nome do seu interruptor.</li></ol><p class=\"tip\">Atenção: <span class=\"ui\">Previsão do dia</span>, <span class=\"ui\">Previsão da semana</span>, <span class=\"ui\">Resumo da semana</span> e os de <span class=\"ui\">Mais avisos</span> só chegam se estiverem ativados, nem como mensagem nem como notificação.</p>"
+        }
+      ]
+    },
+    {
+      "id": "widgets",
+      "title": "Widgets, Siri e partilhar",
+      "icon": "widget",
+      "questions": [
+        {
+          "id": "anadir-widget",
+          "q": "Como ponho um widget da app no ecrã principal?",
+          "a": "<p>Os widgets mostram o tempo sem abrir a app; adicionam-se a partir do ecrã principal do telemóvel.</p><ol class=\"steps\"><li class=\"only-ios\">Mantém o dedo num espaço livre do ecrã principal até os ícones se mexerem e toca em <span class=\"ui\">Editar</span> › <span class=\"ui\">Adicionar widget</span>.</li><li class=\"only-android\">Mantém o dedo num espaço livre do ecrã principal e toca em <span class=\"ui\">Widgets</span>.</li><li>Procura a app «Weather Then &amp; Next».</li><li class=\"only-ios\">Desliza para escolheres o widget e o tamanho, toca em <span class=\"ui\">Adicionar widget</span> e coloca-o. Toca em <span class=\"ui\">OK</span> para terminar.</li><li class=\"only-android\">Mantém o dedo sobre o widget e arrasta-o para o ecrã (nalguns telemóveis, toca nele e toca em <span class=\"ui\">Adicionar</span>). Se se abrir <span class=\"ui\">Local do widget</span>, escolhe o seu local.</li><li class=\"only-android\">Para lhe mudares o tamanho, mantém o dedo sobre ele e arrasta as suas margens.</li></ol><p class=\"tip\">Os widgets O ano face ao normal, Efeméride do dia e Riscas do clima precisam dos dados desde 1940 do local: abre-os uma vez em Coisas úteis e toca em Descarregar.</p>"
+        },
+        {
+          "id": "widget-con-otro-lugar",
+          "q": "Como ponho um widget com um local diferente do da app?",
+          "a": "<p>Cada widget pode fixar o seu próprio local: por exemplo, um da tua casa e outro de onde passas férias.</p><ol class=\"steps\"><li>Adiciona antes esse local aos teus favoritos (<span class=\"ui\">roda dentada</span> › <span class=\"ui\">Adicionar local</span>).</li><li class=\"only-ios\">No ecrã principal, mantém o dedo sobre o widget e toca em <span class=\"ui\">Editar widget</span>.</li><li class=\"only-android\">No ecrã principal, mantém o dedo sobre o widget e toca no <span class=\"ui\">lápis</span> (ou nas definições do widget, conforme o telemóvel).</li><li class=\"only-ios\">Em <span class=\"ui\">Local</span>, escolhe um dos teus favoritos, a <span class=\"ui\">Localização atual</span> ou <span class=\"ui\">Local escolhido na app</span>.</li><li class=\"only-android\">Em <span class=\"ui\">Local do widget</span>, escolhe um dos teus favoritos, a <span class=\"ui\">Localização atual</span> ou <span class=\"ui\">Local escolhido na app</span>.</li></ol><p class=\"tip\"><span class=\"only-ios\">Se acabaste de adicionar o favorito e não aparece na lista, abre a app uma vez. </span>Com «Local escolhido na app», o widget muda sempre que mudas de local na app.</p>"
+        },
+        {
+          "id": "widget-pantalla-de-bloqueo",
+          "platform": "ios",
+          "q": "Como ponho a temperatura no ecrã bloqueado?",
+          "a": "<p>Há dois widgets para o ecrã bloqueado do iPhone: Temperatura agora e Qualidade do ar.</p><ol class=\"steps\"><li>Com o iPhone desbloqueado, mantém o dedo sobre o ecrã bloqueado e toca em <span class=\"ui\">Personalizar</span>.</li><li>Escolhe o ecrã bloqueado e toca no quadro dos widgets, por baixo da hora (ou na data, por cima, para o formato numa linha).</li><li>Procura «Weather Then &amp; Next» e escolhe <span class=\"ui\">Temperatura agora</span> ou <span class=\"ui\">Qualidade do ar</span> no formato que quiseres (redondo, retangular ou numa linha).</li></ol><p class=\"tip\">Temperatura agora mostra também a máxima, a mínima e o que vem nas próximas 3 horas.</p>"
+        },
+        {
+          "id": "preguntar-a-siri-si-va-a-llover",
+          "platform": "ios",
+          "q": "Como pergunto à Siri se vai chover?",
+          "a": "<p>A Siri responde com os dados da app sem a abrir; não é preciso configurar nada.</p><ol class=\"steps\"><li>Abre a app pelo menos uma vez, para que deixe os dados dos teus locais.</li><li>Diz «Siri, vai chover em Weather Then &amp; Next?». A frase tem de incluir o nome da app.</li><li>Para outro dos teus locais, diz o nome: «Vai chover em Sevilha em Weather Then &amp; Next?».</li><li>Para veres todas as perguntas que entende, toca na <span class=\"ui\">roda dentada</span> e, em <span class=\"ui\">Siri e Atalhos</span>, no botão dos atalhos da app: abre-se a app Atalhos com as nove perguntas.</li></ol><p class=\"tip\">Outras perguntas úteis: «O que visto em Weather Then &amp; Next?» ou «Quanto choveu este ano em Weather Then &amp; Next?». Na app Atalhos podes pô-las no ecrã principal ou no botão de Ação.</p>"
+        },
+        {
+          "id": "compartir-tiempo-de-hoy",
+          "q": "Como partilho o tempo de hoje como imagem?",
+          "a": "<p>O cartão do tempo de agora tem um botão que cria uma imagem do dia para enviares ou guardares.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Hoje</span>.</li><li>No cartão grande do tempo de agora, toca no botão de <span class=\"ui\">partilhar</span>, em baixo à esquerda (o da direita é o mapa).</li><li>Escolhe a quem ou para onde enviá-la, ou guarda-a nas tuas fotos.</li></ol><p class=\"tip\">A imagem tem o local e a data, como está hoje face ao normal e face a ontem, o tempo de agora, a máxima e a mínima com as normais e a chuva prevista.</p>"
+        },
+        {
+          "id": "compartir-resumen-del-mes",
+          "q": "Como partilho um resumo de como foi o mês ou a semana?",
+          "a": "<p>O Resumo mensal/semanal cria um cartão com a frase e os números do período, pronto a enviar.</p><ol class=\"steps\"><li>Toca no botão de ferramentas, em cima à direita, para abrires <span class=\"ui\">Coisas úteis</span>.</li><li>Escolhe <span class=\"ui\">Resumo mensal/semanal</span>.</li><li>Em cima, escolhe <span class=\"ui\">Mês</span> ou <span class=\"ui\">Semana</span> e avança com as setas até ao período que quiseres (pode chegar-se até 1940).</li><li>Toca em <span class=\"ui\">Partilhar como imagem</span>.</li></ol><p class=\"tip\">Outras ferramentas também partilham imagem: as riscas do clima em Relatórios anuais e Como mudou a previsão, com o botão de partilhar de cima.</p>"
+        }
+      ]
+    },
+    {
+      "id": "ajustes",
+      "title": "Locais e definições",
+      "icon": "settings",
+      "questions": [
+        {
+          "id": "anadir-lugar-a-favoritos",
+          "q": "Como adiciono um local aos favoritos, e como o ordeno ou apago?",
+          "a": "<p>Os teus locais favoritos geram-se nas Definições e depois escolhem-se a partir de qualquer separador.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span>, em cima à esquerda.</li><li>Na lista de locais, toca em <span class=\"ui\">Adicionar local</span>.</li><li>Escreve o nome da cidade ou da vila e escolhe o correto na lista (cada um com a sua região e o seu país).</li><li class=\"only-ios\">Para os ordenares, mantém o dedo sobre um e arrasta-o; para o apagares, desliza-o para a esquerda.</li><li class=\"only-android\">Para os ordenares ou apagares, toca no menu <span class=\"ui\">⋮</span> à direita do local: <span class=\"ui\">Subir</span>, <span class=\"ui\">Descer</span> ou <span class=\"ui\">Apagar</span>.</li></ol><p class=\"tip\">Os favoritos têm vantagens: a app guarda todos os dias uma cópia da sua previsão para saber quanto acerta, e podem fixar-se nos widgets.</p>"
+        },
+        {
+          "id": "cambiar-a-fahrenheit-o-millas",
+          "q": "Como mudo para graus Fahrenheit, milhas por hora ou polegadas?",
+          "a": "<p>As unidades escolhem-se separadamente para cada dado e valem para toda a app, os widgets e os avisos.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span>.</li><li>Desce até <span class=\"ui\">Unidades</span>.</li><li>Em <span class=\"ui\">Temperatura</span>, escolhe <span class=\"ui\">Fahrenheit</span>.</li><li>Em <span class=\"ui\">Vento</span>, escolhe <span class=\"ui\">mph</span> (ou m/s ou nós); em <span class=\"ui\">Precipitação</span>, <span class=\"ui\">Polegadas</span>; e em <span class=\"ui\">Pressão</span>, inHg ou mmHg se quiseres.</li></ol><p class=\"tip\">Os limiares dos avisos e da roupa recomendada (30° para um dia de calor, 60 km/h de rajadas…) passam sozinhos para a unidade escolhida.</p>"
+        },
+        {
+          "id": "que-estacion-usa",
+          "q": "De que estação vem a temperatura de agora e onde o vejo?",
+          "a": "<p>A temperatura de agora é a medida na estação mais próxima; a app diz-te qual e a que distância está.</p><ol class=\"steps\"><li>Abre o separador <span class=\"ui\">Hoje</span>: por baixo do tempo de agora indica-se a estação e a que horas mediu.</li><li>Toca no cartão do tempo de agora para abrires a sua janela.</li><li>Desce até <span class=\"ui\">De onde vem cada dado</span>: em <span class=\"ui\">Temperatura</span> vês a estação, a sua rede, a quantos km está, a que horas mediu e o que dava o modelo.</li><li>Para veres de onde vem o que aconteceu em cada dia (por exemplo, «Medido pela NOAA em…»), toca na <span class=\"ui\">roda dentada</span> e em <span class=\"ui\">Dados guardados</span>.</li></ol><p class=\"tip\">Em Espanha e França podes usar as estações da AEMET ou da Météo-France pondo a tua chave gratuita em <span class=\"ui\">Observações de estações</span>, nas Definições.</p>"
+        },
+        {
+          "id": "poner-clave-aemet",
+          "q": "Como ponho a minha chave da AEMET para ver as suas estações e avisos?",
+          "a": "<p>Com a tua chave gratuita da AEMET a app usa o que é medido nas suas estações e os seus avisos oficiais.</p><ol class=\"steps\"><li>Toca na <span class=\"ui\">roda dentada</span> e, em <span class=\"ui\">Observações de estações</span>, toca em <span class=\"ui\">AEMET (só Espanha)</span>.</li><li>Segue os 4 passos de «Como obter a chave»: o botão abre a página da AEMET OpenData, onde a pedes com o teu e-mail.</li><li>Copia a chave que te chega por e-mail (um texto longo que começa por «eyJ»).</li><li>Volta à app, toca em <span class=\"ui\">Colar</span> e depois em <span class=\"ui\">Verificar e guardar</span>.</li></ol><p class=\"tip\">A chave da AEMET caduca a cada 3 meses: a app avisa-te com uma mensagem no sino. A Météo-France (França) e a OpenAQ (qualidade do ar) põem-se da mesma forma.</p>"
+        },
+        {
+          "id": "ajustar-ropa-recomendada",
+          "q": "Como faço para a roupa recomendada se ajustar a quanto sou friorento ou calorento?",
+          "a": "<p>A roupa que Hoje recomenda pode ajustar-se a ti, dizendo se passaste frio ou calor ou mudando os seus limites.</p><ol class=\"steps\"><li>Em <span class=\"ui\">Hoje</span>, toca no texto azul de uma recomendação («Se saíres agora») e diz se passaste calor ou frio: a app aprende o teu ajuste pessoal.</li><li>Para mudares os limites à mão, toca na <span class=\"ui\">roda dentada</span> e, em <span class=\"ui\">Roupa recomendada</span>, em <span class=\"ui\">Configurar roupa recomendada</span>.</li><li>Muda cada limite com <span class=\"ui\">−</span> e <span class=\"ui\">+</span> (casaco, camisola, guarda-chuva, óculos de sol, protetor…); os alterados aparecem a azul.</li><li>Para desfazeres tudo, toca em <span class=\"ui\">Voltar aos valores por omissão</span>, no fim.</li></ol><p class=\"tip\">A Siri também usa estes limites ao responder a «O que visto?» (só iPhone).</p>"
         }
       ]
     }

@@ -1,43 +1,433 @@
 {
   "categories": [
     {
-      "id": "datos",
-      "title": "Daten und Quellen",
-      "icon": "data",
+      "id": "hoy",
+      "title": "Heute und die nächsten Stunden",
+      "icon": "cloud",
       "questions": [
         {
-          "id": "de-donde-salen-los-datos",
-          "q": "Woher kommen die Daten?",
-          "a": "<p>Beispielfrage: Hier steht später die endgültige Antwort.</p><p>Antworten können <strong>Fettdruck</strong>, Links, Listen und Hinweise enthalten:</p><ul><li>Ein Listenpunkt.</li><li>Ein weiterer Punkt.</li></ul><p class=\"tip\">Das ist ein hervorgehobener Hinweis.</p>"
+          "id": "lluvia-proxima-hora",
+          "q": "Wie erfahre ich, ob es in der nächsten Stunde regnet?",
+          "a": "<p>Die App sagt dir auf die Minute, wann es in den nächsten 2 Stunden zu regnen anfängt oder aufhört.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Heute</span>.</li><li>Wenn Regen kommt, erscheint unter dem aktuellen Wetter in Blau <span class=\"ui\">Hinweise für die nächsten 12 Stunden</span>: Tippe darauf, um zu diesem Abschnitt zu springen.</li><li>Die erste Karte ist <span class=\"ui\">Regen in den nächsten 2 Stunden</span>: ein Satz wie „In etwa 25 Minuten fängt es an zu regnen“ oder „In 1 Std. 15 Min. hört es auf zu regnen“.</li><li>Das Diagramm darunter zeigt den Regen in 15-Minuten-Abschnitten; die senkrechte Linie ist jetzt.</li><li>Damit die App dich von selbst warnt, schalte <span class=\"ui\">Einstellungen</span> (das Zahnrad) › <span class=\"ui\">Hinweise</span> › <span class=\"ui\">Regen in der nächsten Stunde</span> ein.</li></ol><p class=\"tip\">Regnet es in den nächsten 2 Stunden nicht, erscheint die Karte nicht. Die Abschnitte werden mit dem Regenradar abgeglichen.</p>"
         },
         {
-          "id": "desde-cuando-hay-datos",
-          "q": "Seit wann gibt es Daten zum vergangenen Wetter?",
-          "a": "<p>Beispielfrage: Hier steht später die endgültige Antwort.</p>"
+          "id": "que-ropa-me-pongo-esta-tarde",
+          "q": "Was ziehe ich an, wenn ich heute Nachmittag rausgehe?",
+          "a": "<p>Die App empfiehlt dir, was du anziehen und mitnehmen solltest, je nachdem, um wie viel Uhr du heute rausgehst.</p><ol class=\"steps\"><li>Scrolle im Tab <span class=\"ui\">Heute</span> bis zum Satz <span class=\"ui\">Wenn du jetzt rausgehst</span>: Das ist die Kleidung, wenn du sofort losgehst.</li><li>Tippe auf <span class=\"ui\">Wenn du später rausgehst</span>, um die Empfehlungen für andere Uhrzeiten von heute aufzuklappen (in 1 und 2 Stunden und danach alle 2 Stunden bis 22:00).</li><li>Such die Uhrzeit, zu der du losgehst, zum Beispiel „Um 17:00: …“, mit der Kleidung und dem, was du mitnehmen solltest (Schirm, Sonnenbrille, Sonnencreme, Wasser …).</li><li>Tippe auf das <span class=\"ui\">ⓘ</span> daneben, um zu sehen, warum sie dir das empfiehlt.</li></ol><p class=\"tip\">Frierst du schnell oder ist dir oft warm, tippe auf den blauen Text der Empfehlung und wähle <span class=\"ui\">Zu warm angezogen: mir war heiß</span> oder <span class=\"ui\">Zu leicht: mir war kalt</span>: Die App lernt daraus.</p>"
+        },
+        {
+          "id": "avisos-oficiales-de-mi-zona",
+          "q": "Wo sehe ich die amtlichen Warnungen für meine Gegend?",
+          "a": "<p>Die gelben, orangen und roten Warnungen des Wetterdienstes erscheinen unter Heute, wenn eine gilt oder erwartet wird.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Heute</span>.</li><li>Direkt unter dem aktuellen Wetter, bei <span class=\"ui\">Amtliche Warnungen</span>, steht jede Warnung mit dem Wetterereignis, dem Zeitraum, wer sie herausgibt, und dem Gebiet.</li><li>Tippe auf das <span class=\"ui\">ⓘ</span> einer Warnung, um zu sehen, was ihre Stufe bedeutet, und die vollständige Beschreibung zu lesen.</li><li>Für eine Benachrichtigung bei jeder neuen Warnung geh zu <span class=\"ui\">Einstellungen</span> › <span class=\"ui\">Hinweise</span> und schalte <span class=\"ui\">Amtliche Warnungen</span> ein.</li><li>Außerdem bleiben sie in den Mitteilungen unter der Glocke oben rechts gespeichert.</li></ol><p class=\"tip\">Erscheint keine, gibt es für deine Gegend keine Warnungen. In Spanien und Frankreich kommen sie vom nationalen Wetterdienst (AEMET oder Météo-France), wenn du dessen Schlüssel in den <span class=\"ui\">Einstellungen</span> einträgst; sonst von MeteoAlarm.</p>"
+        },
+        {
+          "id": "hoy-hace-mas-calor-de-lo-normal",
+          "q": "Wie erfahre ich, ob es heute wärmer ist als normal für die Jahreszeit?",
+          "a": "<p>Heute vergleicht die Tagesmitteltemperatur mit dem Normalwert für dieses Datum (Mittel 1991 bis 2020).</p><ol class=\"steps\"><li>Scrolle im Tab <span class=\"ui\">Heute</span> bis zu den Sätzen, die den Tag vergleichen, unter der Kleidungsempfehlung.</li><li>Der erste sagt, um wie viel das heutige Mittel über oder unter dem Normalen liegen wird.</li><li>Tippe darauf, um <span class=\"ui\">Heute im Vergleich zum Normalen</span> zu öffnen: Mittel, Höchst- und Tiefstwert von heute und die Normalwerte, und ob der Unterschied groß oder klein ist.</li><li>Um zu sehen, welchen Platz heute unter allen Jahren seit 1940 einnehmen würde, öffne <span class=\"ui\">Nützliches</span> › <span class=\"ui\">An diesem Tag</span>: Die Karte von heute sagt zum Beispiel „Heute wäre der 40. kälteste seit 1940“.</li></ol><p class=\"tip\">Die beiden anderen Sätze vergleichen heute mit gestern und morgen mit heute.</p>"
+        },
+        {
+          "id": "a-que-hora-habra-niebla-hoy",
+          "q": "Um wie viel Uhr gibt es heute Nebel?",
+          "a": "<p>Die App sagt dir, wie viele Nebelstunden heute erwartet werden und in welchen Zeitabschnitten.</p><ol class=\"steps\"><li>Such im Tab <span class=\"ui\">Heute</span> das Feld <span class=\"ui\">Nebel</span> neben dem Feld <span class=\"ui\">Sichtweite</span>: Es zeigt die Nebelstunden von heute und ihre Zeitabschnitte, zum Beispiel „0:00–5:00 · Vorhersage“.</li><li>Gibt es in den nächsten 12 Stunden Nebel, erscheint ganz unten bei <span class=\"ui\">Hinweise für die nächsten 12 Stunden</span> die Karte <span class=\"ui\">Nebel</span> mit den Uhrzeiten und der geringsten Sichtweite.</li><li>Um ihn Stunde für Stunde bis übermorgen zu sehen, geh zu <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Stündlich</span> und wähle in der Diagrammauswahl <span class=\"ui\">Sichtweite</span>: Die dunkelgrauen Balken sind Nebel (unter 1 km).</li></ol><p class=\"tip\">Für die nächsten Tage wähle unter <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span> in der Auswahl <span class=\"ui\">Nebelstunden</span>.</p>"
+        },
+        {
+          "id": "mejor-hora-para-hacer-deporte-por-el-aire",
+          "q": "Wann gehe ich am besten Sport machen, um sauberere Luft zu atmen?",
+          "a": "<p>Die stündliche Vorhersage der Luftqualität zeigt dir, wann die Luft in den nächsten 24 Stunden am besten ist.</p><ol class=\"steps\"><li>Scrolle im Tab <span class=\"ui\">Heute</span> bis <span class=\"ui\">Luftqualität</span>.</li><li>Sieh dir das Diagramm <span class=\"ui\">Vorhersage des europäischen Index, Stunde für Stunde</span> an: Jeder Balken ist eine Stunde; je niedriger und grüner, desto besser die Luft.</li><li>Fahr mit dem Finger darüber, um Wert und Stufe jeder Stunde zu sehen.</li><li>Tippe auf sein <span class=\"ui\">ⓘ</span>: Oben stehen die schlechteste und die beste Stunde, ob es besser oder schlechter wird und, falls nötig, die beste Zeit für Sport im Freien.</li></ol><p class=\"tip\">Wenn du Allergiker bist: Im selben Abschnitt steht der Pollenindex; in Europa erscheint er auch stündlich im Diagramm Stunde für Stunde unter Heute.</p>"
         }
       ]
     },
     {
       "id": "prevision",
-      "title": "Vorhersage",
-      "icon": "cloud",
+      "title": "Die Vorhersage für die nächsten Tage",
+      "icon": "chart",
       "questions": [
         {
-          "id": "por-que-cambia-la-prevision",
-          "q": "Warum ändert sich die Vorhersage von einem Tag auf den anderen?",
-          "a": "<p>Beispielfrage: Hier steht später die endgültige Antwort.</p>"
+          "id": "prevision-hora-a-hora-pasado-manana",
+          "q": "Wie sehe ich die stündliche Vorhersage für übermorgen?",
+          "a": "<p>Die Ansicht Stündlich reicht Stunde für Stunde bis zum Ende von übermorgen.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Vorhersage</span>.</li><li>Wähle oben <span class=\"ui\">Stündlich</span>.</li><li>Scrolle in der Stundenliste nach unten bis übermorgen: Jede Zeile hat Uhrzeit, Wetter, Temperatur, Regen und Wind.</li><li>Im Diagramm oben markiert der graue Streifen die Stunden, die in der Liste zu sehen sind; halte den Finger auf das Diagramm und fahr darüber, um die Daten jeder Stunde zu sehen.</li><li>Mit der Diagrammauswahl (der Reihe von Tasten oben) kannst du einen anderen Wert anzeigen: Regenwahrscheinlichkeit, Wind, Gewitter, Sichtweite …</li></ol><p class=\"tip\">Für die Tage danach gibt es keine stündlichen Details: Nutze <span class=\"ui\">Nächste Tage</span> und tippe auf den Tag, um seine Seite zu öffnen.</p>"
+        },
+        {
+          "id": "seguridad-de-que-llueva-un-dia",
+          "q": "Wie sicher ist es, dass es am Samstag regnet?",
+          "a": "<p>Die Regenwahrscheinlichkeit jedes Tages zusammen mit der erwarteten Menge zeigt dir, wie sehr du dich darauf verlassen kannst.</p><ol class=\"steps\"><li>Such unter <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span> den Samstag in der Liste: Unter dem Symbol steht in Blau die Regenwahrscheinlichkeit (ab 20 %).</li><li>Im Diagramm <span class=\"ui\">Temperatur</span> ist die hellblaue Säule die Wahrscheinlichkeit und der blaue Balken die erwarteten mm: Hohe Säule und niedriger Balken bedeutet wahrscheinlichen Nieselregen; niedrige Säule und hoher Balken kräftige, aber unsichere Schauer.</li><li>Tippe auf den Samstag, um seine Seite zu öffnen: In der Liste der Tageswerte stehen die höchste <span class=\"ui\">Regenwahrscheinlichkeit</span> seiner Stunden und der erwartete <span class=\"ui\">Niederschlag</span>.</li><li>Um zu erfahren, wie gut der Regen hier je nach Vorlauf vorhergesagt wird, öffne <span class=\"ui\">Nützliches</span> › <span class=\"ui\">Zuverlässigkeit</span> und sieh dir <span class=\"ui\">Stimmt der Regen?</span> an.</li></ol><p class=\"tip\">Die ersten 3 oder 4 Tage sind recht zuverlässig; ab einer Woche nimm es nur als Orientierung.</p>"
+        },
+        {
+          "id": "como-ha-cambiado-la-prevision-de-un-dia",
+          "q": "Wie sehe ich, wie sich die Vorhersage für einen bestimmten Tag verändert hat?",
+          "a": "<p>Das Werkzeug Wie sich die Vorhersage verändert hat zeigt, was für einen Tag ab 15 Tage vorher vorhergesagt wurde und, wenn er schon vorbei ist, was tatsächlich passiert ist.</p><ol class=\"steps\"><li>Öffne <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span> und tippe auf den Tag, der dich interessiert, um seine Seite zu öffnen.</li><li>Scrolle ganz nach unten und tippe auf <span class=\"ui\">Wie sich die Vorhersage für diesen Tag verändert hat</span> (erscheint, wenn der Tag höchstens 15 Tage von heute entfernt ist).</li><li>Wähle oben den Tab des Werts: <span class=\"ui\">Temperatur</span>, <span class=\"ui\">Wind</span>, <span class=\"ui\">Regen</span>, <span class=\"ui\">Himmel</span> oder <span class=\"ui\">Luft und Pollen</span>.</li><li>Jeder Punkt der Linie ist die Vorhersage von einem Tag; fahr mit dem Finger darüber, um Vorhersage, tatsächlichen Wert und Fehler zu sehen.</li><li>Für einen älteren Tag öffne es über <span class=\"ui\">Nützliches</span> › <span class=\"ui\">Wie sich die Vorhersage verändert hat</span> und tippe auf <span class=\"ui\">Zu einem Tag springen</span>.</li></ol><p class=\"tip\">Mit <span class=\"ui\">Vergleichen mit</span> siehst du gleichzeitig, wie sich die Vorhersage für diesen Tag an einem anderen deiner Orte verändert hat.</p>"
+        },
+        {
+          "id": "que-me-pongo-manana",
+          "q": "Was ziehe ich morgen oder übermorgen an?",
+          "a": "<p>Nächste Tage hat die Kleidungsempfehlung für morgen und übermorgen, für Vormittag, Nachmittag und Abend.</p><ol class=\"steps\"><li>Öffne <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span>.</li><li>Tippe in der schmalen Zeile oben auf <span class=\"ui\">Was anziehen</span>.</li><li>Es öffnet sich die <span class=\"ui\">Kleidungsempfehlung</span>: für jeden Zeitabschnitt die Kleidung und ob du Schirm, Gummistiefel, Sonnenbrille, Sonnencreme oder Wasser brauchst.</li><li>Tippe auf <span class=\"ui\">Schließen</span>, um zur Vorhersage zurückzukehren.</li></ol><p class=\"tip\">Die Grenzwerte jedes Kleidungsstücks kannst du unter <span class=\"ui\">Einstellungen</span> › <span class=\"ui\">Kleidungsempfehlung</span> ändern.</p>"
+        },
+        {
+          "id": "habra-tormenta-esta-semana",
+          "q": "Gibt es in den nächsten Tagen Gewitter?",
+          "a": "<p>Die App berechnet das Gewitterrisiko für jeden Tag und jede Stunde.</p><ol class=\"steps\"><li>Sieh dir unter <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span> die Liste an: Ein oranger Blitz neben dem Tag bedeutet mögliches Gewitter, ein roter wahrscheinliches.</li><li>Wähle in der Diagrammauswahl <span class=\"ui\">Gewitter</span>: Jeder Balken ist das Risiko des Tages, grau ohne Risiko, orange möglich und rot wahrscheinlich.</li><li>Um die Uhrzeit zu erfahren, geh zu <span class=\"ui\">Stündlich</span> und wähle auch dort <span class=\"ui\">Gewitter</span>: Stunde für Stunde bis übermorgen.</li><li>Ist es in den nächsten 12 Stunden, erscheint unter <span class=\"ui\">Heute</span> zusätzlich die Karte <span class=\"ui\">Gewitter</span> bei <span class=\"ui\">Hinweise für die nächsten 12 Stunden</span>, mit Hagelwarnung, falls nötig.</li></ol>"
+        },
+        {
+          "id": "ajustar-prevision-a-mi-lugar",
+          "q": "Hier ist es immer kälter als vorhergesagt. Kann ich die Vorhersage korrigieren?",
+          "a": "<p>Die angepasste Vorhersage korrigiert Höchst- und Tiefstwert um den Fehler, den das Modell an deinem Ort üblicherweise macht.</p><ol class=\"steps\"><li>Öffne <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span>.</li><li>Schalte in der schmalen Zeile oben rechts den Schalter <span class=\"ui\">Angepasst</span> ein.</li><li>Diagramm, Liste und die Seite jedes Tages zeigen dann die korrigierten Temperaturen; die Seite nennt auch den Wert des Modells ohne Anpassung.</li><li>Tippe auf sein <span class=\"ui\">ⓘ</span>, um zu sehen, wie stark die Vorhersage hier üblicherweise danebenliegt.</li></ol><p class=\"tip\">Erscheint der Schalter nicht, erklärt das <span class=\"ui\">ⓘ</span> warum: Es braucht eine Station in der Nähe und etwa 20 gemessene Tage, oder die Vorhersage stimmt schon gut. Wie weit sie Tag für Tag danebenliegt, zeigt der Tab <span class=\"ui\">Vorhersage vs. Ist</span>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "comparar-anos",
+      "title": "Jahre und Zeiträume vergleichen",
+      "icon": "history",
+      "questions": [
+        {
+          "id": "comparar-niebla-entre-dos-anos",
+          "q": "Wie vergleiche ich den Nebel eines Jahres mit dem eines anderen?",
+          "a": "<p>Jahre vergleichen hat eine Karte mit den Nebeltagen jedes Monats in beiden Jahren.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (Schraubenschlüssel und Schraubendreher).</li><li class=\"only-android\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (der Schraubenschlüssel).</li><li>Öffne <span class=\"ui\">Jahre vergleichen</span>.</li><li>Wähle oben <span class=\"ui\">Jahr</span>.</li><li>Tippe auf das erste Jahr (in Blau) und wähle eines; tippe dann auf das daneben (in Orange) und wähle das andere Jahr.</li><li>Scrolle bis zur Karte <span class=\"ui\">Nebeltage</span>: Balken für jeden Monat beider Jahre, die Summe und eine Tabelle mit dem Unterschied.</li></ol><p class=\"tip\">Verglichen wird nur zwischen zwei Jahren, nicht mit dem Normalen. Die Nebelstunden jedes Monats eines Jahres findest du unter <span class=\"ui\">Verlauf</span> › <span class=\"ui\">Jahr</span>; das Jahr wechselst du mit den Pfeilen.</p>"
+        },
+        {
+          "id": "llovido-este-ano-mas-que-el-pasado",
+          "q": "Hat es dieses Jahr mehr oder weniger geregnet als letztes Jahr?",
+          "a": "<p>Jahre vergleichen öffnet sich mit dem laufenden Jahr gegenüber dem vorigen, bis zum selben Datum.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (Schraubenschlüssel und Schraubendreher).</li><li class=\"only-android\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (der Schraubenschlüssel).</li><li>Öffne <span class=\"ui\">Jahre vergleichen</span>: Beim Öffnen vergleicht es schon dieses Jahr mit dem vorigen.</li><li>Der Satz oben fasst es zusammen, zum Beispiel: „Bis zum 19. Oktober ist 2026 um 1,0° wärmer als 2025, und es hat 5 % mehr geregnet“.</li><li>In der Zahlentabelle stehen Regen und Regentage beider Jahre, darunter das Diagramm mit dem aufsummierten Regen jedes Jahres.</li><li>Willst du es lieber mit dem Normalen vergleichen, öffne <span class=\"ui\">Das Jahr im Vergleich zum Normalwert</span>; von dort führt <span class=\"ui\">Mit einem anderen Jahr vergleichen</span> zum selben Vergleich.</li></ol><p class=\"tip\">Um das Jahr wie bei den Wasserreserven ab dem 1. Oktober zu zählen, wähle <span class=\"ui\">Hydrologisch</span> statt <span class=\"ui\">Jahr</span>.</p>"
+        },
+        {
+          "id": "comparar-invierno-con-los-anos-80",
+          "q": "Wie vergleiche ich diesen Winter mit denen der 80er-Jahre?",
+          "a": "<p>Jahre vergleichen kann eine Jahreszeit dem Mittel eines ganzen Jahrzehnts gegenüberstellen.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (Schraubenschlüssel und Schraubendreher).</li><li class=\"only-android\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (der Schraubenschlüssel).</li><li>Öffne <span class=\"ui\">Jahre vergleichen</span>.</li><li>Wähle oben <span class=\"ui\">Jahreszeit</span> und darunter <span class=\"ui\">Winter</span>.</li><li>Lass in der ersten Auswahl (in Blau) den gewünschten Winter stehen, zum Beispiel „2025–26“.</li><li>Tippe auf die zweite Auswahl (in Orange) und wähle <span class=\"ui\">Mittel 1980–1989</span>.</li><li>Satz, Tabelle und Diagramme vergleichen beide: Temperatur, Regen, Frosttage, Heizgradtage …</li></ol><p class=\"tip\">Der Winter geht von Dezember bis Februar. Läuft er noch, wird bis zum selben Datum verglichen.</p>"
+        },
+        {
+          "id": "se-ha-calentado-mi-zona-desde-1940",
+          "q": "Wie sehe ich, ob es in meiner Gegend seit 1940 wärmer geworden ist?",
+          "a": "<p>Jahresberichte zeigt die Temperatur jedes Jahres seit 1940 und wie stark sie pro Jahrzehnt gestiegen ist.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (Schraubenschlüssel und Schraubendreher).</li><li class=\"only-android\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (der Schraubenschlüssel).</li><li>Öffne <span class=\"ui\">Jahresberichte</span> (beim ersten Mal werden die Daten seit 1940 heruntergeladen).</li><li>Ganz oben die <span class=\"ui\">Klimastreifen</span>: ein Streifen pro Jahr, blau, wenn es kälter als normal war, rot, wenn es wärmer war.</li><li>Scrolle bis <span class=\"ui\">Mitteltemperatur pro Jahr</span>: Darunter steht der lineare Trend, zum Beispiel „plus 0,4° pro Jahrzehnt seit 1940“.</li><li>In der Auswahl <span class=\"ui\">Ganzes Jahr</span> kannst du einen Monat wählen, um zum Beispiel nur die Augustmonate zu sehen.</li></ol><p class=\"tip\">Der Wert der letzten 30 Jahre ist am zuverlässigsten, weil die frühen Jahre oft aus der Reanalyse stammen.</p>"
+        },
+        {
+          "id": "este-mes-ha-sido-de-los-mas-calidos",
+          "q": "War dieser Monat einer der wärmsten oder regenreichsten seit Menschengedenken?",
+          "a": "<p>An diesem Tag und Rekorde stellen einen Monat demselben Monat aller Jahre seit 1940 gegenüber.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (Schraubenschlüssel und Schraubendreher).</li><li class=\"only-android\">Tippe oben rechts in einem beliebigen Tab auf die Taste für <span class=\"ui\">Nützliches</span> (der Schraubenschlüssel).</li><li>Öffne <span class=\"ui\">An diesem Tag</span>: Die Monatskarte behandelt den letzten vollständigen Monat und sagt zum Beispiel „der wärmste seit 2022 (Platz 6 von 87)“, ebenso für Regen und Wolken.</li><li>Die absoluten Rekorde des Ortes (wärmster Monat, regenreichster …) findest du unter <span class=\"ui\">Rekorde</span>.</li><li>Um ihn nur mit demselben Monat des Vorjahres zu vergleichen, geh zu <span class=\"ui\">Verlauf</span> › <span class=\"ui\">Monat</span>, wähle den Monat und sieh dir den Vergleich mit dem Vorjahr an, mit denselben Tagen.</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "comparar-lugares",
+      "title": "Orte vergleichen",
+      "icon": "place",
+      "questions": [
+        {
+          "id": "tiempo-ahora-otro-lugar-sin-favoritos",
+          "q": "Wie ist das Wetter gerade an einem anderen Ort, ohne ihn zu den Favoriten hinzuzufügen?",
+          "a": "<p>Du kannst das Wetter jeder Stadt neben deinem sehen, ohne sie in den Favoriten zu speichern.</p><ol class=\"steps\"><li>Öffne unten den Tab <span class=\"ui\">Vergleich</span>.</li><li>Tippe oben rechts auf die Taste (die blaugrüne): Das ist der Ort, mit dem verglichen wird.</li><li>Wähle <span class=\"ui\">Anderen Ort suchen …</span> und gib den Namen der Stadt ein.</li><li>Oben siehst du das aktuelle Wetter an beiden Orten und weiter unten <span class=\"ui\">Daten von heute</span>, <span class=\"ui\">Stunde für Stunde</span> und <span class=\"ui\">Tag für Tag</span>.</li></ol><p class=\"tip\">Willst du ihn mit allen Tabs sehen, tippe ganz oben auf den Ortsnamen und wähle <span class=\"ui\">Anderen Ort suchen …</span>: Er wird zum Hauptort, ohne zu den Favoriten hinzugefügt zu werden, und bleibt mit einer Lupe in diesem Menü, damit du zu ihm zurückkehren kannst.</p>"
+        },
+        {
+          "id": "donde-hara-mejor-tiempo-fin-de-semana",
+          "q": "Wo wird das Wetter am Wochenende besser, hier oder im Heimatdorf?",
+          "a": "<p>Der Tab Vergleich stellt die nächsten 7 Tage beider Orte nebeneinander.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Vergleich</span>.</li><li>Tippe oben rechts auf die Taste und wähle den anderen Ort: <span class=\"ui\">Aktueller Standort</span>, einen Favoriten oder <span class=\"ui\">Anderen Ort suchen …</span>.</li><li>Scrolle bis <span class=\"ui\">Tag für Tag</span> und sieh dir <span class=\"ui\">Vergangene und nächste Tage</span> an: Jeder Tag hat Symbol, Höchst- und Tiefstwert beider Orte in derselben Zeile.</li><li>Darunter vergleichen die Diagramme Höchst- und Tiefstwerte, Wind, Niederschlag, Luftqualität und Pollen jedes Tages. Halte den Finger darauf und fahr darüber, um die Werte beider Orte in einem kleinen Fenster zu sehen.</li></ol><p class=\"tip\">Die Taste ⇄ in der Mitte tauscht die beiden Orte. Der linke ist der Hauptort: Änderst du ihn hier, ändert er sich auch unter <span class=\"ui\">Heute</span>, <span class=\"ui\">Vorhersage</span> und <span class=\"ui\">Verlauf</span>.</p>"
+        },
+        {
+          "id": "llueve-mas-en-mi-ciudad-o-en-otra",
+          "q": "Regnet es mehr in meiner Stadt oder in der meiner Eltern?",
+          "a": "<p>Das Werkzeug Orte nach Jahren vergleichen gibt dir den mittleren Regen beider Orte seit 1940 und den Unterschied.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Orte nach Jahren vergleichen</span>.</li><li>Tippe oben auf jede Taste, um die beiden Orte zu wählen: aus deinen Favoriten oder mit <span class=\"ui\">Anderen Ort suchen …</span>. Der Pfeil in der Mitte tauscht sie.</li><li>Wirst du gebeten, die Daten seit 1940 eines Ortes herunterzuladen, tippe auf <span class=\"ui\">Herunterladen</span> (nur einmal nötig).</li><li>Lies den Satz oben („… ist im Mittel 5,8° wärmer als … und es regnet 12 % mehr“) und unter <span class=\"ui\">In Zahlen</span> die Zeilen <span class=\"ui\">Regen</span> und <span class=\"ui\">Regentage</span> mit ihrer <span class=\"ui\">Differenz</span>.</li><li>Weiter unten zeigt das Diagramm <span class=\"ui\">Regen jedes Jahres</span> beide Orte Jahr für Jahr, mit ihrem Trend.</li></ol><p class=\"tip\">Hat ein Ort eine Wetterstation in der Nähe und der andere nicht, kann ein Teil des Unterschieds daher kommen: Unter dem Werkzeug steht, welche Station jeder Ort nutzt.</p>"
+        },
+        {
+          "id": "comparar-clima-dos-lugares-un-mes",
+          "q": "Wie vergleiche ich das Klima zweier Orte in einem bestimmten Monat, zum Beispiel im August?",
+          "a": "<p>In Orte nach Jahren vergleichen kannst du dich auf einen einzigen Monat jedes Jahres beschränken.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Orte nach Jahren vergleichen</span> und stell oben die beiden Orte ein.</li><li>Ändere in der Auswahl <span class=\"ui\">Zeitraum</span> den Eintrag <span class=\"ui\">Ganzes Jahr</span> auf den Monat, der dich interessiert.</li><li>Satz, <span class=\"ui\">In Zahlen</span> und alle Diagramme beziehen sich dann auf diesen Monat jedes Jahres (zum Beispiel alle Augustmonate seit 1940): Mitteltemperatur, mittlere Höchst- und Tiefstwerte, Regen und stärkste Böe.</li><li>Zieh den Finger waagerecht über ein Diagramm, um in einem kleinen Fenster den Wert jedes Ortes in diesem Jahr zu sehen.</li></ol><p class=\"tip\">Es zählen nur vollständige Monate: Der laufende Monat kommt erst dazu, wenn er vorbei ist.</p>"
+        },
+        {
+          "id": "donde-se-respira-mejor-aire",
+          "q": "An welchem von zwei Orten ist die Luft besser oder gibt es mehr Pollen?",
+          "a": "<p>Orte nach Jahren vergleichen vergleicht auch die Luftqualität seit 2013 und die Pollen seit 2021.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Orte nach Jahren vergleichen</span> und stell oben die beiden Orte ein.</li><li>Scrolle bis zur Luftqualität. Fehlt sie für einen Ort, tippe auf <span class=\"ui\">Herunterladen</span> (wird nur einmal heruntergeladen).</li><li>Ein Satz sagt, welcher Ort im Mittel die bessere Luft hat, mit seinem europäischen Index, und die Diagramme vergleichen Jahr für Jahr den Index, jeden Schadstoff und die Tage mit schlechter Luft.</li><li>Darunter, nur in Europa, <span class=\"ui\">Mittlerer Pollenindex</span> und <span class=\"ui\">Tage mit hohem Pollenflug</span> jedes Jahres.</li></ol><p class=\"tip\">Für Luft und Pollen von heute und den nächsten Tagen nutze den Tab <span class=\"ui\">Vergleich</span>: Unter <span class=\"ui\">Stunde für Stunde</span> und <span class=\"ui\">Tag für Tag</span> gibt es Diagramme zu Luftqualität und Pollen beider Orte.</p>"
+        },
+        {
+          "id": "historico-records-de-otro-lugar",
+          "q": "Wie sehe ich den Verlauf oder die Rekorde eines anderen Ortes?",
+          "a": "<p>Verlauf und Nützliches arbeiten mit dem Hauptort, der ganz oben steht; du musst ihn nur wechseln.</p><ol class=\"steps\"><li>Tippe in einem beliebigen Tab ganz oben auf den Ortsnamen.</li><li>Wähle <span class=\"ui\">Aktueller Standort</span>, einen deiner Favoriten oder <span class=\"ui\">Anderen Ort suchen …</span> (der gesuchte Ort wird nicht zu den Favoriten hinzugefügt).</li><li>Öffne <span class=\"ui\">Verlauf</span> oder <span class=\"ui\">Nützliches</span>: Jetzt bezieht sich alles auf diesen Ort, und jedes Werkzeug zeigt seinen Namen unter dem Titel.</li><li>Wenn du fertig bist, tippe wieder oben auf den Namen und wähle deinen gewohnten Ort.</li></ol><p class=\"tip\">Schaust du dir diesen Ort zum ersten Mal in einem Werkzeug unter Nützliches an, wirst du gebeten, seine Daten seit 1940 herunterzuladen.</p>"
+        }
+      ]
+    },
+    {
+      "id": "pasado",
+      "title": "Das Wetter von damals",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "tiempo-que-hizo-el-dia-que-naci",
+          "q": "Wie war das Wetter an meinem Geburtstag?",
+          "a": "<p>Jeder Tag seit dem 1. Januar 1940 lässt sich abrufen, mit seinem Platz im Vergleich zum selben Tag aller Jahre.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Das Wetter am Tag…</span>.</li><li>Tippe auf das Datum in der Zeile <span class=\"ui\">Tag</span> und wähle den Tag (beim Öffnen ist derselbe Tag vor einem Jahr eingestellt).</li><li>Du siehst Himmel, Höchst- und Tiefstwert, Regen, Wind, Feuchte, Wolken und Luftdruck im Vergleich zum Normalen und mit dem Platz dieses Tages („das 50.-höchste in 86 Jahren“).</li><li>Am Ende die Rekorde dieses Datums: höchstes Maximum, tiefstes Minimum und der Tag mit dem meisten Regen.</li></ol><p class=\"tip\">War der gesuchte Tag in einer anderen Stadt, wechsle vorher den Ort, indem du ganz oben auf seinen Namen tippst. Damit dich die App jedes Jahr daran erinnert, trag ihn unter <span class=\"ui\">Tage zum Erinnern</span> in Nützliches ein.</p>"
+        },
+        {
+          "id": "dia-mas-caluroso-desde-que-hay-datos",
+          "q": "Welcher war der heißeste Tag seit Beginn der Aufzeichnungen?",
+          "a": "<p>Das Werkzeug Rekorde liefert die absoluten Rekorde des Ortes seit 1940: Tage, Monate, Jahre und Perioden.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Rekorde</span>. Wirst du gebeten, die Daten seit 1940 herunterzuladen, tippe auf <span class=\"ui\">Herunterladen</span>.</li><li>Sieh dir im Block <span class=\"ui\">Tage</span> den Eintrag <span class=\"ui\">Der heißeste Tag (Maximum)</span> an. Dort stehen auch der kälteste Tag, die wärmste Nacht, der regenreichste Tag, der mit dem meisten Schnee und die stärkste Windböe.</li><li>Tippe auf den Rekord, um die 4 nächsten zu sehen.</li><li>Weiter unten liefern <span class=\"ui\">Monate</span> und <span class=\"ui\">Jahre</span> den wärmsten, kältesten, regenreichsten, trockensten … Monat und das entsprechende Jahr, und <span class=\"ui\">Perioden</span> die längste Zeit ohne Regen.</li></ol><p class=\"tip\">Mit dem Datum oben (<span class=\"ui\">Bis zum</span>) siehst du die Rekorde so, wie sie an einem bestimmten Tag standen. Suchst du den Rekord für ein Datum im Jahr (der heißeste 15. August), nutze <span class=\"ui\">An diesem Tag</span>.</p>"
+        },
+        {
+          "id": "dias-de-niebla-mes-pasado",
+          "q": "Wie viele Nebeltage gab es letzten Monat?",
+          "a": "<p>Die Ansicht Jahr im Verlauf zählt die Nebeltage jedes Monats anhand der Wettermeldungen des nächstgelegenen Flughafens.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Verlauf</span> und wähle oben <span class=\"ui\">Jahr</span>.</li><li>Gehörte der letzte Monat zu einem anderen Jahr, wechsle das Jahr mit den Pfeilen oder durch Antippen.</li><li>Scrolle bis zum Diagramm <span class=\"ui\">Nebeltage</span>: Jeder Balken ist ein Monat, mit der Zahl der Tage darüber. Halte den Finger auf den Balken, um den Wert in einem kleinen Fenster zu sehen.</li><li>Direkt darunter zeigt <span class=\"ui\">Nebelstunden</span> die Nebelstunden jedes Monats.</li></ol><p class=\"tip\">Um es Tag für Tag zu sehen, geh zu <span class=\"ui\">Verlauf</span> › <span class=\"ui\">Monat</span>, wähle den Monat und scrolle zum Diagramm <span class=\"ui\">Nebelstunden</span>: ein Balken pro Tag. Dafür braucht es einen Flughafen im Umkreis von 25 km; gibt es keinen, werden die Stunden mit dem Modell geschätzt (seit 2022), und ein Hinweis sagt das.</p>"
+        },
+        {
+          "id": "ultima-ola-de-frio",
+          "q": "Wann war die letzte Kältewelle?",
+          "a": "<p>Das Werkzeug für Wellen und Perioden listet alle Episoden seit 1940 auf, die längsten und die jüngsten.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Hitzewellen, Kältewellen und Trockenperioden</span>.</li><li>Tippe oben auf <span class=\"ui\">Kälte</span> (oder <span class=\"ui\">Hitze</span> für Hitzewellen und <span class=\"ui\">Trockenheit</span> für Zeiten ohne Regen).</li><li>Scrolle bis <span class=\"ui\">Die letzten</span>: die 5 jüngsten, mit ihren Daten, dem tiefsten Minimum und ihrer Dauer in Tagen.</li><li>Unter <span class=\"ui\">Die längsten</span> stehen die 10 längsten seit 1940, und das Diagramm zeigt die Wellentage jedes Jahres.</li></ol><p class=\"tip\">Läuft gerade eine Welle, sagt das eine Karte oben. Die Schwelle für eine Welle hängt vom Ort ab und steht auf dem Bildschirm selbst.</p>"
+        },
+        {
+          "id": "tiempo-un-dia-concreto-reciente",
+          "q": "Wie genau war das Wetter an einem Tag vor ein paar Wochen?",
+          "a": "<p>Der Verlauf speichert die Seite jedes Tages mit allen Werten, dem Normalen und dem, was vorhergesagt worden war.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Verlauf</span> und wähle oben <span class=\"ui\">Monat</span>.</li><li>Wechsle den Monat mit den Pfeilen oder tippe auf den Monatsnamen, um Monat und Jahr direkt zu wählen (bis 1940).</li><li>Tippe in der Liste der Tage auf den gewünschten Tag.</li><li>Auf seiner Seite siehst du Regen, Wind, Böen, Feuchte, Luftdruck, Bewölkung und Nebel, <span class=\"ui\">Im Vergleich zum Normalwert</span>, <span class=\"ui\">Vorhersage und Wirklichkeit</span> (seit 2024) und <span class=\"ui\">Die Tage drumherum</span>.</li></ol><p class=\"tip\">In der Liste zeigt die rote oder blaue Markierung jedes Tages (+4°, −2°), um wie viel er wärmer oder kälter war als normal für dieses Datum.</p>"
+        },
+        {
+          "id": "cuantos-dias-sin-llover",
+          "q": "Wie viele Tage hat es schon nicht geregnet, und welche war die längste Trockenperiode?",
+          "a": "<p>Das Werkzeug für Trockenperioden zählt die aufeinanderfolgenden Tage ohne Regen und vergleicht sie mit allen Jahren seit 1940.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Hitzewellen, Kältewellen und Trockenperioden</span> und tippe oben auf <span class=\"ui\">Trockenheit</span>.</li><li>Läuft eine Periode von 7 Tagen oder mehr, sagt das eine Karte: „Seit 23 Tagen kein Regen (seit 2. Oktober)“.</li><li>Das Diagramm zeigt die längste Trockenperiode jedes Jahres, mit dem Normalen als grauer Linie; darunter die längste dieses Jahres im Vergleich zum Normalen.</li><li>Unter <span class=\"ui\">Die längsten</span> stehen die 10 längsten Trockenperioden seit 1940.</li></ol><p class=\"tip\">Unter <span class=\"ui\">Heute</span> erscheint außerdem ein Satz, wenn es 10 Tage oder länger nicht geregnet hat, und <span class=\"ui\">Rekorde</span> › <span class=\"ui\">Perioden</span> liefert die längste Zeit ohne Regen im gesamten Verlauf.</p>"
+        }
+      ]
+    },
+    {
+      "id": "fiabilidad",
+      "title": "Stimmt die Vorhersage?",
+      "icon": "target",
+      "questions": [
+        {
+          "id": "cuanto-falla-la-prevision-donde-vivo",
+          "q": "Wie stark liegt die Vorhersage an meinem Wohnort daneben?",
+          "a": "<p>Das Werkzeug Zuverlässigkeit vergleicht, was für jeden Tag vorhergesagt wurde, mit dem, was an deinem Ort wirklich passiert ist.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Zuverlässigkeit</span>, am Ende der Liste.</li><li>Wähle oben den Zeitraum: <span class=\"ui\">7 Tage</span>, <span class=\"ui\">30 Tage</span>, <span class=\"ui\">90 Tage</span> oder <span class=\"ui\">Alles</span>.</li><li>Die Zusammenfassung sagt, wie weit Höchst- und Tiefstwert mit 1, 3 und 7 Tagen Vorlauf im Mittel danebenliegen, an welchem Anteil der Tage sie stimmten (±2°) und ob die Vorhersage hier eher zu niedrig oder zu hoch liegt.</li><li>Weiter unten zeigt <span class=\"ui\">Nach Art des Tages</span>, ob sie an Regen-, Hitze- oder Frosttagen stärker danebenliegt.</li></ol><p class=\"tip\">Der tatsächliche Wert ist der an der nächstgelegenen Station gemessene; jeder Tag trägt seine Markierung („AEMET“, „NOAA“, „Station“ oder „Schätzung“). Die jüngsten Tage stehen als „Ausstehend“ da, bis die Station ihren Wert liefert.</p>"
+        },
+        {
+          "id": "que-se-preveia-para-ayer",
+          "q": "Was war für gestern vorhergesagt, und was ist am Ende passiert?",
+          "a": "<p>Wie sich die Vorhersage verändert hat zeigt, was für einen Tag ab 15 Tage vorher vorhergesagt wurde und was passiert ist.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Wie sich die Vorhersage verändert hat</span>: Es öffnet sich direkt bei gestern.</li><li>Wähle oben den Tab des Werts: <span class=\"ui\">Temperatur</span>, <span class=\"ui\">Wind</span>, <span class=\"ui\">Regen</span>, <span class=\"ui\">Himmel</span> oder <span class=\"ui\">Luft und Pollen</span>.</li><li>In jedem Diagramm ist die Linie das, was an jedem der 15 Tage davor vorhergesagt wurde, und die Raute mit der gestrichelten Linie das, was passiert ist. Fahr mit dem Finger darüber, um jede Vorhersage, den tatsächlichen Wert und den Fehler zu sehen.</li><li>Unter jedem Diagramm sagt ein Satz, ab wie vielen Tagen vorher die Vorhersage richtig lag.</li></ol><p class=\"tip\">Du kommst auch über <span class=\"ui\">Verlauf</span> dorthin: Tippe auf einen Tag der Liste und sieh dir auf seiner Seite <span class=\"ui\">Vorhersage und Wirklichkeit</span> an oder tippe auf <span class=\"ui\">Wie sich die Vorhersage für diesen Tag verändert hat</span> (wenn er höchstens 15 Tage von heute entfernt ist).</p>"
+        },
+        {
+          "id": "con-cuantos-dias-de-antelacion-fiarse",
+          "q": "Wie viele Tage im Voraus kann ich mich auf die Vorhersage verlassen?",
+          "a": "<p>Zuverlässigkeit zeigt, wie der Fehler wächst, je mehr Tage im Voraus die Vorhersage gemacht wird.</p><ol class=\"steps\"><li class=\"only-ios\">Tippe oben rechts auf die Taste mit Schraubenschlüssel und Schraubendreher (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li class=\"only-android\">Tippe oben rechts auf die Taste mit dem Schraubenschlüssel (zwischen der Glocke und dem <span class=\"ui\">?</span>), um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Zuverlässigkeit</span> und oben einen langen Zeitraum (<span class=\"ui\">90 Tage</span> oder <span class=\"ui\">Alles</span>).</li><li>Sieh dir das Diagramm <span class=\"ui\">Mittlerer Fehler nach Vorlaufzeit</span> an: der Fehler des Höchstwerts (orange) und des Tiefstwerts (blau) für jede Zahl von Vorlauftagen.</li><li>Halte den Finger auf das Diagramm und fahr darüber, um den Fehler jedes Vorlaufs zu sehen. Wo die Linie steil ansteigt, ist die Vorhersage an deinem Ort nicht mehr zuverlässig.</li><li>Für den Regen scrolle zu <span class=\"ui\">Stimmt der Regen?</span>: an welchem Anteil der Regentage Regen vorhergesagt war, je nach Vorlauf.</li></ol><p class=\"tip\">Kopien der Vorhersagen für 8 bis 15 Tage gibt es erst, seit du die App nutzt; dieser Teil des Diagramms füllt sich also nach und nach.</p>"
+        },
+        {
+          "id": "acierta-la-lluvia-dia-a-dia",
+          "q": "Wie sehe ich Tag für Tag, ob der angekündigte Regen eingetroffen ist?",
+          "a": "<p>Der Tab Vorhersage vs. Ist zeigt den vorhergesagten und den tatsächlichen Regen jedes Tages mit seinem Fehler.</p><ol class=\"steps\"><li>Öffne unten den Tab <span class=\"ui\">Vorhersage vs. Ist</span>.</li><li>Wähle in der Zeile <span class=\"ui\">Vorlauf</span> oben, wie viele Tage im Voraus die Vorhersage gemacht wurde (von <span class=\"ui\">1 Tag</span> bis <span class=\"ui\">15 Tage</span>; wische über die Zeile, um alle zu sehen).</li><li>Scrolle bis <span class=\"ui\">Regen</span>: der tatsächliche Regen als durchgezogene Linie, der vorhergesagte als gepunktete Linie und darunter der Fehler jedes Tages.</li><li>Fahr mit dem Finger über das Diagramm, um Vorhersage, tatsächlichen Wert und Fehler jedes Tages zu sehen.</li><li>Am Ende des Abschnitts gibt die Zusammenfassung an, an wie viel Prozent der Tage richtig vorhergesagt wurde, ob es regnet oder nicht.</li></ol><p class=\"tip\">Im selben Tab gibt es nach demselben Schema auch <span class=\"ui\">Temperaturen</span>, <span class=\"ui\">Wind</span>, <span class=\"ui\">Nebel</span>, <span class=\"ui\">Gewitter</span>, <span class=\"ui\">Luftqualität</span> und <span class=\"ui\">Pollen</span>.</p>"
+        },
+        {
+          "id": "acerto-la-prevision-de-tormentas",
+          "q": "Lag die Vorhersage richtig, wenn sie Gewitter angekündigt hat?",
+          "a": "<p>Der Abschnitt Gewitter in Vorhersage vs. Ist markiert jeden Tag als Treffer, Fehlalarm oder nicht vorhergesagtes Gewitter.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Vorhersage vs. Ist</span>.</li><li>Wähle bei <span class=\"ui\">Vorlauf</span> 7 Tage oder weniger (die alten Gewittervorhersagen reichen nur so weit).</li><li>Scrolle bis <span class=\"ui\">Gewitter</span>: Der Tagesstreifen markiert Treffer grün, Fehlalarme orange und nicht vorhergesagte Gewitter rot.</li><li>Fahr mit dem Finger über den Streifen, um das Datum und das Ergebnis jedes Tages zu sehen; der Satz darüber und die Zusammenfassung liefern die Prozentwerte.</li></ol><p class=\"tip\">Dafür braucht es einen Flughafen im Umkreis von 25 km, denn dort werden die Gewitter beobachtet. Der Abschnitt <span class=\"ui\">Nebel</span> direkt darüber macht dasselbe mit den Nebelstunden.</p>"
+        }
+      ]
+    },
+    {
+      "id": "planificar",
+      "title": "Reisen und Events planen",
+      "icon": "map",
+      "questions": [
+        {
+          "id": "tiempo-habitual-semana-viaje",
+          "q": "Wie ist das Wetter in Rom normalerweise in der zweiten Maiwoche?",
+          "a": "<p>Der Planer zeigt dir, wie das Wetter in einer bestimmten Woche des Jahres an jedem Ort normalerweise ist, anhand der letzten 30 Jahre.</p><ol class=\"steps\"><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) und öffne <span class=\"ui\">Reise- und Eventplaner</span>.</li><li>Tippe auf den Ortsnamen (mit dem Stecknadelsymbol) und wähle <span class=\"ui\">Anderen Ort suchen …</span>; gib „Rom“ ein.</li><li>Wähle bei <span class=\"ui\">Erster Tag</span> den ersten Tag der Woche (zum Beispiel den 8. Mai). Darunter steht „Woche vom … bis …“: Das gilt für jedes Jahr.</li><li>Erscheint <span class=\"ui\">Dafür braucht es die Daten seit 1940</span>, tippe auf <span class=\"ui\">Herunterladen</span>: nur einmal pro Ort.</li><li>Lies den Satz oben („Normal in dieser Woche …“) und die Zeilen: <span class=\"ui\">Mittleres Maximum</span>, <span class=\"ui\">Mittleres Minimum</span> mit ihren Rekorden, <span class=\"ui\">Wahrscheinlichkeit eines Regentags</span>, <span class=\"ui\">Sonnentag</span>, <span class=\"ui\">Mittlere Bewölkung</span> …</li></ol><p class=\"tip\">Das ist keine Vorhersage. Woher jeder Wert kommt, erfährst du ganz oben über <span class=\"ui\">Wie wird das geschätzt? Tippe für die Erklärung</span>.</p>"
+        },
+        {
+          "id": "mejor-semana-boda-aire-libre",
+          "q": "Welche Woche eignet sich am besten für eine Hochzeit im Freien?",
+          "a": "<p>Vergleiche im Planer mehrere infrage kommende Wochen und nimm die mit dem wenigsten Regen und den angenehmsten Temperaturen.</p><ol class=\"steps\"><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) › <span class=\"ui\">Reise- und Eventplaner</span> und wähle den Ort der Hochzeit.</li><li>Stell bei <span class=\"ui\">Erster Tag</span> den Beginn der ersten Woche ein, die dich interessiert.</li><li>Notiere <span class=\"ui\">Wahrscheinlichkeit eines Regentags</span>, <span class=\"ui\">Starkregen (10 mm oder mehr)</span>, <span class=\"ui\">Sonnentag</span>, <span class=\"ui\">Mittleres Maximum</span> und, falls sie erscheinen, <span class=\"ui\">Hitze (ab 30°)</span> und <span class=\"ui\">Starker Wind (Böen ab 60 km/h)</span>.</li><li>Scrolle bis <span class=\"ui\">Gewitter</span>, <span class=\"ui\">Hagel</span> und <span class=\"ui\">Staubdunst</span>: Das ist die Wahrscheinlichkeit an der nächstgelegenen Station.</li><li>Stell <span class=\"ui\">Erster Tag</span> auf die nächste infrage kommende Woche und vergleiche. Die Taste <span class=\"ui\">Heute</span> springt zurück zur aktuellen Woche.</li></ol><p class=\"tip\">Gewitter, Hagel und Staubdunst werden pro Monat berechnet: Zwei Wochen im selben Monat ergeben in diesen Zeilen dasselbe.</p>"
+        },
+        {
+          "id": "polen-y-aire-en-una-fecha",
+          "q": "Wie viel Pollen und welche Luftqualität gibt es an einem bestimmten Datum normalerweise?",
+          "a": "<p>Der Planer liefert auch den üblichen Pollenflug und die übliche Luftqualität dieser Woche, anhand der Vorjahre.</p><ol class=\"steps\"><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) › <span class=\"ui\">Reise- und Eventplaner</span>.</li><li>Wähle den Ort und bei <span class=\"ui\">Erster Tag</span> das Datum.</li><li>Scrolle bis <span class=\"ui\">Übliche Luftqualität</span>: die häufigste Stufe, der mittlere europäische Index und die <span class=\"ui\">Tage mit einer Stunde mittel oder schlechter</span>.</li><li>Direkt darunter, durch eine Linie getrennt, die Pollen: „Üblicher Pollenflug in dieser Woche …“ mit seiner Stufe und der Zeile <span class=\"ui\">Tage mit hohem Pollenflug</span>.</li></ol><p class=\"tip\">Pollen gibt es nur in Europa und seit 2021; außerhalb der Saison steht dort „keine“. Die Luftqualität seit 2013 in Europa.</p>"
+        },
+        {
+          "id": "comparar-clima-mi-ciudad-y-destino",
+          "q": "Wie vergleiche ich das Klima meiner Stadt mit dem des Ortes, an den ich ziehe oder reise?",
+          "a": "<p>Orte nach Jahren vergleichen stellt zwei Orte Jahr für Jahr seit 1940 gegenüber, für das ganze Jahr oder einen Monat.</p><ol class=\"steps\"><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) › <span class=\"ui\">Orte nach Jahren vergleichen</span>.</li><li>Tippe oben auf jede Ortstaste, um die beiden zu wählen (einen Favoriten oder <span class=\"ui\">Anderen Ort suchen …</span>); der Pfeil tauscht sie.</li><li>Lass bei <span class=\"ui\">Zeitraum</span> die Einstellung <span class=\"ui\">Ganzes Jahr</span> oder wähle den Monat der Reise.</li><li>Lies den zusammenfassenden Satz (welcher Ort wärmer ist und wie viel mehr oder weniger es regnet) und die Zahlentabelle.</li><li>Scrolle durch die Diagramme zu Temperatur, Regen, Böen und, seit 2013, Luftqualität und Pollen; fahr mit dem Finger über eines, um jedes Jahr zu sehen.</li></ol>"
+        },
+        {
+          "id": "tiempo-destino-proximos-dias",
+          "q": "Wie sehe ich die Vorhersage für mein Reiseziel, ohne die meiner Stadt zu verlieren?",
+          "a": "<p>Der Tab Vergleich zeigt zwei Orte gleichzeitig: das aktuelle Wetter, die nächsten Stunden und 7 Tage davor und danach.</p><ol class=\"steps\"><li>Geh zum Tab <span class=\"ui\">Vergleich</span>.</li><li>Tippe auf die rechte Ortstaste und wähle einen Favoriten oder <span class=\"ui\">Anderen Ort suchen …</span> für dein Reiseziel.</li><li>Scrolle bis <span class=\"ui\">Stunde für Stunde</span> für die nächsten Stunden (Temperatur, Regen, Wind, Luft und Pollen).</li><li>Weiter unten, bei <span class=\"ui\">Tag für Tag</span>, hast du die 7 vergangenen und die 7 nächsten Tage beider Orte.</li></ol><p class=\"tip\">Der linke Ort ist der Hauptort: Änderst du ihn, ändert er sich auch unter Heute, Vorhersage und Verlauf.</p>"
+        },
+        {
+          "id": "tiempo-que-hizo-en-destino-tal-dia",
+          "q": "Wie war das Wetter an meinem Reiseziel am selben Tag in früheren Jahren?",
+          "a": "<p>Mit „Das Wetter am Tag…“ siehst du jeden Tag seit 1940 und welchen Platz er im Vergleich zu den anderen Jahren einnimmt.</p><ol class=\"steps\"><li>Tippe unter <span class=\"ui\">Heute</span> oben auf den Ortsnamen und wähle das Reiseziel (oder <span class=\"ui\">Anderen Ort suchen …</span>).</li><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) › <span class=\"ui\">Das Wetter am Tag…</span>.</li><li>Wähle bei <span class=\"ui\">Tag</span> das Datum vom letzten Jahr (oder von jedem Jahr seit 1940).</li><li>Sieh dir Himmel, Höchst- und Tiefstwert, Regen und Wind im Vergleich zum Normalen an, und die Rekorde dieses Datums, wenn die Daten seit 1940 heruntergeladen sind.</li></ol><p class=\"tip\">Dieses Werkzeug nutzt den Ort der App; nur der Planer und die Werkzeuge zum Vergleichen von Orten lassen dich darin einen anderen wählen.</p>"
+        }
+      ]
+    },
+    {
+      "id": "aire",
+      "title": "Luft, Pollen und Gesundheit",
+      "icon": "wind",
+      "questions": [
+        {
+          "id": "ver-polen-hoy-y-proximos-dias",
+          "q": "Wie sehe ich die Pollen von heute und den nächsten Tagen?",
+          "a": "<p>Die aktuellen Pollen stehen unter Heute, ihre Vorhersage unter Vorhersage (nur in Europa).</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis zum Abschnitt <span class=\"ui\">Luftqualität</span>.</li><li>Am Ende stehen die <span class=\"ui\">Pollen</span>: der <span class=\"ui\">Pollenindex</span> (0 bis 5, mit der vorherrschenden Art) und jede Art: <span class=\"ui\">Gräser</span>, <span class=\"ui\">Olive</span>, <span class=\"ui\">Birke</span> … Tippe auf eine, um zu erfahren, ab welchem Wert sie Beschwerden auslöst.</li><li>Für die nächsten Stunden gibt es unter <span class=\"ui\">Stunde für Stunde</span> in Heute einen Balken pro Stunde mit dem Pollenindex und einen Satz, der ihn mit gestern und morgen vergleicht.</li><li>Für die nächsten Tage geh zu <span class=\"ui\">Vorhersage</span> › <span class=\"ui\">Nächste Tage</span> und wähle in der Diagrammzeile <span class=\"ui\">Pollen</span>.</li></ol><p class=\"tip\">Die Pollenvorhersage reicht nur etwa 4 Tage weit.</p>"
+        },
+        {
+          "id": "aire-limpio-para-correr",
+          "q": "Wie erfahre ich, ob die Luft sauber genug zum Joggen ist?",
+          "a": "<p>Der Abschnitt Luftqualität zeigt dir die aktuelle Stufe mit einem Rat und die stündliche Vorhersage, damit du den besten Zeitpunkt wählen kannst.</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis <span class=\"ui\">Luftqualität</span>.</li><li>Sieh dir die Stufe an (<span class=\"ui\">Gut</span>, <span class=\"ui\">Mäßig</span>, <span class=\"ui\">Mittel</span> …) und den Rat, der dazugehört.</li><li>Fahr mit dem Finger über das Diagramm <span class=\"ui\">Vorhersage des europäischen Index, Stunde für Stunde</span>: Je niedriger und grüner der Balken, desto besser.</li><li>Tippe auf seine Taste ⓘ: Oben stehen die schlechteste und die beste Stunde der nächsten 24 und, falls nötig, die beste Zeit für Sport im Freien.</li></ol><p class=\"tip\">Wenn du Allergiker bist, schau dir auch die Pollen am Ende desselben Abschnitts an.</p>"
+        },
+        {
+          "id": "meses-con-mas-polen",
+          "q": "In welchen Monaten gibt es in meiner Gegend normalerweise die meisten Pollen?",
+          "a": "<p>Verlauf › Jahr zeigt den mittleren Pollenindex jedes Monats und die Tage mit hohem Pollenflug, mit dem Mittel der vorhandenen Jahre.</p><ol class=\"steps\"><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) › <span class=\"ui\">Jahresberichte</span> und scrolle bis <span class=\"ui\">Luftqualität pro Jahr</span>: Tippe auf <span class=\"ui\">Herunterladen</span> (nur einmal pro Ort).</li><li>Geh zum Tab <span class=\"ui\">Verlauf</span> und wähle oben <span class=\"ui\">Jahr</span>.</li><li>Scrolle unter die Schadstoffe bis <span class=\"ui\">Pollenindex</span> und <span class=\"ui\">Tage mit hohem Pollenflug</span>.</li><li>Die graue Linie jedes Monats ist sein Mittel in den Jahren mit Daten: Die Monate mit der höchsten Linie sind die mit den meisten Pollen.</li><li>Tippe oben auf das Jahr oder nutze die Pfeile, um andere Jahre zu sehen.</li></ol><p class=\"tip\">Pollen gibt es nur in Europa und seit 2021.</p>"
+        },
+        {
+          "id": "comparar-polen-entre-anos",
+          "q": "Gab es dieses Jahr mehr Pollen als letztes Jahr?",
+          "a": "<p>Jahre vergleichen stellt Luftqualität und Pollen zweier Jahre im selben Zeitraum gegenüber.</p><ol class=\"steps\"><li>Tippe oben auf die Werkzeugtaste (<span class=\"ui\">Nützliches</span>) › <span class=\"ui\">Jahre vergleichen</span>.</li><li>Wähle oben den Zeitraum (das Jahr, eine Jahreszeit oder einen Monat) und die beiden Jahre; es öffnet sich mit dem laufenden Jahr gegenüber dem vorigen.</li><li>Scrolle ganz nach unten zu <span class=\"ui\">Luftqualität</span>: Der Satz sagt, welches Jahr die bessere Luft hatte.</li><li>Darunter vergleicht die Karte <span class=\"ui\">Pollen</span> die Werte <span class=\"ui\">Mittlerer Pollenindex</span> und <span class=\"ui\">Tage mit hohem Pollenflug</span> beider Jahre.</li></ol><p class=\"tip\">Läuft das Jahr noch, werden beide bis zum selben Datum verglichen. Pollen nur in Europa und seit 2021.</p>"
+        },
+        {
+          "id": "aviso-polen-o-contaminacion",
+          "q": "Wie sorge ich dafür, dass mich die App bei viel Pollen oder Luftverschmutzung warnt?",
+          "a": "<p>Es gibt zwei Benachrichtigungen, die du in den Einstellungen einschaltest.</p><ol class=\"steps\"><li>Tippe oben auf das Zahnrad (<span class=\"ui\">Einstellungen</span>) und öffne <span class=\"ui\">Hinweise</span>.</li><li>Schalte <span class=\"ui\">Hohe Pollenbelastung</span> ein und wähle bei <span class=\"ui\">Warnen ab</span> die Stufe: mittel, hoch oder sehr hoch.</li><li>Schalte <span class=\"ui\">Luftverschmutzung</span> ein: Sie warnt, wenn ein Schadstoff in den nächsten 12 Stunden seine Schwelle erreicht.</li><li class=\"only-android\">Fragt Android nach der Erlaubnis für Benachrichtigungen, erlaube sie, sonst kommt der Hinweis nicht an.</li></ol><p class=\"tip\">Sie kommen höchstens einmal am Tag, nicht vor 7:00, für den in der App gewählten Ort.</p>"
+        },
+        {
+          "id": "horas-peligrosas-al-sol",
+          "q": "Zu welchen Uhrzeiten ist es heute gefährlich, in der Sonne zu sein?",
+          "a": "<p>Das Diagramm der Sonnenhöhe markiert die gefährlichen Stunden wegen UV-Index oder Hitze.</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis <span class=\"ui\">Der Himmel jetzt</span>.</li><li>Unter der Sonne steht das Diagramm <span class=\"ui\">Sonnenhöhe heute</span>.</li><li>Gelbe, orange oder rote Balken markieren die gefährlichen Stunden; die Legende erklärt jede Farbe.</li><li>Halte den Finger darauf und fahr darüber, um Uhrzeit und Sonnenhöhe zu sehen.</li><li>Willst du jeden Morgen einen Hinweis, schalte <span class=\"ui\">Gefahr in der Sonne (UV und Hitze)</span> unter <span class=\"ui\">Einstellungen</span> › <span class=\"ui\">Hinweise</span> ein.</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "cielo",
+      "title": "Himmel: Sonne, Mond und Planeten",
+      "icon": "sun",
+      "questions": [
+        {
+          "id": "hora-puesta-sol-dia-viaje",
+          "q": "Um wie viel Uhr geht am Tag meiner Reise die Sonne unter?",
+          "a": "<p>Das Fenster mit den astronomischen Daten des Jahres liefert Sonnenauf- und -untergang für jeden Tag des laufenden Jahres.</p><ol class=\"steps\"><li>Tippe unter <span class=\"ui\">Heute</span> oben auf den Ortsnamen und wähle dein Reiseziel (oder <span class=\"ui\">Anderen Ort suchen …</span>).</li><li>Scrolle bis <span class=\"ui\">Der Himmel jetzt</span> und tippe auf die Taste mit der Sonne am Horizont neben dem Kompass.</li><li>Fahr bei <span class=\"ui\">Aufgang, Untergang und Sonnenhöchststand</span> mit dem Finger bis zum Reisetag.</li><li>Oben erscheinen die Daten dieses Tages: Aufgang, Untergang, Sonnenhöchststand, Tageslichtstunden und der Mond.</li></ol><p class=\"tip\">Es umfasst nur das laufende Jahr. Ist die Reise in den nächsten Tagen, siehst du es auch unter Vorhersage › Nächste Tage, wenn du auf den Tag tippst.</p>"
+        },
+        {
+          "id": "cuando-hay-luna-llena",
+          "q": "Wann ist Vollmond?",
+          "a": "<p>Der nächste Vollmond steht unter Heute, die übrigen des Jahres im Fenster Sonne und Mond.</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis <span class=\"ui\">Der Himmel jetzt</span>: Neben dem Mond steht „Nächster Vollmond“ und „Nächster Neumond“.</li><li>Um weiter vorauszuschauen, tippe auf die Taste mit der Sonne am Horizont und such das Diagramm <span class=\"ui\">Der Mond: beleuchteter Anteil</span>.</li><li>Wische seitlich über das Diagramm, um den Monat zu wechseln: Voll- und Neumond sind größer gezeichnet.</li><li>Möchtest du erinnert werden, schalte unter <span class=\"ui\">Einstellungen</span> › <span class=\"ui\">Ereignisse</span> den Eintrag <span class=\"ui\">Vollmond</span> ein und wähle, wie viele Tage im Voraus.</li></ol>"
+        },
+        {
+          "id": "que-planetas-se-ven-esta-noche",
+          "q": "Welche Planeten sind heute Nacht zu sehen?",
+          "a": "<p>Du siehst die Planeten, die gerade über dem Horizont stehen, und ihre Höhe die ganze Nacht über.</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis <span class=\"ui\">Der Himmel jetzt</span>: Bei <span class=\"ui\">Planeten jetzt über dem Horizont</span> stehen sie mit Richtung und Höhe.</li><li>Tippe auf einen Planeten, um zu erfahren, ob er schon zu sehen ist, wie du ihn erkennst und ob er hoch oder tief steht.</li><li>Für den Rest der Nacht tippe auf die Taste mit der Sonne am Horizont und scrolle bis <span class=\"ui\">Höhe der Planeten</span>.</li><li>Jede Linie ist ein Planet: Oberhalb der Horizontlinie und außerhalb des schattierten Tagesbereichs ist er zu sehen.</li></ol><p class=\"tip\">Für eine andere Nacht fahr mit dem Finger über eines der Diagramme oben bis zu diesem Tag; das Planetendiagramm wechselt auf dieses Datum.</p>"
+        },
+        {
+          "id": "encontrar-planeta-o-luna-en-el-cielo",
+          "q": "Wie finde ich einen Planeten, einen Stern oder den Mond am Himmel?",
+          "a": "<p>Der Kompass führt dich zum Himmelskörper: wohin du schauen und wie weit du das Telefon anheben musst.</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis <span class=\"ui\">Der Himmel jetzt</span> und tippe auf die Kompasstaste.</li><li>Wähle oben, was du sehen willst: Planeten, Sterne oder Sternbilder, und „Sichtbar“ oder „Alle“.</li><li>Dreh und heb das Telefon, bis der Himmelskörper vor dir liegt; der Neigungsbalken zeigt, wie weit du es anheben musst.</li><li>Erscheint ein oranger Hinweis, beweg das Telefon in Form einer Acht oder kalibriere es mit Sonne oder Mond.</li></ol>"
+        },
+        {
+          "id": "noche-buena-para-ver-estrellas",
+          "q": "Wie erfahre ich, welche Nacht sich gut zum Sternebeobachten eignet?",
+          "a": "<p>Die App kann dich auf klare Nächte hinweisen, mit völliger Dunkelheit und ohne störenden Mond.</p><ol class=\"steps\"><li>Tippe auf das Zahnrad (<span class=\"ui\">Einstellungen</span>) und öffne <span class=\"ui\">Ereignisse</span>.</li><li>Schalte bei <span class=\"ui\">Der Himmel</span> den Eintrag <span class=\"ui\">Ideale Nacht für Sternbeobachtung</span> ein und wähle, wie viele Stunden am Stück es mindestens sein sollen.</li><li>Kommt eine solche Nacht (heute oder morgen), sagt dir die App das mit einer Mitteilung unter der Glocke, mit Anfangs- und Enduhrzeit.</li><li>Für heute Nacht tippe in <span class=\"ui\">Der Himmel jetzt</span> auf den Mond: Er sagt dir, ob sein Licht die schwachen Sterne überstrahlt.</li></ol>"
+        },
+        {
+          "id": "dia-mas-corto-y-horas-de-luz",
+          "q": "Wie viele Tageslichtstunden gibt es jeden Tag, und welcher ist der kürzeste Tag des Jahres?",
+          "a": "<p>Das Diagramm der Tageslichtstunden zeigt das ganze Jahr, mit markierten Sonnenwenden und Tagundnachtgleichen.</p><ol class=\"steps\"><li>Scrolle unter <span class=\"ui\">Heute</span> bis <span class=\"ui\">Der Himmel jetzt</span> und tippe auf die Taste mit der Sonne am Horizont.</li><li>Such das Diagramm <span class=\"ui\">Tageslichtstunden jedes Tages</span>: Die blaue Linie ist heute, die roten sind die Tagundnachtgleichen und Sonnenwenden.</li><li>Fahr mit dem Finger über das Diagramm: Oben erscheinen Tageslichtstunden, Auf- und Untergang des Tages, auf den du zeigst.</li><li>Um zu heute zurückzukehren, tippe in diesem Feld oben auf <span class=\"ui\">Heute</span>.</li></ol>"
         }
       ]
     },
     {
       "id": "avisos",
-      "title": "Warnungen",
+      "title": "Hinweise und Mitteilungen der App",
       "icon": "bell",
       "questions": [
         {
-          "id": "que-avisos-salen-arriba",
-          "q": "Welche Warnungen erscheinen oben unter Heute?",
-          "a": "<p>Beispielfrage: Hier steht später die endgültige Antwort.</p>"
+          "id": "avisar-si-va-a-llover",
+          "q": "Wie sorge ich dafür, dass mich die App warnt, wenn es gleich zu regnen anfängt?",
+          "a": "<p>Schalte den Hinweis ein, der dir eine Benachrichtigung schickt, wenn es in der nächsten Stunde zu regnen oder zu schneien beginnt.</p><ol class=\"steps\"><li>Tippe in einem beliebigen Tab oben links auf das <span class=\"ui\">Zahnrad</span>, um die <span class=\"ui\">Einstellungen</span> zu öffnen.</li><li>Tippe auf die Zeile <span class=\"ui\">Hinweise</span>.</li><li>Schalte <span class=\"ui\">Regen in der nächsten Stunde</span> ein.</li><li class=\"only-ios\">Beim ersten Mal fragt das iPhone nach der Erlaubnis für Benachrichtigungen: Erlaube sie. Hast du sie abgelehnt, tippe auf <span class=\"ui\">Einstellungen öffnen</span>, um das zu ändern.</li><li class=\"only-android\">Fragt Android nach der Erlaubnis für Benachrichtigungen, erlaube sie. Sind sie ausgeschaltet, tippe auf <span class=\"ui\">Einstellungen öffnen</span>, um das zu ändern.</li></ol><p class=\"tip\">Im Abschnitt <span class=\"ui\">Weitere Hinweise</span> desselben Bildschirms gibt es auch <span class=\"ui\">Regen hört auf</span> (wenn er bald aufhört) und <span class=\"ui\">Starkregen</span>. Alle gelten für den in der App gewählten Ort.</p>"
+        },
+        {
+          "id": "resumen-del-fin-de-semana",
+          "q": "Wie bekomme ich eine Zusammenfassung des Wetters fürs Wochenende?",
+          "a": "<p>Der Hinweis Wochenende sagt dir am Freitagnachmittag, wie Samstag und Sonntag werden und welcher Tag sich besser für Ausflüge eignet.</p><ol class=\"steps\"><li>Tippe auf das <span class=\"ui\">Zahnrad</span> und dann auf <span class=\"ui\">Hinweise</span>.</li><li>Scrolle bis zum Abschnitt <span class=\"ui\">Weitere Hinweise</span>.</li><li>Schalte <span class=\"ui\">Wochenende</span> ein. Über sein <span class=\"ui\">ⓘ</span> siehst du, was die Nachricht sagt und wann sie kommt.</li><li>Sie kommt freitags ab 15:00 (oder samstags bis 12:00); tippst du darauf, öffnet sich <span class=\"ui\">Vorhersage</span>.</li></ol><p class=\"tip\">Möchtest du lieber eine Zusammenfassung der ganzen Woche, schalte auf demselben Bildschirm <span class=\"ui\">Wochenvorhersage</span> (Montagmorgen) und <span class=\"ui\">Wochenrückblick</span> (Sonntagabend) ein.</p>"
+        },
+        {
+          "id": "resumen-del-dia-por-la-noche",
+          "q": "Wie bekomme ich jeden Abend eine Zusammenfassung, wie der Tag war?",
+          "a": "<p>Der Hinweis Tagesrückblick schickt dir am Abend Höchst- und Tiefstwert, den Regen und wie gut die Vorhersage vom Morgen war.</p><ol class=\"steps\"><li>Tippe auf das <span class=\"ui\">Zahnrad</span> und dann auf <span class=\"ui\">Hinweise</span>.</li><li>Schalte <span class=\"ui\">Tagesrückblick</span> ein.</li><li>Wähle direkt darunter bei <span class=\"ui\">Uhrzeit</span>, ab wann er kommt (20:00 bis 23:00).</li><li>Willst du auch morgens wissen, wie der Tag wird, schalte <span class=\"ui\">Tagesvorhersage</span> ein.</li></ol><p class=\"tip\">Tippst du auf den Rückblick, öffnet sich <span class=\"ui\">Zuverlässigkeit</span> unter Nützliches, wo du siehst, wie gut die Vorhersage an deinem Ort stimmt.</p>"
+        },
+        {
+          "id": "avisar-luna-llena-o-helada",
+          "q": "Wie sorge ich dafür, dass mich die App Tage vorher an Vollmond, Frost oder einen sehr regnerischen Tag erinnert?",
+          "a": "<p>Die Ereignisse informieren dich mit dem Vorlauf, den du wählst, über Dinge am Himmel und beim Wetter; sie kommen als Mitteilung unter der Glocke.</p><ol class=\"steps\"><li>Tippe auf das <span class=\"ui\">Zahnrad</span> und dann auf die Zeile <span class=\"ui\">Ereignisse</span>.</li><li>Schalte das gewünschte Ereignis ein: <span class=\"ui\">Vollmond</span>, <span class=\"ui\">Frost heute Nacht</span>, <span class=\"ui\">Sehr regnerischer Tag</span>, <span class=\"ui\">Ideale Nacht für Sternbeobachtung</span>, <span class=\"ui\">Planet sichtbar</span> …</li><li>Wähle den Vorlauf bei <span class=\"ui\">… Tage vorher</span> (0 bis 30 Tage für die Himmelsereignisse, bis 7 für die Wetterereignisse).</li><li>Hat es eine Schwelle (zum Beispiel <span class=\"ui\">Regen ab</span> oder <span class=\"ui\">Tiefstwert bis</span>), stell sie darunter ein.</li><li>Der Hinweis erscheint unter der <span class=\"ui\">Glocke</span> oben rechts; mit <span class=\"ui\">In der App ansehen</span> gelangst du zum Tag oder zum Himmel unter Heute.</li></ol><p class=\"tip\">Ereignisse kommen nicht als Benachrichtigung, nur als Mitteilung. Jedes hat sein ⓘ mit der vollständigen Erklärung.</p>"
+        },
+        {
+          "id": "borrar-mensajes-antiguos",
+          "q": "Wie lösche ich alte Mitteilungen unter der Glocke?",
+          "a": "<p>Du kannst Mitteilungen einzeln oder viele auf einmal löschen, nach Art und Zeitraum.</p><ol class=\"steps\"><li>Tippe in einem beliebigen Tab oben rechts auf die <span class=\"ui\">Glocke</span>.</li><li>Tippe oben auf den <span class=\"ui\">Papierkorb</span>, um <span class=\"ui\">Mitteilungen löschen</span> zu öffnen.</li><li>Lass bei <span class=\"ui\">Art</span> die Einstellung <span class=\"ui\">Alle</span> oder wähle nur eine Art (zum Beispiel <span class=\"ui\">Regen in der nächsten Stunde</span>).</li><li>Stell <span class=\"ui\">Von</span> und <span class=\"ui\">Bis</span> ein: Beim Öffnen reichen sie von der ältesten Mitteilung bis gestern.</li><li>Tippe auf <span class=\"ui\">Löschen (N)</span> und bestätige. Das lässt sich nicht rückgängig machen.</li><li class=\"only-ios\">Um eine einzelne zu löschen, wische sie nach links und tippe auf <span class=\"ui\">Löschen</span>.</li><li class=\"only-android\">Um eine einzelne zu löschen, halte sie gedrückt und tippe auf <span class=\"ui\">Löschen</span>.</li></ol><p class=\"tip\">Mitteilungen werden 90 Tage aufbewahrt und verschwinden dann von selbst. Im Sortiermenü gibt es auch <span class=\"ui\">Alle als gelesen markieren</span>.</p>"
+        },
+        {
+          "id": "mensaje-sin-notificacion",
+          "q": "Wie schalte ich die Benachrichtigung eines Hinweises aus, sehe die Mitteilung aber weiter unter der Glocke?",
+          "a": "<p>Die wichtigsten Hinweise bleiben immer als Mitteilung unter der Glocke: Ihr Schalter entscheidet nur, ob zusätzlich eine Benachrichtigung kommt.</p><ol class=\"steps\"><li>Tippe auf das <span class=\"ui\">Zahnrad</span> und dann auf <span class=\"ui\">Hinweise</span>.</li><li>Schalte den Hinweis aus, zum Beispiel <span class=\"ui\">Ungewöhnliche Tage</span> oder <span class=\"ui\">Hohe Pollenbelastung</span>: Du siehst ihn weiterhin als Mitteilung unter der <span class=\"ui\">Glocke</span>.</li><li class=\"only-ios\">Soll sie ohne Ton kommen, statt sie auszuschalten, geh zu den Einstellungen des iPhone › Mitteilungen › Weather Then & Next.</li><li class=\"only-android\">Soll eine Art von Hinweis ohne Ton kommen, statt ihn auszuschalten, geh in den Android-Einstellungen zu den Benachrichtigungen der App: Jeder Hinweis hat seinen eigenen Kanal mit demselben Namen wie sein Schalter.</li></ol><p class=\"tip\">Achtung: <span class=\"ui\">Tagesvorhersage</span>, <span class=\"ui\">Wochenvorhersage</span>, <span class=\"ui\">Wochenrückblick</span> und die unter <span class=\"ui\">Weitere Hinweise</span> kommen nur, wenn sie eingeschaltet sind, weder als Mitteilung noch als Benachrichtigung.</p>"
+        }
+      ]
+    },
+    {
+      "id": "widgets",
+      "title": "Widgets, Siri und Teilen",
+      "icon": "widget",
+      "questions": [
+        {
+          "id": "anadir-widget",
+          "q": "Wie lege ich ein Widget der App auf den Home-Bildschirm?",
+          "a": "<p>Widgets zeigen das Wetter, ohne die App zu öffnen; du fügst sie auf dem Home-Bildschirm des Telefons hinzu.</p><ol class=\"steps\"><li class=\"only-ios\">Halte den Finger auf eine freie Stelle des Home-Bildschirms, bis die Symbole wackeln, und tippe auf <span class=\"ui\">Bearbeiten</span> › <span class=\"ui\">Widget hinzufügen</span>.</li><li class=\"only-android\">Halte den Finger auf eine freie Stelle des Home-Bildschirms und tippe auf <span class=\"ui\">Widgets</span>.</li><li>Such die App „Weather Then & Next“.</li><li class=\"only-ios\">Wische, um Widget und Größe zu wählen, tippe auf <span class=\"ui\">Widget hinzufügen</span> und platziere es. Tippe zum Abschluss auf <span class=\"ui\">Fertig</span>.</li><li class=\"only-android\">Halte den Finger auf das Widget und zieh es auf den Bildschirm (bei manchen Telefonen tippst du darauf und dann auf <span class=\"ui\">Hinzufügen</span>). Öffnet sich <span class=\"ui\">Ort des Widgets</span>, wähle seinen Ort.</li><li class=\"only-android\">Um die Größe zu ändern, halte den Finger darauf und zieh an seinen Rändern.</li></ol><p class=\"tip\">Die Widgets Das Jahr im Vergleich zum Normalen, An diesem Tag und Klimastreifen brauchen die Daten seit 1940 des Ortes: Öffne sie einmal unter Nützliches und tippe auf Herunterladen.</p>"
+        },
+        {
+          "id": "widget-con-otro-lugar",
+          "q": "Wie lege ich ein Widget mit einem anderen Ort als dem der App an?",
+          "a": "<p>Jedes Widget kann seinen eigenen Ort haben: zum Beispiel eines für zu Hause und eines für deinen Urlaubsort.</p><ol class=\"steps\"><li>Füge diesen Ort vorher zu deinen Favoriten hinzu (<span class=\"ui\">Zahnrad</span> › <span class=\"ui\">Ort hinzufügen</span>).</li><li class=\"only-ios\">Halte auf dem Home-Bildschirm den Finger auf das Widget und tippe auf <span class=\"ui\">Widget bearbeiten</span>.</li><li class=\"only-android\">Halte auf dem Home-Bildschirm den Finger auf das Widget und tippe auf den <span class=\"ui\">Stift</span> (oder die Widget-Einstellungen, je nach Telefon).</li><li class=\"only-ios\">Wähle bei <span class=\"ui\">Ort</span> einen deiner Favoriten, <span class=\"ui\">Aktueller Standort</span> oder <span class=\"ui\">In der App gewählter Ort</span>.</li><li class=\"only-android\">Wähle bei <span class=\"ui\">Ort des Widgets</span> einen deiner Favoriten, <span class=\"ui\">Aktueller Standort</span> oder <span class=\"ui\">In der App gewählter Ort</span>.</li></ol><p class=\"tip\"><span class=\"only-ios\">Hast du den Favoriten gerade erst hinzugefügt und er steht nicht in der Liste, öffne die App einmal. </span>Mit „In der App gewählter Ort“ wechselt das Widget jedes Mal, wenn du in der App den Ort wechselst.</p>"
+        },
+        {
+          "id": "widget-pantalla-de-bloqueo",
+          "platform": "ios",
+          "q": "Wie zeige ich die Temperatur auf dem Sperrbildschirm an?",
+          "a": "<p>Für den Sperrbildschirm des iPhone gibt es zwei Widgets: Temperatur jetzt und Luftqualität.</p><ol class=\"steps\"><li>Halte bei entsperrtem iPhone den Finger auf den Sperrbildschirm und tippe auf <span class=\"ui\">Anpassen</span>.</li><li>Wähle den Sperrbildschirm und tippe auf das Feld für Widgets unter der Uhrzeit (oder auf das Datum darüber für das einzeilige Format).</li><li>Such „Weather Then & Next“ und wähle <span class=\"ui\">Temperatur jetzt</span> oder <span class=\"ui\">Luftqualität</span> im gewünschten Format (rund, rechteckig oder einzeilig).</li></ol><p class=\"tip\">Temperatur jetzt zeigt auch Höchst- und Tiefstwert und das, was in den nächsten 3 Stunden kommt.</p>"
+        },
+        {
+          "id": "preguntar-a-siri-si-va-a-llover",
+          "platform": "ios",
+          "q": "Wie frage ich Siri, ob es regnen wird?",
+          "a": "<p>Siri antwortet mit den Daten der App, ohne sie zu öffnen; du musst nichts einrichten.</p><ol class=\"steps\"><li>Öffne die App mindestens einmal, damit sie die Daten deiner Orte hinterlegt.</li><li>Sag „Hey Siri, wird es regnen in Weather Then & Next?“. Der Satz muss den Namen der App enthalten.</li><li>Für einen anderen deiner Orte nenne ihn: „Wird es in Sevilla regnen in Weather Then & Next?“.</li><li>Um alle Fragen zu sehen, die Siri versteht, tippe auf das <span class=\"ui\">Zahnrad</span> und bei <span class=\"ui\">Siri und Kurzbefehle</span> auf die Taste mit den Kurzbefehlen der App: Die Kurzbefehle-App öffnet sich mit den neun Fragen.</li></ol><p class=\"tip\">Weitere nützliche Fragen: „Was soll ich anziehen in Weather Then & Next?“ oder „Wie viel hat es dieses Jahr geregnet in Weather Then & Next?“. In der Kurzbefehle-App kannst du sie auf den Home-Bildschirm oder auf die Aktionstaste legen.</p>"
+        },
+        {
+          "id": "compartir-tiempo-de-hoy",
+          "q": "Wie teile ich das heutige Wetter als Bild?",
+          "a": "<p>Die Karte mit dem aktuellen Wetter hat eine Taste, die ein Bild des Tages erstellt, das du verschicken oder speichern kannst.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Heute</span>.</li><li>Tippe auf der großen Karte mit dem aktuellen Wetter unten links auf die Taste zum <span class=\"ui\">Teilen</span> (die rechte ist die Karte).</li><li>Wähle, an wen oder wohin du es schickst, oder speichere es in deinen Fotos.</li></ol><p class=\"tip\">Das Bild enthält Ort und Datum, wie heute im Vergleich zum Normalen und zu gestern ist, das aktuelle Wetter, Höchst- und Tiefstwert mit den Normalwerten und den erwarteten Regen.</p>"
+        },
+        {
+          "id": "compartir-resumen-del-mes",
+          "q": "Wie teile ich eine Zusammenfassung des Monats oder der Woche?",
+          "a": "<p>Der Monats-/Wochenrückblick erstellt eine Karte mit dem Satz und den Zahlen des Zeitraums, bereit zum Verschicken.</p><ol class=\"steps\"><li>Tippe oben rechts auf die Werkzeugtaste, um <span class=\"ui\">Nützliches</span> zu öffnen.</li><li>Wähle <span class=\"ui\">Monats-/Wochenrückblick</span>.</li><li>Wähle oben <span class=\"ui\">Monat</span> oder <span class=\"ui\">Woche</span> und geh mit den Pfeilen zum gewünschten Zeitraum (bis zurück nach 1940).</li><li>Tippe auf <span class=\"ui\">Als Bild teilen</span>.</li></ol><p class=\"tip\">Auch andere Werkzeuge teilen Bilder: die Klimastreifen in Jahresberichte und Wie sich die Vorhersage verändert hat, mit der Teilen-Taste oben.</p>"
+        }
+      ]
+    },
+    {
+      "id": "ajustes",
+      "title": "Orte und Einstellungen",
+      "icon": "settings",
+      "questions": [
+        {
+          "id": "anadir-lugar-a-favoritos",
+          "q": "Wie füge ich einen Ort zu den Favoriten hinzu, und wie sortiere oder lösche ich ihn?",
+          "a": "<p>Deine Lieblingsorte verwaltest du in den Einstellungen und wählst sie dann in jedem Tab aus.</p><ol class=\"steps\"><li>Tippe oben links auf das <span class=\"ui\">Zahnrad</span>.</li><li>Tippe in der Liste der Orte auf <span class=\"ui\">Ort hinzufügen</span>.</li><li>Gib den Namen der Stadt oder des Dorfes ein und wähle den richtigen aus der Liste (jeder mit Region und Land).</li><li class=\"only-ios\">Zum Sortieren halte den Finger auf einen Ort und zieh ihn; zum Löschen wische ihn nach links.</li><li class=\"only-android\">Zum Sortieren oder Löschen tippe rechts neben dem Ort auf das Menü <span class=\"ui\">⋮</span>: <span class=\"ui\">Nach oben</span>, <span class=\"ui\">Nach unten</span> oder <span class=\"ui\">Löschen</span>.</li></ol><p class=\"tip\">Favoriten haben Vorteile: Die App speichert jeden Tag eine Kopie ihrer Vorhersage, um zu sehen, wie gut sie stimmt, und du kannst sie in Widgets festlegen.</p>"
+        },
+        {
+          "id": "cambiar-a-fahrenheit-o-millas",
+          "q": "Wie stelle ich auf Grad Fahrenheit, Meilen pro Stunde oder Zoll um?",
+          "a": "<p>Die Einheiten wählst du für jeden Wert einzeln, und sie gelten für die ganze App, die Widgets und die Hinweise.</p><ol class=\"steps\"><li>Tippe auf das <span class=\"ui\">Zahnrad</span>.</li><li>Scrolle bis <span class=\"ui\">Einheiten</span>.</li><li>Wähle bei <span class=\"ui\">Temperatur</span> die Option <span class=\"ui\">Fahrenheit</span>.</li><li>Wähle bei <span class=\"ui\">Wind</span> die Option <span class=\"ui\">mph</span> (oder m/s oder Knoten), bei <span class=\"ui\">Niederschlag</span> <span class=\"ui\">Zoll</span> und bei <span class=\"ui\">Luftdruck</span> nach Wunsch inHg oder mmHg.</li></ol><p class=\"tip\">Die Schwellen der Hinweise und der Kleidungsempfehlung (30° für einen heißen Tag, Böen von 60 km/h …) werden automatisch in die gewählte Einheit umgerechnet.</p>"
+        },
+        {
+          "id": "que-estacion-usa",
+          "q": "Von welcher Station stammt die aktuelle Temperatur, und wo sehe ich das?",
+          "a": "<p>Die aktuelle Temperatur ist die an der nächstgelegenen Station gemessene; die App sagt dir, welche es ist und wie weit sie entfernt ist.</p><ol class=\"steps\"><li>Öffne den Tab <span class=\"ui\">Heute</span>: Unter dem aktuellen Wetter stehen die Station und die Uhrzeit der Messung.</li><li>Tippe auf die Karte mit dem aktuellen Wetter, um ihr Fenster zu öffnen.</li><li>Scrolle bis <span class=\"ui\">Woher jeder Wert kommt</span>: Bei <span class=\"ui\">Temperatur</span> siehst du die Station, ihr Netz, wie viele km sie entfernt ist, wann sie gemessen hat und was das Modell lieferte.</li><li>Um zu sehen, woher die Werte jedes vergangenen Tages stammen (zum Beispiel „Gemessen von NOAA in …“), tippe auf das <span class=\"ui\">Zahnrad</span> und auf <span class=\"ui\">Gespeicherte Daten</span>.</li></ol><p class=\"tip\">In Spanien und Frankreich kannst du die Stationen von AEMET oder Météo-France nutzen, wenn du deinen kostenlosen Schlüssel unter <span class=\"ui\">Stationsbeobachtungen</span> in den Einstellungen einträgst.</p>"
+        },
+        {
+          "id": "poner-clave-aemet",
+          "q": "Wie trage ich meinen AEMET-Schlüssel ein, um deren Stationen und Warnungen zu sehen?",
+          "a": "<p>Mit deinem kostenlosen AEMET-Schlüssel nutzt die App die Messungen ihrer Stationen und ihre amtlichen Warnungen.</p><ol class=\"steps\"><li>Tippe auf das <span class=\"ui\">Zahnrad</span> und bei <span class=\"ui\">Stationsbeobachtungen</span> auf <span class=\"ui\">AEMET (nur Spanien)</span>.</li><li>Folge den 4 Schritten unter „So bekommst du den Schlüssel“: Die Taste öffnet die Website von AEMET OpenData, wo du ihn mit deiner E-Mail-Adresse beantragst.</li><li>Kopiere den Schlüssel, den du per E-Mail bekommst (ein langer Text, der mit „eyJ“ beginnt).</li><li>Geh zurück in die App, tippe auf <span class=\"ui\">Einsetzen</span> und dann auf <span class=\"ui\">Prüfen und speichern</span>.</li></ol><p class=\"tip\">Der AEMET-Schlüssel läuft alle 3 Monate ab: Die App erinnert dich mit einer Mitteilung unter der Glocke. Météo-France (Frankreich) und OpenAQ (Luftqualität) trägst du genauso ein.</p>"
+        },
+        {
+          "id": "ajustar-ropa-recomendada",
+          "q": "Wie passe ich die Kleidungsempfehlung daran an, ob ich schnell friere oder mir schnell warm wird?",
+          "a": "<p>Die Kleidung, die Heute empfiehlt, lässt sich an dich anpassen: indem du sagst, ob dir kalt oder warm war, oder indem du ihre Grenzwerte änderst.</p><ol class=\"steps\"><li>Tippe unter <span class=\"ui\">Heute</span> auf den blauen Text einer Empfehlung („Wenn du jetzt rausgehst“) und sag, ob dir warm oder kalt war: Die App lernt deine persönliche Anpassung.</li><li>Um die Grenzwerte von Hand zu ändern, tippe auf das <span class=\"ui\">Zahnrad</span> und bei <span class=\"ui\">Kleidungsempfehlung</span> auf <span class=\"ui\">Kleidungsempfehlung einstellen</span>.</li><li>Ändere jeden Grenzwert mit <span class=\"ui\">−</span> und <span class=\"ui\">+</span> (Mantel, Pullover, Schirm, Sonnenbrille, Sonnencreme …); geänderte erscheinen in Blau.</li><li>Um alles rückgängig zu machen, tippe ganz unten auf <span class=\"ui\">Standardwerte wiederherstellen</span>.</li></ol><p class=\"tip\">Auch Siri nutzt diese Grenzwerte, wenn sie auf „Was soll ich anziehen?“ antwortet (nur iPhone).</p>"
         }
       ]
     }
