@@ -2,6 +2,7 @@
   "categories": [
     {
       "id": "hoy",
+      "part": "hacer",
       "title": "今天和未来几小时",
       "icon": "cloud",
       "questions": [
@@ -41,11 +42,6 @@
           "a": "<p>“今天”会告诉你现在的风和每小时的阵风；如果阵风将达到 60 km/h 或以上，还会出现一张列出时段的提醒卡片。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，在今日数据里找到<span class=\"ui\">风</span>格子：大数字是现在的平均风速，下方是阵风。轻点它的<span class=\"ui\">ⓘ</span>，查看它在蒲福风级中的等级以及实际感受。</li><li>在<span class=\"ui\">逐小时</span>中，气温下方是风的图表：绿线是平均风速，颜色较浅的虚线是每小时的最大阵风。滑动手指，可查看每小时的“平均–阵风”。</li><li>如果未来 12 小时内预计有 60 km/h 或以上的阵风，在页面最下方的<span class=\"ui\">未来 12 小时提醒</span>中会出现<span class=\"ui\">大风</span>卡片，其中有一句话，例如“11:00 至 14:00，阵风最高 72 km/h。”</li><li>要查看到后天为止的情况，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">风</span>：点线分别标出大风（60 km/h）、暴风（90 km/h）和飓风（118 km/h）。</li></ol><p class=\"tip\">如果想让 App 自动提醒你，请在<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span>中打开<span class=\"ui\">强阵风</span>：预计未来 6 小时内有 60 km/h 或以上的阵风时就会提醒。要查看其他日子，请在<span class=\"ui\">未来几天</span>中选择<span class=\"ui\">阵风</span>：小窗口会显示最强的阵风大约在几点。</p>"
         },
         {
-          "id": "inversion-termica-frio-en-el-valle",
-          "q": "为什么有时山谷比山上还冷？",
-          "a": "<p>这是逆温：在晴朗无风的夜晚，尤其是冬季，较重的冷空气会沉积在谷底，高处反而更暖。会出现逆温时，App 会提醒你。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到页面最下方的<span class=\"ui\">未来 12 小时提醒</span>。</li><li>如果会出现逆温，就会显示<span class=\"ui\">逆温</span>卡片（这一部分的最后一张），其中有一句话，例如“22:00 至 11:00 有逆温：约 600 m 高处将比地面暖最多 6°。”</li><li>它的图表每小时一根柱子，表示高处与地面的温差：向上的是有逆温的小时；向下且颜色较淡的是正常的小时。</li><li>轻点它的<span class=\"ui\">ⓘ</span>，查看完整说明：如何计算，以及为什么它有利于雾和污染的形成。</li></ol><p class=\"tip\">只有连续至少 3 小时出现逆温且温差达到 2° 时才会显示这张卡片，海拔约 2,700 m 以上不会显示。如果从来没见过它，请检查<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>中的<span class=\"ui\">“今天”中的逆温</span>是否已打开。</p>"
-        },
-        {
           "id": "visibilidad-para-conducir-esta-manana",
           "q": "今天早上开车能见度好吗？",
           "a": "<p>“能见度”格子告诉你现在能看多远，以及这对开车意味着什么；逐小时预报的图表则告诉你它会怎么变化。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，在今日数据里找到<span class=\"ui\">能见度</span>格子：大数字是现在能看到的距离（例如“350 m”或“10 km 或以上”），下方是等级（<span class=\"ui\">雾</span>、<span class=\"ui\">轻雾</span>、<span class=\"ui\">一般</span>或<span class=\"ui\">良好</span>）和数据来源：测得它的机场或<span class=\"ui\">预报</span>。</li><li>轻点它的<span class=\"ui\">ⓘ</span>：顶部说明现在的能见度对开车意味着什么，下方是雾天驾驶的建议。</li><li>要查看未来几小时，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">能见度</span>：深灰色柱子表示雾（低于 1 km），浅灰色柱子表示轻雾（低于 5 km）。</li><li>手指按住图表并滑动到你出发的时间，查看那时的能见度。</li></ol><p class=\"tip\">冬季还要留意是否会结冰：在<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span>中打开<span class=\"ui\">道路结冰</span>，如果第二天早上路面可能结冰，App 会在前一天下午提醒你。</p>"
@@ -59,6 +55,7 @@
     },
     {
       "id": "prevision",
+      "part": "hacer",
       "title": "未来几天的预报",
       "icon": "chart",
       "questions": [
@@ -106,6 +103,7 @@
     },
     {
       "id": "mapa",
+      "part": "hacer",
       "title": "天气地图",
       "icon": "map",
       "questions": [
@@ -133,6 +131,7 @@
     },
     {
       "id": "comparar-anos",
+      "part": "hacer",
       "title": "对比年份和时期",
       "icon": "history",
       "questions": [
@@ -180,6 +179,7 @@
     },
     {
       "id": "comparar-lugares",
+      "part": "hacer",
       "title": "对比地点",
       "icon": "place",
       "questions": [
@@ -222,6 +222,7 @@
     },
     {
       "id": "pasado",
+      "part": "hacer",
       "title": "过去的天气",
       "icon": "data",
       "questions": [
@@ -309,6 +310,7 @@
     },
     {
       "id": "fiabilidad",
+      "part": "hacer",
       "title": "预报准吗？",
       "icon": "target",
       "questions": [
@@ -350,59 +352,8 @@
       ]
     },
     {
-      "id": "entender",
-      "title": "理解数据",
-      "icon": "info",
-      "questions": [
-        {
-          "id": "que-significa-probabilidad-de-lluvia",
-          "q": "40% 的降水概率是什么意思？",
-          "a": "<p>意思是：在 100 次类似的情况中，大约有 40 次会下雨：有可能下雨，但更可能还是不下。它不说明会下多少，也不说明下多久：40% 并不是说一天中有 40% 的时间在下雨。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，轻点<span class=\"ui\">降水</span>格子（角上有一个 ⓘ）。大数字是全天的降水概率：取各小时中最高的那个。</li><li>顶部的窗口会用文字告诉你；概率为 40% 时：“今天可能下雨：降水概率 40%，最好带把伞。”</li><li>下方是刻度：低于 10%，可能性很小；10% 到 30%，不太可能；30% 到 60%，可能下雨；60% 到 80%，很可能；80% 或以上，几乎肯定。</li><li>请结合格子数字下方的预计降水量（mm）一起看：40% 配 1 mm 不算什么；30% 配 15 mm 则是一场强但不确定的降雨，雷雨常常如此，在一个地方倾盆而下，几公里外却滴雨未落。</li><li>要知道是哪几个小时，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">降水概率</span>：每根柱子代表一小时。它的 ⓘ 会提醒你，这表示下雨的可能性有多大，而不是雨量有多少。</li></ol><p class=\"tip\">由于全天的概率取的是可能性最高的那个小时，40% 可能只针对下午的一小段时间。要看这里预报的降雨通常准不准，请打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">可靠性</span>，查看<span class=\"ui\">降水报得准吗？</span>。</p>"
-        },
-        {
-          "id": "cuanta-lluvia-es-mucha",
-          "q": "多少雨算多？5 mm 或 20 mm 是什么概念？",
-          "a": "<p>1 mm 就是每平方米 1 升水。多还是少，要看是在多长时间内落下的：一整天 20 mm 是很大的雨；如果在一小时内落下，就是一场能让街道积水的阵雨。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">降水</span>格子的大数字下方会显示全天的预计降水量（例如“预计 5 mm”）。</li><li>轻点这个格子：顶部告诉你这个雨量意味着什么，下方是一天的刻度：少于 1 mm，只有几滴；1 到 5 mm，小雨；5 到 10 mm，中雨，能把地面淋透；10 到 20 mm，大雨，会有积水；20 mm 或以上，很大的雨，有内涝风险。所以，一天 5 mm 已经是中雨，20 mm 则是很大的雨。</li><li>要看雨量如何分布，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">降水量</span>。在一个小时内，约 2 mm 就已是中雨，超过 15 mm 则是强阵雨。</li><li>轻点右上角的<span class=\"ui\">?</span>：帮助的最后，<span class=\"ui\">1 mm 降水是什么意思</span>用例子作了说明（20 m² 的露台上落下 10 mm，就是 200 升）。</li></ol><p class=\"tip\">从 1 mm 起，这一天就算作雨日。如果想在有阵雨时收到提醒，请打开<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span> › <span class=\"ui\">强降雨</span>：如果未来 2 小时内预计一小时降水达到 10 mm 或以上，就会提醒你。</p>"
-        },
-        {
-          "id": "que-es-la-sensacion-termica",
-          "q": "体感温度是什么？为什么和气温不一样？",
-          "a": "<p>它是身体感受到的温度。温度计测的是背阴处的空气，但风会带走身体的热量，炎热时的潮湿让汗水难以蒸发，直射的阳光又会加热身体：所以感觉上可能高或低好几度。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，当前温度下方会显示<span class=\"ui\">体感温度</span>及其数值。</li><li>轻点当前天气卡片。顶部的窗口会说明体感差多少以及原因；例如：“体感比实际气温低 4°：风带走了身体的热量。”</li><li>再往下，在体感温度的说明中有刻度：低于 0°，很冷；0 到 10°，冷；10 到 18°，凉爽；18 到 25°，舒适；25 到 30°，微热；30 到 35°，热；35° 或以上，酷热。</li><li>要查看未来几小时的情况，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">体感</span>：<span class=\"ui\">气温和体感</span>图表把两条线放在一起，你就能看到它们什么时候拉开距离。</li></ol><p class=\"tip\">App 就是根据体感温度给你推荐穿衣的。它来自预报模型，并用气象站的实测加以校正：如果气象站比模型低 3°，体感也会下调 3°。</p>"
-        },
-        {
-          "id": "que-es-lo-normal-1991-2020",
-          "q": "用来对比一切的“常年值”（1991–2020）是什么？",
-          "a": "<p>它是 1991 年至 2020 年这 30 年里一年中每个日期的平均值，也是世界气象组织采用的参考时段。它能告诉你某一天、某个月或某一年是寻常的，还是超出了常态。</p><ol class=\"steps\"><li>对每个日期，取这 30 年中前后 7 天内的所有日子求平均，让曲线更平滑。这样就得到了常年的最高、最低和平均气温，以及常年降水量。</li><li>数据来自最近的、有长期记录的 NOAA 气象站（如果 25 km 内有的话）；否则来自 ERA5 再分析，即对该地区天气的重建。添加地点时只下载一次。</li><li>在哪里能看到：在<span class=\"ui\">今天</span>中，有一句话把今天的平均气温和常年值作对比；在<span class=\"ui\">逐日</span>条带中，每根柱子后面的灰色带（从常年最低到常年最高）。</li><li>在每一天的详情中，<span class=\"ui\">与常年值对比</span>部分附有说明：“常年值：1991–2020 年这些日期（±7 天）的平均值。”</li><li>在<span class=\"ui\">历史</span>和<span class=\"ui\">实用工具</span>的图表中，是图例里标着<span class=\"ui\">常年值 1991–2020</span>的灰色线条。每张图表的 ⓘ 会说明它使用哪种常年值。</li></ol><p class=\"tip\">App 的常年值可能与电视或气象部门的不一致，它们可能采用别的气象站、别的时段或整月的平均：差别通常在一度左右。花粉、雾和雷暴没有常年值。</p>"
-        },
-        {
-          "id": "que-significa-el-indice-uv",
-          "q": "紫外线指数是什么意思？达到多少需要防护？",
-          "a": "<p>它衡量阳光中紫外线的强度，也就是会晒伤皮肤、伤害眼睛的那部分光线。从 3 起最好做防护，从 6 起更要做好防护。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，查看<span class=\"ui\">紫外线指数</span>格子：数字是今天预计的最高值，通常出现在太阳正午前后，下方显示其等级（“今日最高：高”）。</li><li>轻点它（角上有一个 ⓘ）：顶部会告诉你今天需要怎样的防护；例如等级为高时，“涂 SPF 30 或以上的防晒霜，戴墨镜和帽子”。</li><li>下方是世界卫生组织的刻度：0 到 2，低；3 到 5，中等（中午戴墨镜、涂防晒霜、待在阴凉处）；6 到 7，高；8 到 10，很高（避免在一天中最热的几个小时晒太阳）；11 或以上，极高。</li><li>要查看它在一天中的变化，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">紫外线指数</span>：清晨和傍晚要低得多，夜里为零。</li></ol><p class=\"tip\">薄云会让大部分紫外线透过，所以阴天并不总是没有风险。海拔越高，或靠近会反射阳光的雪、水或沙滩，指数也会升高。</p>"
-        },
-        {
-          "id": "que-significa-la-humedad",
-          "q": "湿度是什么意思？为什么显示 90% 却不下雨？",
-          "a": "<p>这是相对湿度：空气中所含的水汽，与该温度下空气最多能容纳的水汽之比。达到 100% 时空气就饱和了，会形成雾、露水或水滴；但 90% 并不意味着会下雨。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，查看<span class=\"ui\">湿度</span>格子：大数字是当前湿度，下方是现在或过去一小时的降水。</li><li>轻点它（角上有一个 ⓘ）：顶部会告诉你这意味着什么；例如：“空气非常潮湿，接近饱和。容易出现雾、露水或降雨，衣服也不容易干。”</li><li>下方是刻度：低于 30%，非常干燥；30% 到 40%，干燥；40% 到 60%，最舒适；60% 到 80%，潮湿；80% 或以上，非常潮湿。</li><li>要查看未来几小时的情况，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">湿度</span>。你会看到它在夜间升高、下午降低：冷空气能容纳的水汽更少，所以空气中的水量不变时，一降温湿度就会上升。</li></ol><p class=\"tip\">天热时，湿度大会让人觉得闷热；天冷时，湿冷更透骨。体感温度和推荐的穿衣已经考虑到了这一点。</p>"
-        },
-        {
-          "id": "niveles-de-calidad-del-aire",
-          "q": "空气质量的各个等级是什么意思？",
-          "a": "<p>App 用六个等级概括空气状况，从良好到极差，采用欧洲环境署的界限。等级取决于状况最差的那种污染物：只要有一种偏高，空气就不算好。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，向下滑到<span class=\"ui\">空气质量</span>，轻点等级标签（<span class=\"ui\">良好</span>、<span class=\"ui\">尚可</span>……）。</li><li>会打开<span class=\"ui\">空气质量等级</span>：顶部说明现在起主导作用的是哪种污染物，以及它有多少分。每种污染物的得分从 0 到 100，每 20 分为一个等级。</li><li>下方是每个等级下该怎么做：<span class=\"ui\">良好</span>，任何户外活动都可以；<span class=\"ui\">尚可</span>，几乎所有人都没问题；<span class=\"ui\">中等</span>，有哮喘、心脏或呼吸系统疾病的人应减少户外剧烈运动；<span class=\"ui\">较差</span>，所有人都应减少户外活动强度；<span class=\"ui\">很差</span>，避免户外剧烈活动；<span class=\"ui\">极差</span>，尽量不要外出。</li><li>也可以轻点<span class=\"ui\">综合指数</span>、<span class=\"ui\">欧洲指数</span>或<span class=\"ui\">美国指数</span>，看看它们各自是什么以及其范围：欧洲指数对颗粒物取 24 小时平均，所以变化更慢。</li></ol><p class=\"tip\">敏感人群是指有哮喘或其他呼吸系统、心脏疾病的人，以及孕妇、儿童和老人。这是 CAMS 模型对你所在地区的估算；如果填入免费的 OpenAQ 密钥，就会使用最近官方监测站的实测值。</p>"
-        },
-        {
-          "id": "datos-medidos-y-datos-del-modelo",
-          "q": "气象站实测的数据和模型给出的数据有什么区别？",
-          "a": "<p>实测值是某个具体地点的仪器真实测得的数值。模型则是计算机针对几公里范围的区域算出来的：它用来预报未来，也用来提供没人测量的数据。App 尽可能使用实测值，并告诉你每项数据的来源。</p><ol class=\"steps\"><li>实测的（如果附近有气象站）：<span class=\"ui\">今天</span>中当前的温度、湿度、风和气压，以及来自最近机场的能见度（否则会标注“· 预报”）。轻点当前天气卡片，<span class=\"ui\">每项数据的来源</span>会详细说明。</li><li>来自模型的：预报（稍后、明天和未来几天的天气）、降水概率、紫外线指数、云量、预报的雾，以及体感温度，后者会根据气象站的偏差加以校正。当前的天空状况来自模型，并用气象站、降雨雷达和机场观测到的云加以校正。</li><li>在<span class=\"ui\">逐小时</span>图表（位于<span class=\"ui\">今天</span>中）里，实线是实测值（图例写着“…实测”），虚线是预报值。</li><li>对于过去的日子，从<span class=\"ui\">历史</span>打开某一天的详情：例如会写着“最高和最低气温为……气象站实测；其余数据来自再分析”，或者说明附近没有气象站。再分析是对该地区过去天气的重建，不是实测。</li><li>在<span class=\"ui\">空气质量</span>中，每种污染物都标有“实测”（来自 OpenAQ 监测站，如果你填入了密钥）或“模型”。</li><li>每个格子和每张图表的 ⓘ 中都有一部分“数据来源”。</li></ol><p class=\"tip\">因此，实测值和模型值并不总是一致：模型是整个区域的平均，而山谷、海岸或山区可能相差几度。打开校正后的预报，App 会修正模型在你所在地点常见的偏差。</p>"
-        },
-        {
-          "id": "por-que-cambia-la-prevision-lejana",
-          "q": "为什么 10 天后的预报每天都变化这么大？",
-          "a": "<p>因为大气是混沌的：对今天大气状态的一点小误差，会随着时间一天天放大。预报每天会用新数据重新计算好几次，而对 10 天后的预报，每个版本可能都相差不少。前 3 到 4 天相当可靠；一周以后的预报，就当作参考吧。</p><ol class=\"steps\"><li>要看某一天的预报变动了多少，请在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>中打开它的详情，轻点<span class=\"ui\">这一天的预报如何变化</span>：每个点都是之前每一天对这一天的预报。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">可靠性</span>，查看<span class=\"ui\">按提前天数的平均误差</span>：这里的最高和最低气温随提前天数不同平均误差多少。通常日子越远，误差越大。</li><li>在<span class=\"ui\">预报与实况</span>标签页中，在顶部选择提前时间（从<span class=\"ui\">1 天</span>到<span class=\"ui\">15 天</span>），逐日对比当时的预报和实际天气。试试 1 天和 10 天：差别一眼就能看出来。</li></ol><p class=\"tip\">如果明天或后天有安排，请打开<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span> › <span class=\"ui\">预报变化</span>：如果预报与昨天相比变化很大（出现或不再有降雨，或最高、最低气温变化 5° 或以上），就会提醒你。</p>"
-        }
-      ]
-    },
-    {
       "id": "planificar",
+      "part": "hacer",
       "title": "规划出行和活动",
       "icon": "calendar",
       "questions": [
@@ -455,6 +406,7 @@
     },
     {
       "id": "aire",
+      "part": "hacer",
       "title": "空气、花粉与健康",
       "icon": "wind",
       "questions": [
@@ -492,6 +444,7 @@
     },
     {
       "id": "cielo",
+      "part": "hacer",
       "title": "天空：太阳、月亮和行星",
       "icon": "sun",
       "questions": [
@@ -529,6 +482,7 @@
     },
     {
       "id": "avisos",
+      "part": "hacer",
       "title": "App 的提醒和消息",
       "icon": "bell",
       "questions": [
@@ -576,6 +530,7 @@
     },
     {
       "id": "widgets",
+      "part": "hacer",
       "title": "小组件、Siri 与分享",
       "icon": "widget",
       "questions": [
@@ -630,6 +585,7 @@
     },
     {
       "id": "ajustes",
+      "part": "hacer",
       "title": "地点与设置",
       "icon": "settings",
       "questions": [
@@ -642,11 +598,6 @@
           "id": "cambiar-a-fahrenheit-o-millas",
           "q": "怎么改成华氏度、英里每小时或英寸？",
           "a": "<p>每项数据的单位可以分别选择，适用于整个 App、小组件和提醒。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>。</li><li>往下滑到<span class=\"ui\">单位</span>。</li><li>在<span class=\"ui\">温度</span>中选择<span class=\"ui\">华氏度</span>。</li><li>在<span class=\"ui\">风速</span>中选择<span class=\"ui\">mph</span>（或 m/s、节）；在<span class=\"ui\">降水量</span>中选择<span class=\"ui\">英寸</span>；如果需要，在<span class=\"ui\">气压</span>中选择 inHg 或 mmHg。</li></ol><p class=\"tip\">提醒和穿衣建议的阈值（热天 30°、阵风 60 km/h……）会自动换算成所选单位。</p>"
-        },
-        {
-          "id": "que-estacion-usa",
-          "q": "当前气温来自哪个气象站？在哪里查看？",
-          "a": "<p>当前气温是最近气象站的实测值；App 会告诉你是哪个站，以及距离多远。</p><ol class=\"steps\"><li>打开<span class=\"ui\">今天</span>标签页：当前天气下方注明了气象站和测量时间。</li><li>轻点当前天气卡片，打开它的窗口。</li><li>往下滑到<span class=\"ui\">每项数据的来源</span>：在<span class=\"ui\">温度</span>中可以看到气象站、所属网络、距离多少公里、测量时间以及模式给出的数值。</li><li>要查看每天的实况来自哪里（例如“NOAA 在……实测”），请轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">已存数据</span>。</li></ol><p class=\"tip\">在西班牙和法国，只要在“设置”的<span class=\"ui\">气象站观测</span>中填入你的免费密钥，就可以使用 AEMET 或 Météo-France 的气象站。</p>"
         },
         {
           "id": "poner-clave-aemet",
@@ -664,34 +615,14 @@
           "a": "<p>语言和配色在“设置”中选择，更改会立即在整个 App 中生效，无需关闭 App。</p><ol class=\"steps\"><li>轻点左上角的<span class=\"ui\">齿轮</span>。</li><li>在<span class=\"ui\">语言</span>中，轻点你想要的语言。共有八种，每种都配有国旗，并用该语言本身书写（<span class=\"ui\">Español</span>、<span class=\"ui\">English</span>、<span class=\"ui\">Français</span>……）。文字、日期、数字、帮助、手册和小组件都会随之改变。</li><li>往下滑到<span class=\"ui\">主题</span>，选择<span class=\"ui\">深色</span>：即使手机处于浅色模式，App 也会始终以深色模式显示。</li><li>要重新跟随手机的浅色或深色模式，请选择<span class=\"ui\">经典</span>。<span class=\"ui\">高对比度</span>让内容更易看清（高对比度的颜色和粗体文字），<span class=\"ui\">鲜艳</span>会让图表和图标使用非常鲜艳的颜色。</li></ol><p class=\"tip\">一开始 App 使用手机的语言（如果不是这八种之一，则使用英语）。在“主题”正上方的<span class=\"ui\">文字大小</span>中，可以只为本 App 选择<span class=\"ui\">小</span>、<span class=\"ui\">标准</span>或<span class=\"ui\">大</span>。小组件始终使用经典配色。</p>"
         },
         {
-          "id": "de-donde-salen-los-datos-y-cuanto-gasta",
-          "q": "数据来自哪里？App 会消耗多少流量？",
-          "a": "<p>App 没有自己的服务器：它直接从你的手机向公共服务请求数据，主要是 Open-Meteo 和各气象站。它消耗的移动数据非常少。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，往下滑到最后的<span class=\"ui\">关于</span>。</li><li>轻点<span class=\"ui\">数据来源与许可</span>：这里说明每项内容的来源（预报、历史数据、气象站实测、官方预警、空气质量、地图和雷达），并附有每个服务的链接及其许可。</li><li>返回后往上滑一点，找到<span class=\"ui\">API 用量</span>：App 及其小组件在过去 24 小时内向每个服务发出了多少次请求。轻点某个服务可查看详情。</li><li>正下方的<span class=\"ui\">调用日志</span>列出对每个服务的每次调用，包括时间以及成功（<span class=\"ui\">OK</span>）还是失败（<span class=\"ui\">ERROR</span>）。</li></ol><p class=\"tip\">一个地点的预报只有几 KB，最多每 15 分钟更新一次。最耗流量的是天气地图（每块图像都是一次下载），以及每个地点只需下载一次的 1940 年以来的数据（约 4 MB）。太阳、月亮和行星是在手机上计算的，无需联网。</p>"
-        },
-        {
           "id": "descargar-datos-desde-1940",
           "q": "怎么下载某个地点 1940 年以来的数据？会消耗多少？",
           "a": "<p>在“实用工具”中下载，每个地点只需一次，而且只有在你同意后才会下载。之后它们会保存在手机中，每天自动补上新的日子。</p><ol class=\"steps\"><li>在顶部选择地点，轻点<span class=\"ui\">齿轮</span>旁边的地点名称：各个工具使用的是你正在查看的地点。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入一个需要这些数据的工具，例如<span class=\"ui\">纪录</span>或<span class=\"ui\">年度报告</span>。</li><li>如果该地点还没有这些数据，会出现<span class=\"ui\">需要 1940 年以来的数据</span>，其中说明了下载的消耗。轻点<span class=\"ui\">下载</span>：只需几秒钟。</li><li>下载完成后，工具下方会说明数据来源：气温和降水来自附近有长期记录的气象站（NOAA，如有）；其余来自 ERA5 再分析。</li></ol><p class=\"tip\">下载会消耗 Open-Meteo 每天 10,000 次免费请求中的约 2,300 次，占用约 4 MB。这些数据可用于该地点的所有工具；其他地点需要单独下载。它们不会出现在“设置”›“已存数据”中：那里只有每天的预报副本和每天的实际天气。</p>"
         },
         {
-          "id": "se-acaban-las-consultas-gratuitas",
-          "q": "如果天气数据的免费请求次数用完了会怎样？",
-          "a": "<p>这种情况很难发生：提供预报的 Open-Meteo 免费方案每天允许 10,000 次请求，而 App 的正常使用只消耗其中一小部分。即使达到上限，App 也会继续显示最近一次下载的内容。</p><ol class=\"steps\"><li>要查看已经用了多少，请轻点<span class=\"ui\">齿轮</span>，往下滑到<span class=\"ui\">API 用量</span>。Open-Meteo 有一个进度条，显示过去 24 小时的用量，超过 80 % 时会变红。</li><li>轻点<span class=\"ui\">Open-Meteo</span>，查看它的四项上限，每项都有自己的进度条：每分钟 600 次、每小时 5,000 次、每天 10,000 次、每月 300,000 次。下方是 App 各部分的用量。</li><li>如果超过了某项上限，已保存的内容仍可查看；缺少数据的地方会显示“已达到 Open-Meteo 的请求上限，请稍后再试。”请稍等片刻再试。</li><li>如果消息说 Open-Meteo 负载过高，那就不是你的上限问题：该服务此刻负载很重，过几分钟再试即可。</li></ol><p class=\"tip\">最耗请求的是每个地点只需一次的操作：添加地点时获取常年值（约 783 次请求），以及 1940 年以来的数据（约 2,300 次，仅在你同意下载时）。Open-Meteo 按 IP 地址计数：你所在网络中使用它的其他设备也会计入。</p>"
-        },
-        {
-          "id": "temperatura-de-ahora-distinta-de-la-prevision",
-          "q": "为什么现在的气温与这个小时的预报气温不一致？",
-          "a": "<p>因为这是两回事：现在的气温是最近的气象站测得的，而预报来自模式，是对整个地区的估算，可能与某个具体温度计相差几度，在山谷、海岸和山区尤其如此。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，现在气温的下方写着数据来源（“……于……在……观测”）。如果写的是“根据……的实测估算”，说明实测数据已超过 20 分钟，并已按模式给出的此后变化推算到当前时间。</li><li>轻点当前天气卡片，往下滑到<span class=\"ui\">每项数据的来源</span>：在<span class=\"ui\">温度</span>中可以看到实测值和模式给出的值，从而看出差值。</li><li>在<span class=\"ui\">逐小时</span>图表中，实线是实测值，虚线是预报值。为了让两者衔接，现在的差值也会应用到接下来的几个小时，并逐渐减小，大约 6 小时后消失。</li><li>如果现在的实测值与下一小时的预报值相差 2° 或以上，图表下方会有一条说明，解释这一跳变。</li></ol><p class=\"tip\">同样，今天的最高和最低气温也会根据已测得的数值加以扩展。如果这里的预报几乎总是偏低或偏高，请在“预报”标签页中查看按此地校正的预报。</p>"
-        },
-        {
           "id": "agrandar-la-letra-de-la-app",
           "q": "怎么把 App 的文字调大？",
           "a": "<p>你可以在“设置”中为 App 单独指定一个文字大小，也可以让它跟随手机的文字大小。如果需要非常大的文字，第二种方式能调得更大。</p><ol class=\"steps\"><li>轻点左上角的<span class=\"ui\">齿轮</span>。</li><li>向下滑到<span class=\"ui\">文字大小</span>，就在单位的下方。</li><li>选择<span class=\"ui\">大</span>：App 的文字会始终比标准稍大，而不会改变手机的其他部分。</li><li>如果仍然觉得小，请选择<span class=\"ui\">跟随系统</span>（这是默认选项）：App 会使用手机设置中的文字大小。</li><li class=\"only-ios\">退出到 iPhone 的“设置”App，进入“显示与亮度”›“文字大小”，把滑块向右拖动。要更大的字号，请前往“辅助功能”›“显示与文字大小”›“更大字体”。</li><li class=\"only-android\">退出到 Android 的“设置”，找到“字体大小”（根据机型，在“显示”或“无障碍”中），把滑块向右拖动。</li><li>回到 App：变化立即生效，无需关闭 App。</li></ol><p class=\"tip\">反过来也可以：如果你整部手机都用大字，但在这个 App 中希望图表显示得更完整，请选择<span class=\"ui\">小</span>或<span class=\"ui\">标准</span>。<span class=\"only-ios\">顶部的按钮不会随文字变大；在最大的几档字号下，按住某个按钮即可看到放大的样子。</span></p>"
-        },
-        {
-          "id": "usar-la-app-con-voiceover-o-talkback",
-          "q": "可以用 VoiceOver 或 TalkBack 使用这个 App 吗？",
-          "a": "<p>可以。每个板块都会以完整的句子一次读出，图表会以摘要读出，许多图表还可以以声音收听。App 中不需要打开任何设置。</p><ol class=\"steps\"><li class=\"only-ios\">在“设置”›“辅助功能”›“VoiceOver”中打开 VoiceOver，然后打开 App。</li><li class=\"only-android\">在 Android 的“设置”中，于“无障碍”›“TalkBack”打开 TalkBack，然后打开 App。</li><li>每一小时、每一天和每个数据格子都会完整读出：例如在<span class=\"ui\">未来几天</span>中，会读出日期、天气、最高和最低气温、云量、降水，以及雷暴（如果有的话）。</li><li>图表会以摘要读出：在<span class=\"ui\">逐小时</span>（位于<span class=\"ui\">今天</span>中）里，读出现在的气温和每隔 4 小时的气温，以及从昨天起的最高和最低气温；在逐日预报中，读出最高的最高气温、最低的最低气温和降水最多的一天。</li><li class=\"only-ios\">要听气温如何起伏，请把焦点移到图表上，在转子中选择“音频图表”，然后连按两下。</li><li class=\"only-android\">要听气温如何起伏，请把焦点移到图表上，打开 TalkBack 的操作菜单（先向上再向右滑动），选择“以声音收听图表”：每个数值会响一个音，数值越高音越高。</li><li class=\"only-ios\">各部分的标题都是标题元素：在转子中选择“标题”，即可在标题之间跳转。</li><li class=\"only-android\">各部分的标题都是标题元素：在 TalkBack 的阅读控件中选择“标题”，即可在标题之间跳转。</li><li>在气候条纹中（<span class=\"ui\">实用工具</span> › <span class=\"ui\">年度报告</span>），<span class=\"only-ios\">用一根手指向上或向下轻扫</span><span class=\"only-android\">将滑块调高或调低</span>即可逐年浏览：每一年都会读出它与 1991–2020 年平均的差值。</li></ol><p class=\"tip\">小组件也会以句子读出，包括地点和显示的数据。每个界面的帮助（右上角的<span class=\"ui\">?</span>）都有一节<span class=\"only-ios\">VoiceOver</span><span class=\"only-android\">TalkBack</span>，说明该界面是如何朗读的。</p>"
         },
         {
           "id": "tema-de-alto-contraste",
@@ -702,14 +633,10 @@
     },
     {
       "id": "uso",
+      "part": "hacer",
       "title": "使用 App",
       "icon": "question",
       "questions": [
-        {
-          "id": "funciona-sin-conexion",
-          "q": "App 可以离线使用吗？",
-          "a": "<p>部分可以：没有网络时，可以查看最近一次下载的内容以及在手机上计算的内容。新数据、天气地图和空气质量需要联网。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>和<span class=\"ui\">预报</span>中会显示最近保存的预报。如果附近有气象站，现在气温的下方会写着更新时间（“更新于……”），让你知道数据是什么时候的。</li><li>已下载的历史数据仍可查看；已有 1940 年以来数据的地点，其<span class=\"ui\">实用工具</span>也可以使用。</li><li>太阳、月亮、行星和恒星是在手机上计算的，无需联网。</li><li>帮助和手册内置在 App 中。<span class=\"ui\">常见问题</span>显示的是你上次联网打开时保存的副本。</li><li>小组件会继续显示它们最近一次下载的内容。</li></ol><p class=\"tip\">恢复联网后，App 会自动更新所有内容。如果着急，可以在<span class=\"ui\">今天</span>中向下滑动来刷新数据。</p>"
-        },
         {
           "id": "donde-esta-el-manual",
           "q": "App 的完整手册在哪里？",
@@ -721,16 +648,6 @@
           "a": "<p>指南由六个带插图的页面组成，介绍 App 的基本功能，第一次打开时会自动显示。之后它会一直放在帮助的开头。</p><ol class=\"steps\"><li>轻点任一标签页右上角的<span class=\"ui\">?</span>。</li><li>在最顶部，轻点<span class=\"ui\">App 指南</span>（“用六个页面了解 App 的基本功能”）。</li><li>轻点<span class=\"ui\">下一步</span>或向左滑动来翻页；在最后一页，轻点<span class=\"ui\">开始使用</span>关闭指南。</li><li>要提前关闭，请轻点顶部的<span class=\"ui\">跳过</span>。</li></ol><p class=\"tip\">指南依次介绍“今天”，“预报”与“对比”，“历史”与“预报与实况”，“实用工具”，地图与帮助，以及小组件。要了解所有细节，指南下方有<span class=\"ui\">完整用户手册</span>。</p>"
         },
         {
-          "id": "la-app-envia-mi-ubicacion",
-          "q": "App 会保存或发送我的位置吗？",
-          "a": "<p>App 没有自己的服务器，没有账户、广告，也没有分析统计：你的位置只会发给天气服务，不会给其他任何人。为了提供天气，App 会直接从你的手机把地点的坐标发给这些服务，由它们返回数据。</p><ol class=\"steps\"><li>要在 App 中查看，请轻点<span class=\"ui\">齿轮</span>，向下滑到<span class=\"ui\">关于</span>，轻点<span class=\"ui\">数据来源与许可</span>：每个服务都有自己的一节，<span class=\"ui\">位置</span>一节说明你的位置只在设备上用于获取该地点的天气。</li><li>Open-Meteo 会收到坐标，用于预报、历史和空气质量，还会收到你搜索地点时输入的名称。</li><li>气象站和气象服务（AEMET、Météo-France、机场、NOAA、MeteoAlarm……）会收到坐标或周边区域，用来查找最近的气象站和该地点的预警。天气地图只请求你正在查看的区域的图块。</li><li class=\"only-ios\">为了给当前位置命名，iPhone 会询问 Apple 的地图服务。</li><li class=\"only-android\">为了给当前位置命名，会使用 Android 自身的地理编码。</li><li>要查看 App 的每一次调用，包括时间、服务和请求内容，请前往<span class=\"ui\">齿轮</span> › <span class=\"ui\">API 用量</span> › <span class=\"ui\">调用日志</span>。</li></ol><p class=\"tip\">手机上确实会保存你上一次的当前位置，以便打开 App 时在重新定位的同时先显示那里的天气，它永远不会离开手机。只有在你使用 App 时才会用到位置：你可以随时收回权限，手动选择地点。AEMET、Météo-France 和 OpenAQ 的密钥只会发送给各自的服务。完整的隐私政策链接在 App Store 和 Google Play 的 App 页面中。</p>"
-        },
-        {
-          "id": "hace-falta-cuenta",
-          "q": "需要创建账户或注册吗？",
-          "a": "<p>不需要。App 免费，没有账户，也没有内购，无需在任何地方注册即可使用全部功能。</p><ol class=\"steps\"><li>第一次打开时，它只会请求使用你位置的权限。这是可选的：如果不允许，请轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">添加地点</span>，手动搜索你的城市。</li><li>AEMET、Météo-France 和 OpenAQ 的密钥也是可选的：它们会加入各自气象站的实测数据，前两者还会加入官方预警。获取密钥需要在各服务的网站上注册：AEMET 只需要你的电子邮箱；Météo-France 和 OpenAQ 需要创建一个免费账户。密钥填在<span class=\"ui\">齿轮</span> › <span class=\"ui\">气象站观测</span>和<span class=\"ui\">空气质量</span>中。</li><li>这些密钥只保存在你的手机上，也只会发送给各自的服务。</li></ol><p class=\"tip\">由于没有账户，你的地点、设置和已存数据只在这部手机上，不会自动转移到别的手机：换新手机后，请重新添加地点和密钥。<span class=\"only-android\">如果你开启了 Google 备份，地点和设置可能会恢复，但密钥不会。</span></p>"
-        },
-        {
           "id": "borrar-todos-los-datos",
           "q": "怎么删除 App 保存的所有数据？",
           "a": "<p>App 保存的一切都只在你的手机上。你可以在 App 里逐项删除，或者卸载 App 一次性全部删除。</p><ol class=\"steps\"><li>已保存的预报和每天的实际天气：轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">已存数据</span>。轻点某个地点的<span class=\"ui\">垃圾桶</span>，选择<span class=\"ui\">删除此地点的所有数据</span>（或只删除一段日期）。用<span class=\"ui\">删除</span>确认：此操作无法撤销。</li><li>消息：轻点<span class=\"ui\">铃铛</span>和其中的<span class=\"ui\">垃圾桶</span>，保留<span class=\"ui\">全部</span>，删除你想删的时段。</li><li>调用日志：在<span class=\"ui\">齿轮</span> › <span class=\"ui\">API 用量</span>中，在<span class=\"ui\">删除早于以下时间的日志</span>里选择<span class=\"ui\">0 天（不保存）</span>。要删除特定日期，请进入<span class=\"ui\">调用日志</span>，轻点<span class=\"ui\">删除日志…</span>。</li><li>密钥：进入各服务的界面（在<span class=\"ui\">气象站观测</span>或<span class=\"ui\">空气质量</span>中），轻点<span class=\"ui\">删除密钥</span>。</li><li>收藏地点：在<span class=\"ui\">齿轮</span>的地点列表中删除。</li><li class=\"only-ios\">要一次性全部删除，包括设置、地点和 1940 年以来的数据：按住 App 图标，轻点“删除 App”并确认。</li><li class=\"only-android\">要一次性全部删除，包括设置、地点和 1940 年以来的数据：前往“设置”›“应用”›“Weather Then &amp; Next”›“存储”，轻点“清除存储空间”（App 会恢复到刚安装时的状态），或者卸载它。</li></ol><p class=\"tip\">1940 年以来的数据和已下载的预报没有单独的删除按钮：卸载 App 时会一并删除。<span class=\"only-ios\">请先用“删除密钥”删掉密钥：即使删除了 App，iPhone 的钥匙串也可能保留它们。</span><span class=\"only-android\">如果你开启了 Google 备份，重新安装后地点和设置可能会恢复，但密钥不会。</span></p>"
@@ -738,17 +655,13 @@
         {
           "id": "ensenar-una-pregunta-frecuente",
           "q": "怎么把这里的某个常见问题发给别人看？",
-          "a": "<p>这些问题在网上也有，每个都有自己的链接：复制后发出去，对方打开时就会看到这个问题已经展开，即使他没有安装 App。</p><ol class=\"steps\"><li>在手机或电脑的浏览器中打开 https://joseanquiles.github.io/public/weathertimeline/FAQ/</li><li>找到这个问题：在顶部的搜索框中输入几个词（会在问题和回答中搜索，不区分重音和大小写），或者轻点一个主题，只看它的问题。</li><li>轻点问题将其展开。这时网页地址的末尾会变成 # 加上问题的名称，例如 …/FAQ/#va-a-helar-esta-noche。</li><li>复制这个地址，通过消息或邮件发送。</li></ol><p class=\"tip\">网页会以打开者浏览器的语言显示，顶部有切换语言的选择器。要让它以中文显示，请在 # 之前加上 ?lang=zh-Hans：…/FAQ/?lang=zh-Hans#va-a-helar-esta-noche。在网页上，iPhone 和 Android 不同的步骤会带有各自的标记。在 App 内（? › 常见问题）没有复制链接的按钮：请在浏览器中操作。</p>"
-        },
-        {
-          "id": "app-en-ipad-o-tableta",
-          "q": "App 能在 iPad 或 Android 平板上使用吗？",
-          "a": "<p>可以。<span class=\"only-ios\">同一个 App 适用于 iPhone 和 iPad，需要 iOS 或 iPadOS 26 或更高版本。</span><span class=\"only-android\">同一个 App 适用于手机和平板，需要 Android 8.0 或更高版本。</span></p><ol class=\"steps\"><li class=\"only-ios\">在 iPad 上，在 App Store 中搜索“Weather Then &amp; Next”并安装；和 iPhone 上一样免费。</li><li class=\"only-android\">在平板上，在 Google Play 中搜索“Weather Then &amp; Next”并安装；和手机上一样免费。</li><li class=\"only-ios\">在 iPad 上可以竖屏或横屏使用（在 iPhone 上只能竖屏）。标签栏在顶部，而不是底部。</li><li class=\"only-android\">可以竖屏或横屏使用，也可以在自由调整大小的窗口中使用。在平板和宽窗口中，标签栏在左侧。</li><li>其他一切都一样：同样的标签页、实用工具、地图、提醒，以及主屏幕上的小组件。</li><li>地点、设置和已下载的数据保存在各自的设备上，设备之间不会同步：在平板上，请添加你的收藏地点（<span class=\"ui\">齿轮</span> › <span class=\"ui\">添加地点</span>），并为需要的地点下载 1940 年以来的数据。</li></ol><p class=\"tip\">如果你有 AEMET 或其他服务的密钥，也要在平板上填入：密钥只保存在你输入它的那台设备上。</p>"
+          "a": "<p>这些问题在网上也有，每个都有自己的链接：复制后发出去，对方打开时就会看到这个问题已经展开，即使他没有安装 App。</p><ol class=\"steps\"><li>在手机或电脑的浏览器中打开 https://joseanquiles.github.io/public/weathertimeline/FAQ/</li><li>在顶部选择部分：<span class=\"ui\">如何操作</span>（每种情况的分步指南）或<span class=\"ui\">工作原理</span>（数据从哪里来、是什么意思）。</li><li>找到这个问题：在顶部的搜索框中输入几个词（会在问题和回答中搜索，不区分重音和大小写），或者轻点一个主题，只看它的问题。如果要找的内容也在另一部分，会出现一个按钮带你过去。</li><li>轻点问题将其展开。这时网页地址的末尾会变成 # 加上问题的名称，例如 …/FAQ/#va-a-helar-esta-noche。</li><li>复制这个地址，通过消息或邮件发送。</li></ol><p class=\"tip\">网页会以打开者浏览器的语言显示，顶部有切换语言的选择器。要让它以中文显示，请在 # 之前加上 ?lang=zh-Hans：…/FAQ/?lang=zh-Hans#va-a-helar-esta-noche。在网页上，iPhone 和 Android 不同的步骤会带有各自的标记。在 App 内（? › 常见问题）没有复制链接的按钮：请在浏览器中操作。</p>"
         }
       ]
     },
     {
       "id": "problemas",
+      "part": "hacer",
       "title": "故障与疑问",
       "icon": "tools",
       "questions": [
@@ -771,11 +684,130 @@
           "id": "error-con-la-clave-aemet",
           "q": "AEMET 或 Météo-France 的密钥出错了。怎么办？",
           "a": "<p>通常是密钥过期了：AEMET 的密钥有效期为 3 个月，Météo-France 的则取决于你创建时选择的期限。申请一个新密钥并粘贴进去；在此期间，App 会继续使用其他数据正常工作。</p><ol class=\"steps\"><li>App 会在几个地方告诉你出了问题：<span class=\"ui\">铃铛</span>中的一条消息（“你的 AEMET 密钥无法使用”）、打开 App 时的一条提示（每天最多一次），以及“设置”中该服务那一行变成红色：<span class=\"ui\">密钥已过期：请生成新密钥</span>。</li><li>轻点铃铛消息中的<span class=\"ui\">添加密钥</span>，或提示中的<span class=\"ui\">前往设置</span>。也可以轻点<span class=\"ui\">齿轮</span>，在<span class=\"ui\">气象站观测</span>中轻点<span class=\"ui\">AEMET（仅限西班牙）</span>或<span class=\"ui\">Météo-France（仅限法国）</span>。</li><li>申请新密钥：AEMET 用界面上的按钮和你的电子邮箱申请；Météo-France 则进入其门户网站，在“Mes API”中再生成一个“API Key”。</li><li>完整复制密钥，轻点<span class=\"ui\">粘贴</span>，然后轻点<span class=\"ui\">检查并保存</span>。</li><li>如果显示“AEMET 不接受此密钥。请检查是否完整拷贝，或申请新密钥。”，请重新复制：AEMET 的密钥是一长串以“eyJ”开头的文字。对于 Météo-France，还要确认你仍然订阅了“Données d'observation” API。</li><li>如果显示“无法检查（…）。请稍后再试。”，密钥可能没有问题：是服务没有响应，或者没有网络。过一会儿再试。</li></ol><p class=\"tip\">AEMET 密钥过期前一周，它的界面会用橙色提示（<span class=\"ui\">即将过期：请申请新密钥并粘贴到这里。</span>），<span class=\"ui\">已存数据</span>中也会提示。在没有有效密钥期间，App 会使用机场和 NOAA 的数据，已保存的内容不会丢失。OpenAQ 也一样，在“设置”的<span class=\"ui\">空气质量</span>部分。</p>"
+        }
+      ]
+    },
+    {
+      "id": "datos",
+      "part": "funciona",
+      "title": "数据从哪里来",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "de-donde-salen-los-datos-y-cuanto-gasta",
+          "q": "数据来自哪里？App 会消耗多少流量？",
+          "a": "<p>App 没有自己的服务器：它直接从你的手机向公共服务请求数据，主要是 Open-Meteo 和各气象站。它消耗的移动数据非常少。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，往下滑到最后的<span class=\"ui\">关于</span>。</li><li>轻点<span class=\"ui\">数据来源与许可</span>：这里说明每项内容的来源（预报、历史数据、气象站实测、官方预警、空气质量、地图和雷达），并附有每个服务的链接及其许可。</li><li>返回后往上滑一点，找到<span class=\"ui\">API 用量</span>：App 及其小组件在过去 24 小时内向每个服务发出了多少次请求。轻点某个服务可查看详情。</li><li>正下方的<span class=\"ui\">调用日志</span>列出对每个服务的每次调用，包括时间以及成功（<span class=\"ui\">OK</span>）还是失败（<span class=\"ui\">ERROR</span>）。</li></ol><p class=\"tip\">一个地点的预报只有几 KB，最多每 15 分钟更新一次。最耗流量的是天气地图（每块图像都是一次下载），以及每个地点只需下载一次的 1940 年以来的数据（约 4 MB）。太阳、月亮和行星是在手机上计算的，无需联网。</p>"
+        },
+        {
+          "id": "que-estacion-usa",
+          "q": "当前气温来自哪个气象站？在哪里查看？",
+          "a": "<p>当前气温是最近气象站的实测值；App 会告诉你是哪个站，以及距离多远。</p><ol class=\"steps\"><li>打开<span class=\"ui\">今天</span>标签页：当前天气下方注明了气象站和测量时间。</li><li>轻点当前天气卡片，打开它的窗口。</li><li>往下滑到<span class=\"ui\">每项数据的来源</span>：在<span class=\"ui\">温度</span>中可以看到气象站、所属网络、距离多少公里、测量时间以及模式给出的数值。</li><li>要查看每天的实况来自哪里（例如“NOAA 在……实测”），请轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">已存数据</span>。</li></ol><p class=\"tip\">在西班牙和法国，只要在“设置”的<span class=\"ui\">气象站观测</span>中填入你的免费密钥，就可以使用 AEMET 或 Météo-France 的气象站。</p>"
+        },
+        {
+          "id": "datos-medidos-y-datos-del-modelo",
+          "q": "气象站实测的数据和模型给出的数据有什么区别？",
+          "a": "<p>实测值是某个具体地点的仪器真实测得的数值。模型则是计算机针对几公里范围的区域算出来的：它用来预报未来，也用来提供没人测量的数据。App 尽可能使用实测值，并告诉你每项数据的来源。</p><ol class=\"steps\"><li>实测的（如果附近有气象站）：<span class=\"ui\">今天</span>中当前的温度、湿度、风和气压，以及来自最近机场的能见度（否则会标注“· 预报”）。轻点当前天气卡片，<span class=\"ui\">每项数据的来源</span>会详细说明。</li><li>来自模型的：预报（稍后、明天和未来几天的天气）、降水概率、紫外线指数、云量、预报的雾，以及体感温度，后者会根据气象站的偏差加以校正。当前的天空状况来自模型，并用气象站、降雨雷达和机场观测到的云加以校正。</li><li>在<span class=\"ui\">逐小时</span>图表（位于<span class=\"ui\">今天</span>中）里，实线是实测值（图例写着“…实测”），虚线是预报值。</li><li>对于过去的日子，从<span class=\"ui\">历史</span>打开某一天的详情：例如会写着“最高和最低气温为……气象站实测；其余数据来自再分析”，或者说明附近没有气象站。再分析是对该地区过去天气的重建，不是实测。</li><li>在<span class=\"ui\">空气质量</span>中，每种污染物都标有“实测”（来自 OpenAQ 监测站，如果你填入了密钥）或“模型”。</li><li>每个格子和每张图表的 ⓘ 中都有一部分“数据来源”。</li></ol><p class=\"tip\">因此，实测值和模型值并不总是一致：模型是整个区域的平均，而山谷、海岸或山区可能相差几度。打开校正后的预报，App 会修正模型在你所在地点常见的偏差。</p>"
+        },
+        {
+          "id": "temperatura-de-ahora-distinta-de-la-prevision",
+          "q": "为什么现在的气温与这个小时的预报气温不一致？",
+          "a": "<p>因为这是两回事：现在的气温是最近的气象站测得的，而预报来自模式，是对整个地区的估算，可能与某个具体温度计相差几度，在山谷、海岸和山区尤其如此。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，现在气温的下方写着数据来源（“……于……在……观测”）。如果写的是“根据……的实测估算”，说明实测数据已超过 20 分钟，并已按模式给出的此后变化推算到当前时间。</li><li>轻点当前天气卡片，往下滑到<span class=\"ui\">每项数据的来源</span>：在<span class=\"ui\">温度</span>中可以看到实测值和模式给出的值，从而看出差值。</li><li>在<span class=\"ui\">逐小时</span>图表中，实线是实测值，虚线是预报值。为了让两者衔接，现在的差值也会应用到接下来的几个小时，并逐渐减小，大约 6 小时后消失。</li><li>如果现在的实测值与下一小时的预报值相差 2° 或以上，图表下方会有一条说明，解释这一跳变。</li></ol><p class=\"tip\">同样，今天的最高和最低气温也会根据已测得的数值加以扩展。如果这里的预报几乎总是偏低或偏高，请在“预报”标签页中查看按此地校正的预报。</p>"
+        },
+        {
+          "id": "por-que-cambia-la-prevision-lejana",
+          "q": "为什么 10 天后的预报每天都变化这么大？",
+          "a": "<p>因为大气是混沌的：对今天大气状态的一点小误差，会随着时间一天天放大。预报每天会用新数据重新计算好几次，而对 10 天后的预报，每个版本可能都相差不少。前 3 到 4 天相当可靠；一周以后的预报，就当作参考吧。</p><ol class=\"steps\"><li>要看某一天的预报变动了多少，请在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>中打开它的详情，轻点<span class=\"ui\">这一天的预报如何变化</span>：每个点都是之前每一天对这一天的预报。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">可靠性</span>，查看<span class=\"ui\">按提前天数的平均误差</span>：这里的最高和最低气温随提前天数不同平均误差多少。通常日子越远，误差越大。</li><li>在<span class=\"ui\">预报与实况</span>标签页中，在顶部选择提前时间（从<span class=\"ui\">1 天</span>到<span class=\"ui\">15 天</span>），逐日对比当时的预报和实际天气。试试 1 天和 10 天：差别一眼就能看出来。</li></ol><p class=\"tip\">如果明天或后天有安排，请打开<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span> › <span class=\"ui\">预报变化</span>：如果预报与昨天相比变化很大（出现或不再有降雨，或最高、最低气温变化 5° 或以上），就会提醒你。</p>"
+        },
+        {
+          "id": "se-acaban-las-consultas-gratuitas",
+          "q": "如果天气数据的免费请求次数用完了会怎样？",
+          "a": "<p>这种情况很难发生：提供预报的 Open-Meteo 免费方案每天允许 10,000 次请求，而 App 的正常使用只消耗其中一小部分。即使达到上限，App 也会继续显示最近一次下载的内容。</p><ol class=\"steps\"><li>要查看已经用了多少，请轻点<span class=\"ui\">齿轮</span>，往下滑到<span class=\"ui\">API 用量</span>。Open-Meteo 有一个进度条，显示过去 24 小时的用量，超过 80 % 时会变红。</li><li>轻点<span class=\"ui\">Open-Meteo</span>，查看它的四项上限，每项都有自己的进度条：每分钟 600 次、每小时 5,000 次、每天 10,000 次、每月 300,000 次。下方是 App 各部分的用量。</li><li>如果超过了某项上限，已保存的内容仍可查看；缺少数据的地方会显示“已达到 Open-Meteo 的请求上限，请稍后再试。”请稍等片刻再试。</li><li>如果消息说 Open-Meteo 负载过高，那就不是你的上限问题：该服务此刻负载很重，过几分钟再试即可。</li></ol><p class=\"tip\">最耗请求的是每个地点只需一次的操作：添加地点时获取常年值（约 783 次请求），以及 1940 年以来的数据（约 2,300 次，仅在你同意下载时）。Open-Meteo 按 IP 地址计数：你所在网络中使用它的其他设备也会计入。</p>"
         },
         {
           "id": "grafica-vacia-o-con-pocos-puntos",
           "q": "某张图表是空的，或只有几个点。为什么？",
           "a": "<p>几乎总是因为该地点或该时段还没有数据，而不是出了故障。App 会在图表的位置或卡片底部用一条说明解释原因。</p><ol class=\"steps\"><li>阅读这条说明，并轻点图表的<span class=\"ui\">ⓘ</span>按钮：它会说明数据来自哪里、从什么时候开始有。</li><li>在“实用工具”的各个工具中，如果显示<span class=\"ui\">需要 1940 年以来的数据</span>，请轻点<span class=\"ui\">下载</span>：每个地点只需一次。</li><li>对于刚添加的地点，<span class=\"ui\">预报与实况</span>和<span class=\"ui\">可靠性</span>的天数很少：App 每天保存一份预报副本，主要针对你的收藏地点，而实际天气要从气象站过几天甚至几周才到（“这些日子的实际天气数据还没有到”）。请把该地点添加为收藏，过几天再来看。</li><li>雾、雷暴和沙尘需要 25 km 内有发布逐小时报文的机场。如果没有，说明中会写明（“25 公里内没有发布 METAR 报文的机场……”），有时会用模型估算，但模型数据只到 2022 年。</li><li>往年的空气质量数据在欧洲从 2013 年开始，在世界其他地区从 2022 年开始；花粉只在欧洲有预报。</li><li>月初或年初可显示的天数很少（“本月还没有已过去的日子。”）：这不是故障。</li><li>如果什么都没有，可能是网络问题，或某个服务没有响应：向下拉重新获取数据，并在<span class=\"ui\">齿轮</span> › <span class=\"ui\">API 用量</span> › <span class=\"ui\">调用日志</span>中查看是否有调用显示为<span class=\"ui\">ERROR</span>。</li></ol>"
+        }
+      ]
+    },
+    {
+      "id": "entender",
+      "part": "funciona",
+      "title": "理解数据",
+      "icon": "info",
+      "questions": [
+        {
+          "id": "que-significa-probabilidad-de-lluvia",
+          "q": "40% 的降水概率是什么意思？",
+          "a": "<p>意思是：在 100 次类似的情况中，大约有 40 次会下雨：有可能下雨，但更可能还是不下。它不说明会下多少，也不说明下多久：40% 并不是说一天中有 40% 的时间在下雨。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，轻点<span class=\"ui\">降水</span>格子（角上有一个 ⓘ）。大数字是全天的降水概率：取各小时中最高的那个。</li><li>顶部的窗口会用文字告诉你；概率为 40% 时：“今天可能下雨：降水概率 40%，最好带把伞。”</li><li>下方是刻度：低于 10%，可能性很小；10% 到 30%，不太可能；30% 到 60%，可能下雨；60% 到 80%，很可能；80% 或以上，几乎肯定。</li><li>请结合格子数字下方的预计降水量（mm）一起看：40% 配 1 mm 不算什么；30% 配 15 mm 则是一场强但不确定的降雨，雷雨常常如此，在一个地方倾盆而下，几公里外却滴雨未落。</li><li>要知道是哪几个小时，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">降水概率</span>：每根柱子代表一小时。它的 ⓘ 会提醒你，这表示下雨的可能性有多大，而不是雨量有多少。</li></ol><p class=\"tip\">由于全天的概率取的是可能性最高的那个小时，40% 可能只针对下午的一小段时间。要看这里预报的降雨通常准不准，请打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">可靠性</span>，查看<span class=\"ui\">降水报得准吗？</span>。</p>"
+        },
+        {
+          "id": "cuanta-lluvia-es-mucha",
+          "q": "多少雨算多？5 mm 或 20 mm 是什么概念？",
+          "a": "<p>1 mm 就是每平方米 1 升水。多还是少，要看是在多长时间内落下的：一整天 20 mm 是很大的雨；如果在一小时内落下，就是一场能让街道积水的阵雨。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">降水</span>格子的大数字下方会显示全天的预计降水量（例如“预计 5 mm”）。</li><li>轻点这个格子：顶部告诉你这个雨量意味着什么，下方是一天的刻度：少于 1 mm，只有几滴；1 到 5 mm，小雨；5 到 10 mm，中雨，能把地面淋透；10 到 20 mm，大雨，会有积水；20 mm 或以上，很大的雨，有内涝风险。所以，一天 5 mm 已经是中雨，20 mm 则是很大的雨。</li><li>要看雨量如何分布，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">降水量</span>。在一个小时内，约 2 mm 就已是中雨，超过 15 mm 则是强阵雨。</li><li>轻点右上角的<span class=\"ui\">?</span>：帮助的最后，<span class=\"ui\">1 mm 降水是什么意思</span>用例子作了说明（20 m² 的露台上落下 10 mm，就是 200 升）。</li></ol><p class=\"tip\">从 1 mm 起，这一天就算作雨日。如果想在有阵雨时收到提醒，请打开<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span> › <span class=\"ui\">强降雨</span>：如果未来 2 小时内预计一小时降水达到 10 mm 或以上，就会提醒你。</p>"
+        },
+        {
+          "id": "que-es-la-sensacion-termica",
+          "q": "体感温度是什么？为什么和气温不一样？",
+          "a": "<p>它是身体感受到的温度。温度计测的是背阴处的空气，但风会带走身体的热量，炎热时的潮湿让汗水难以蒸发，直射的阳光又会加热身体：所以感觉上可能高或低好几度。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，当前温度下方会显示<span class=\"ui\">体感温度</span>及其数值。</li><li>轻点当前天气卡片。顶部的窗口会说明体感差多少以及原因；例如：“体感比实际气温低 4°：风带走了身体的热量。”</li><li>再往下，在体感温度的说明中有刻度：低于 0°，很冷；0 到 10°，冷；10 到 18°，凉爽；18 到 25°，舒适；25 到 30°，微热；30 到 35°，热；35° 或以上，酷热。</li><li>要查看未来几小时的情况，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">体感</span>：<span class=\"ui\">气温和体感</span>图表把两条线放在一起，你就能看到它们什么时候拉开距离。</li></ol><p class=\"tip\">App 就是根据体感温度给你推荐穿衣的。它来自预报模型，并用气象站的实测加以校正：如果气象站比模型低 3°，体感也会下调 3°。</p>"
+        },
+        {
+          "id": "que-es-lo-normal-1991-2020",
+          "q": "用来对比一切的“常年值”（1991–2020）是什么？",
+          "a": "<p>它是 1991 年至 2020 年这 30 年里一年中每个日期的平均值，也是世界气象组织采用的参考时段。它能告诉你某一天、某个月或某一年是寻常的，还是超出了常态。</p><ol class=\"steps\"><li>对每个日期，取这 30 年中前后 7 天内的所有日子求平均，让曲线更平滑。这样就得到了常年的最高、最低和平均气温，以及常年降水量。</li><li>数据来自最近的、有长期记录的 NOAA 气象站（如果 25 km 内有的话）；否则来自 ERA5 再分析，即对该地区天气的重建。添加地点时只下载一次。</li><li>在哪里能看到：在<span class=\"ui\">今天</span>中，有一句话把今天的平均气温和常年值作对比；在<span class=\"ui\">逐日</span>条带中，每根柱子后面的灰色带（从常年最低到常年最高）。</li><li>在每一天的详情中，<span class=\"ui\">与常年值对比</span>部分附有说明：“常年值：1991–2020 年这些日期（±7 天）的平均值。”</li><li>在<span class=\"ui\">历史</span>和<span class=\"ui\">实用工具</span>的图表中，是图例里标着<span class=\"ui\">常年值 1991–2020</span>的灰色线条。每张图表的 ⓘ 会说明它使用哪种常年值。</li></ol><p class=\"tip\">App 的常年值可能与电视或气象部门的不一致，它们可能采用别的气象站、别的时段或整月的平均：差别通常在一度左右。花粉、雾和雷暴没有常年值。</p>"
+        },
+        {
+          "id": "que-significa-el-indice-uv",
+          "q": "紫外线指数是什么意思？达到多少需要防护？",
+          "a": "<p>它衡量阳光中紫外线的强度，也就是会晒伤皮肤、伤害眼睛的那部分光线。从 3 起最好做防护，从 6 起更要做好防护。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，查看<span class=\"ui\">紫外线指数</span>格子：数字是今天预计的最高值，通常出现在太阳正午前后，下方显示其等级（“今日最高：高”）。</li><li>轻点它（角上有一个 ⓘ）：顶部会告诉你今天需要怎样的防护；例如等级为高时，“涂 SPF 30 或以上的防晒霜，戴墨镜和帽子”。</li><li>下方是世界卫生组织的刻度：0 到 2，低；3 到 5，中等（中午戴墨镜、涂防晒霜、待在阴凉处）；6 到 7，高；8 到 10，很高（避免在一天中最热的几个小时晒太阳）；11 或以上，极高。</li><li>要查看它在一天中的变化，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">紫外线指数</span>：清晨和傍晚要低得多，夜里为零。</li></ol><p class=\"tip\">薄云会让大部分紫外线透过，所以阴天并不总是没有风险。海拔越高，或靠近会反射阳光的雪、水或沙滩，指数也会升高。</p>"
+        },
+        {
+          "id": "que-significa-la-humedad",
+          "q": "湿度是什么意思？为什么显示 90% 却不下雨？",
+          "a": "<p>这是相对湿度：空气中所含的水汽，与该温度下空气最多能容纳的水汽之比。达到 100% 时空气就饱和了，会形成雾、露水或水滴；但 90% 并不意味着会下雨。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，查看<span class=\"ui\">湿度</span>格子：大数字是当前湿度，下方是现在或过去一小时的降水。</li><li>轻点它（角上有一个 ⓘ）：顶部会告诉你这意味着什么；例如：“空气非常潮湿，接近饱和。容易出现雾、露水或降雨，衣服也不容易干。”</li><li>下方是刻度：低于 30%，非常干燥；30% 到 40%，干燥；40% 到 60%，最舒适；60% 到 80%，潮湿；80% 或以上，非常潮湿。</li><li>要查看未来几小时的情况，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">湿度</span>。你会看到它在夜间升高、下午降低：冷空气能容纳的水汽更少，所以空气中的水量不变时，一降温湿度就会上升。</li></ol><p class=\"tip\">天热时，湿度大会让人觉得闷热；天冷时，湿冷更透骨。体感温度和推荐的穿衣已经考虑到了这一点。</p>"
+        },
+        {
+          "id": "niveles-de-calidad-del-aire",
+          "q": "空气质量的各个等级是什么意思？",
+          "a": "<p>App 用六个等级概括空气状况，从良好到极差，采用欧洲环境署的界限。等级取决于状况最差的那种污染物：只要有一种偏高，空气就不算好。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，向下滑到<span class=\"ui\">空气质量</span>，轻点等级标签（<span class=\"ui\">良好</span>、<span class=\"ui\">尚可</span>……）。</li><li>会打开<span class=\"ui\">空气质量等级</span>：顶部说明现在起主导作用的是哪种污染物，以及它有多少分。每种污染物的得分从 0 到 100，每 20 分为一个等级。</li><li>下方是每个等级下该怎么做：<span class=\"ui\">良好</span>，任何户外活动都可以；<span class=\"ui\">尚可</span>，几乎所有人都没问题；<span class=\"ui\">中等</span>，有哮喘、心脏或呼吸系统疾病的人应减少户外剧烈运动；<span class=\"ui\">较差</span>，所有人都应减少户外活动强度；<span class=\"ui\">很差</span>，避免户外剧烈活动；<span class=\"ui\">极差</span>，尽量不要外出。</li><li>也可以轻点<span class=\"ui\">综合指数</span>、<span class=\"ui\">欧洲指数</span>或<span class=\"ui\">美国指数</span>，看看它们各自是什么以及其范围：欧洲指数对颗粒物取 24 小时平均，所以变化更慢。</li></ol><p class=\"tip\">敏感人群是指有哮喘或其他呼吸系统、心脏疾病的人，以及孕妇、儿童和老人。这是 CAMS 模型对你所在地区的估算；如果填入免费的 OpenAQ 密钥，就会使用最近官方监测站的实测值。</p>"
+        },
+        {
+          "id": "inversion-termica-frio-en-el-valle",
+          "q": "为什么有时山谷比山上还冷？",
+          "a": "<p>这是逆温：在晴朗无风的夜晚，尤其是冬季，较重的冷空气会沉积在谷底，高处反而更暖。会出现逆温时，App 会提醒你。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到页面最下方的<span class=\"ui\">未来 12 小时提醒</span>。</li><li>如果会出现逆温，就会显示<span class=\"ui\">逆温</span>卡片（这一部分的最后一张），其中有一句话，例如“22:00 至 11:00 有逆温：约 600 m 高处将比地面暖最多 6°。”</li><li>它的图表每小时一根柱子，表示高处与地面的温差：向上的是有逆温的小时；向下且颜色较淡的是正常的小时。</li><li>轻点它的<span class=\"ui\">ⓘ</span>，查看完整说明：如何计算，以及为什么它有利于雾和污染的形成。</li></ol><p class=\"tip\">只有连续至少 3 小时出现逆温且温差达到 2° 时才会显示这张卡片，海拔约 2,700 m 以上不会显示。如果从来没见过它，请检查<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>中的<span class=\"ui\">“今天”中的逆温</span>是否已打开。</p>"
+        }
+      ]
+    },
+    {
+      "id": "app",
+      "part": "funciona",
+      "title": "关于应用",
+      "icon": "question",
+      "questions": [
+        {
+          "id": "funciona-sin-conexion",
+          "q": "App 可以离线使用吗？",
+          "a": "<p>部分可以：没有网络时，可以查看最近一次下载的内容以及在手机上计算的内容。新数据、天气地图和空气质量需要联网。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>和<span class=\"ui\">预报</span>中会显示最近保存的预报。如果附近有气象站，现在气温的下方会写着更新时间（“更新于……”），让你知道数据是什么时候的。</li><li>已下载的历史数据仍可查看；已有 1940 年以来数据的地点，其<span class=\"ui\">实用工具</span>也可以使用。</li><li>太阳、月亮、行星和恒星是在手机上计算的，无需联网。</li><li>帮助和手册内置在 App 中。<span class=\"ui\">常见问题</span>显示的是你上次联网打开时保存的副本。</li><li>小组件会继续显示它们最近一次下载的内容。</li></ol><p class=\"tip\">恢复联网后，App 会自动更新所有内容。如果着急，可以在<span class=\"ui\">今天</span>中向下滑动来刷新数据。</p>"
+        },
+        {
+          "id": "la-app-envia-mi-ubicacion",
+          "q": "App 会保存或发送我的位置吗？",
+          "a": "<p>App 没有自己的服务器，没有账户、广告，也没有分析统计：你的位置只会发给天气服务，不会给其他任何人。为了提供天气，App 会直接从你的手机把地点的坐标发给这些服务，由它们返回数据。</p><ol class=\"steps\"><li>要在 App 中查看，请轻点<span class=\"ui\">齿轮</span>，向下滑到<span class=\"ui\">关于</span>，轻点<span class=\"ui\">数据来源与许可</span>：每个服务都有自己的一节，<span class=\"ui\">位置</span>一节说明你的位置只在设备上用于获取该地点的天气。</li><li>Open-Meteo 会收到坐标，用于预报、历史和空气质量，还会收到你搜索地点时输入的名称。</li><li>气象站和气象服务（AEMET、Météo-France、机场、NOAA、MeteoAlarm……）会收到坐标或周边区域，用来查找最近的气象站和该地点的预警。天气地图只请求你正在查看的区域的图块。</li><li class=\"only-ios\">为了给当前位置命名，iPhone 会询问 Apple 的地图服务。</li><li class=\"only-android\">为了给当前位置命名，会使用 Android 自身的地理编码。</li><li>要查看 App 的每一次调用，包括时间、服务和请求内容，请前往<span class=\"ui\">齿轮</span> › <span class=\"ui\">API 用量</span> › <span class=\"ui\">调用日志</span>。</li></ol><p class=\"tip\">手机上确实会保存你上一次的当前位置，以便打开 App 时在重新定位的同时先显示那里的天气，它永远不会离开手机。只有在你使用 App 时才会用到位置：你可以随时收回权限，手动选择地点。AEMET、Météo-France 和 OpenAQ 的密钥只会发送给各自的服务。完整的隐私政策链接在 App Store 和 Google Play 的 App 页面中。</p>"
+        },
+        {
+          "id": "hace-falta-cuenta",
+          "q": "需要创建账户或注册吗？",
+          "a": "<p>不需要。App 免费，没有账户，也没有内购，无需在任何地方注册即可使用全部功能。</p><ol class=\"steps\"><li>第一次打开时，它只会请求使用你位置的权限。这是可选的：如果不允许，请轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">添加地点</span>，手动搜索你的城市。</li><li>AEMET、Météo-France 和 OpenAQ 的密钥也是可选的：它们会加入各自气象站的实测数据，前两者还会加入官方预警。获取密钥需要在各服务的网站上注册：AEMET 只需要你的电子邮箱；Météo-France 和 OpenAQ 需要创建一个免费账户。密钥填在<span class=\"ui\">齿轮</span> › <span class=\"ui\">气象站观测</span>和<span class=\"ui\">空气质量</span>中。</li><li>这些密钥只保存在你的手机上，也只会发送给各自的服务。</li></ol><p class=\"tip\">由于没有账户，你的地点、设置和已存数据只在这部手机上，不会自动转移到别的手机：换新手机后，请重新添加地点和密钥。<span class=\"only-android\">如果你开启了 Google 备份，地点和设置可能会恢复，但密钥不会。</span></p>"
+        },
+        {
+          "id": "app-en-ipad-o-tableta",
+          "q": "App 能在 iPad 或 Android 平板上使用吗？",
+          "a": "<p>可以。<span class=\"only-ios\">同一个 App 适用于 iPhone 和 iPad，需要 iOS 或 iPadOS 26 或更高版本。</span><span class=\"only-android\">同一个 App 适用于手机和平板，需要 Android 8.0 或更高版本。</span></p><ol class=\"steps\"><li class=\"only-ios\">在 iPad 上，在 App Store 中搜索“Weather Then &amp; Next”并安装；和 iPhone 上一样免费。</li><li class=\"only-android\">在平板上，在 Google Play 中搜索“Weather Then &amp; Next”并安装；和手机上一样免费。</li><li class=\"only-ios\">在 iPad 上可以竖屏或横屏使用（在 iPhone 上只能竖屏）。标签栏在顶部，而不是底部。</li><li class=\"only-android\">可以竖屏或横屏使用，也可以在自由调整大小的窗口中使用。在平板和宽窗口中，标签栏在左侧。</li><li>其他一切都一样：同样的标签页、实用工具、地图、提醒，以及主屏幕上的小组件。</li><li>地点、设置和已下载的数据保存在各自的设备上，设备之间不会同步：在平板上，请添加你的收藏地点（<span class=\"ui\">齿轮</span> › <span class=\"ui\">添加地点</span>），并为需要的地点下载 1940 年以来的数据。</li></ol><p class=\"tip\">如果你有 AEMET 或其他服务的密钥，也要在平板上填入：密钥只保存在你输入它的那台设备上。</p>"
+        },
+        {
+          "id": "usar-la-app-con-voiceover-o-talkback",
+          "q": "可以用 VoiceOver 或 TalkBack 使用这个 App 吗？",
+          "a": "<p>可以。每个板块都会以完整的句子一次读出，图表会以摘要读出，许多图表还可以以声音收听。App 中不需要打开任何设置。</p><ol class=\"steps\"><li class=\"only-ios\">在“设置”›“辅助功能”›“VoiceOver”中打开 VoiceOver，然后打开 App。</li><li class=\"only-android\">在 Android 的“设置”中，于“无障碍”›“TalkBack”打开 TalkBack，然后打开 App。</li><li>每一小时、每一天和每个数据格子都会完整读出：例如在<span class=\"ui\">未来几天</span>中，会读出日期、天气、最高和最低气温、云量、降水，以及雷暴（如果有的话）。</li><li>图表会以摘要读出：在<span class=\"ui\">逐小时</span>（位于<span class=\"ui\">今天</span>中）里，读出现在的气温和每隔 4 小时的气温，以及从昨天起的最高和最低气温；在逐日预报中，读出最高的最高气温、最低的最低气温和降水最多的一天。</li><li class=\"only-ios\">要听气温如何起伏，请把焦点移到图表上，在转子中选择“音频图表”，然后连按两下。</li><li class=\"only-android\">要听气温如何起伏，请把焦点移到图表上，打开 TalkBack 的操作菜单（先向上再向右滑动），选择“以声音收听图表”：每个数值会响一个音，数值越高音越高。</li><li class=\"only-ios\">各部分的标题都是标题元素：在转子中选择“标题”，即可在标题之间跳转。</li><li class=\"only-android\">各部分的标题都是标题元素：在 TalkBack 的阅读控件中选择“标题”，即可在标题之间跳转。</li><li>在气候条纹中（<span class=\"ui\">实用工具</span> › <span class=\"ui\">年度报告</span>），<span class=\"only-ios\">用一根手指向上或向下轻扫</span><span class=\"only-android\">将滑块调高或调低</span>即可逐年浏览：每一年都会读出它与 1991–2020 年平均的差值。</li></ol><p class=\"tip\">小组件也会以句子读出，包括地点和显示的数据。每个界面的帮助（右上角的<span class=\"ui\">?</span>）都有一节<span class=\"only-ios\">VoiceOver</span><span class=\"only-android\">TalkBack</span>，说明该界面是如何朗读的。</p>"
         }
       ]
     }

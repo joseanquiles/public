@@ -146,6 +146,45 @@ h1 {
 }
 .subtitle { margin: 0 0 24px; font-size: 17px; opacity: 0.92; max-width: 34em; }
 
+/* Las dos partes: Cómo hacer y Cómo funciona */
+.parts {
+  display: inline-flex;
+  gap: 4px;
+  margin: 4px 0 14px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.parts[hidden] { display: none; }
+.part {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: inherit; font-size: 16px; font-weight: 600;
+  padding: 9px 18px;
+  min-height: 40px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.part[aria-selected="true"] { background: #fff; color: #2f6fe0; box-shadow: 0 2px 10px rgba(10, 30, 70, 0.18); }
+:root[data-theme="dark"] .part[aria-selected="true"] { background: rgba(22, 28, 38, 0.95); color: var(--accent); }
+@media (max-width: 480px) { .part { font-size: 15px; padding: 8px 14px; } }
+.other {
+  display: block;
+  margin: 0 0 14px;
+  border: 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font: inherit; font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.other[hidden] { display: none; }
+
 /* Buscador */
 .search {
   position: relative;
@@ -411,6 +450,11 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
       <span class="app-name">Tiempo al tiempo</span>
     </div>
     <h1 id="title">Preguntas frecuentes</h1>
+    <!-- Las dos partes: se está en una o en otra -->
+    <div class="parts" id="parts" role="tablist" hidden>
+      <button class="part" type="button" role="tab" data-part="hacer"></button>
+      <button class="part" type="button" role="tab" data-part="funciona"></button>
+    </div>
     <p id="subtitle" class="subtitle"></p>
 
     <div class="search">
@@ -433,6 +477,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 <main id="main">
   <p class="offline" id="offline" role="status" hidden></p>
   <p class="status" id="status" role="status" aria-live="polite"></p>
+  <button class="other" id="other" type="button" hidden></button>
   <div id="list"></div>
   <div class="empty" id="empty" hidden>
     <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 44h26a10 10 0 0 0 1-19.9A14 14 0 0 0 20.3 26 9 9 0 0 0 20 44z"/><path d="M26 52l-2 4M34 52l-2 4M42 52l-2 4"/></svg>
@@ -454,7 +499,9 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 // sea cual sea el idioma o el tema): iOS los deja en window.FAQ_PREFS y Android los da con FaqApp.prefs().
 // Las preguntas están en data/<idioma>.json; si falta un idioma, se usa el español. Cada vez que se cargan
 // se guardan en el navegador (localStorage); sin conexión se usan las guardadas, con una nota.
-// Se puede enlazar a una pregunta con #<id> (se abre sola).
+// Se puede enlazar a una pregunta con #<id> (se abre sola, en la parte en la que esté).
+// Las preguntas están en dos partes (campo part de cada categoría): «hacer» (cómo resolver cada caso con la
+// app, paso a paso) y «funciona» (cómo funciona la app y de dónde saca los datos). Se está en una o en otra.
 
 (function () {
   "use strict";
@@ -474,6 +521,18 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     it: { title: "Domande frequenti", subtitle: "Come trovare e fare ogni cosa nell'app, passo dopo passo: quale scheda, quale sezione e quale grafico.", search: "Cerca una domanda", all: "Tutte", results: n => n === 1 ? "1 domanda" : `${n} domande`, empty: "Nessuna domanda corrisponde. Prova con altre parole.", foot: "Non trovi quello che cerchi? Guarda il manuale d'uso completo nell'aiuto dell'app.", error: "Impossibile caricare le domande. Controlla la connessione e riprova.", clear: "Cancella", offline: "Offline: sono le domande salvate l'ultima volta e potrebbero non essere aggiornate.", top: "Torna su" },
     nl: { title: "Veelgestelde vragen", subtitle: "Hoe je alles in de app vindt en doet, stap voor stap: welk tabblad, welk onderdeel en welke grafiek.", search: "Zoek een vraag", all: "Alle", results: n => n === 1 ? "1 vraag" : `${n} vragen`, empty: "Geen vragen gevonden. Probeer andere woorden.", foot: "Niet gevonden wat je zoekt? Bekijk de volledige handleiding in de hulp van de app.", error: "De vragen konden niet worden geladen. Controleer de verbinding en probeer het opnieuw.", clear: "Wissen", offline: "Offline: dit zijn de vragen die de vorige keer zijn bewaard; ze zijn misschien niet actueel.", top: "Terug naar boven" },
     "zh-Hans": { title: "常见问题", subtitle: "一步步教你在应用中找到并完成各项操作：哪个标签页、哪个板块、哪张图表。", search: "搜索问题", all: "全部", results: n => `${n} 个问题`, empty: "没有匹配的问题。试试其他词语。", foot: "没找到想要的内容？请查看应用帮助中的完整用户手册。", error: "无法加载问题。请检查网络连接后重试。", clear: "清除", offline: "无网络连接：这是上次保存的问题，可能不是最新内容。", top: "返回顶部" },
+  };
+
+  // Las dos partes: nombre, subtítulo y «También en» (para las preguntas de la otra parte que coinciden con la búsqueda)
+  const PARTS = {
+    es: { hacer: ["Cómo hacer", "Guías paso a paso para resolver cada caso con la app: qué pestaña, qué sección y qué gráfica."], funciona: ["Cómo funciona", "Cómo funciona la app y de dónde saca los datos: qué miden las estaciones, qué da el modelo y qué significa cada dato."], also: "También en" },
+    en: { hacer: ["How to", "Step-by-step guides to solve each case with the app: which tab, which section and which chart."], funciona: ["How it works", "How the app works and where it gets its data: what stations measure, what the model gives and what each figure means."], also: "Also in" },
+    fr: { hacer: ["Comment faire", "Des guides pas à pas pour résoudre chaque cas avec l'app : quel onglet, quelle section et quel graphique."], funciona: ["Comment ça marche", "Comment fonctionne l'app et d'où viennent ses données : ce que mesurent les stations, ce que donne le modèle et ce que veut dire chaque donnée."], also: "Aussi dans" },
+    de: { hacer: ["So geht's", "Schritt-für-Schritt-Anleitungen für jeden Fall in der App: welcher Tab, welcher Bereich und welches Diagramm."], funciona: ["So funktioniert's", "Wie die App funktioniert und woher ihre Daten kommen: was Stationen messen, was das Modell liefert und was jeder Wert bedeutet."], also: "Auch unter" },
+    pt: { hacer: ["Como fazer", "Guias passo a passo para resolver cada caso com a app: que separador, que secção e que gráfico."], funciona: ["Como funciona", "Como funciona a app e de onde vêm os dados: o que medem as estações, o que dá o modelo e o que significa cada dado."], also: "Também em" },
+    it: { hacer: ["Come fare", "Guide passo dopo passo per risolvere ogni caso con l'app: quale scheda, quale sezione e quale grafico."], funciona: ["Come funziona", "Come funziona l'app e da dove prende i dati: cosa misurano le stazioni, cosa dà il modello e cosa significa ogni dato."], also: "Anche in" },
+    nl: { hacer: ["Hoe doe ik het", "Stap-voor-stap-uitleg voor elke situatie in de app: welk tabblad, welk onderdeel en welke grafiek."], funciona: ["Hoe het werkt", "Hoe de app werkt en waar de gegevens vandaan komen: wat stations meten, wat het model geeft en wat elk gegeven betekent."], also: "Ook in" },
+    "zh-Hans": { hacer: ["如何操作", "一步步教你用应用解决各种情况：哪个标签页、哪个板块、哪张图表。"], funciona: ["工作原理", "应用如何运作、数据从哪里来：气象站测量什么、模型提供什么、每个数据是什么意思。"], also: "另见" },
   };
 
   // Iconos de las categorías (el JSON dice cuál usa cada una)
@@ -555,8 +614,12 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     load();
   });
 
-  let data = null;      // { categories: [{ id, title, icon, questions: [{ id, q, a }] }] }
+  let data = null;      // { categories: [{ id, part, title, icon, questions: [{ id, q, a }] }] }
   let category = null;  // categoría elegida (null = todas)
+  // Parte elegida: «hacer» o «funciona» (se recuerda la última)
+  let part = (() => { try { return localStorage.getItem("faq.part") === "funciona" ? "funciona" : "hacer"; } catch (e) { return "hacer"; } })();
+  // Las preguntas guardadas por una versión anterior no tienen parte: van todas en «hacer»
+  const partOf = c => c.part === "funciona" ? "funciona" : "hacer";
 
   // Texto sin etiquetas y sin acentos, para buscar
   const plain = html => html.replace(/<[^>]+>/g, " ");
@@ -589,7 +652,6 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     document.querySelector(".app-name").textContent = appName;
     document.title = `${appName} · ${ui.title}`;
     $("title").textContent = ui.title;
-    $("subtitle").textContent = ui.subtitle;
     search.placeholder = ui.search;
     search.setAttribute("aria-label", ui.search);
     $("clear").setAttribute("aria-label", ui.clear);
@@ -625,11 +687,39 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     }
     // Las búsquedas usan el texto de la pregunta y de la respuesta
     for (const c of data.categories) for (const q of c.questions) q.index = fold(`${q.q} ${plain(app ? forPlatform(q.a) : q.a)}`);
-    if (category && !data.categories.some(c => c.id === category)) category = null;
+    if (category && !data.categories.some(c => c.id === category && partOf(c) === part)) category = null;
+    renderParts();
     renderChips();
     render();
     openFromHash();
   }
+
+  // ----- Partes -----
+  function renderParts() {
+    const P = PARTS[lang];
+    // Si solo hay preguntas de una parte (copia guardada antigua), no hay selector
+    const both = data.categories.some(c => partOf(c) === "funciona") && data.categories.some(c => partOf(c) === "hacer");
+    if (!both) part = data.categories.some(c => partOf(c) === "funciona") ? "funciona" : "hacer";
+    $("parts").hidden = !both;
+    $("parts").setAttribute("aria-label", UI[lang].title);
+    for (const b of document.querySelectorAll(".part")) {
+      b.textContent = P[b.dataset.part][0];
+      b.setAttribute("aria-selected", String(b.dataset.part === part));
+    }
+    $("subtitle").textContent = both ? P[part][1] : UI[lang].subtitle;
+  }
+
+  // Cambia de parte: sin tema elegido, y se recuerda
+  function setPart(p) {
+    if (p === part) return;
+    part = p;
+    category = null;
+    try { localStorage.setItem("faq.part", part); } catch (e) {}
+    renderParts();
+    renderChips();
+    render();
+  }
+  for (const b of document.querySelectorAll(".part")) b.addEventListener("click", () => setPart(b.dataset.part));
 
   // ----- Categorías -----
   function renderChips() {
@@ -655,7 +745,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
       chips.appendChild(b);
     };
     make(null, ui.all, null);
-    for (const c of data.categories) make(c.id, c.title, c.icon);
+    for (const c of data.categories) if (partOf(c) === part) make(c.id, c.title, c.icon);
   }
 
   // ----- Lista -----
@@ -680,11 +770,13 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     const words = fold(search.value.trim()).split(/\s+/).filter(Boolean);
     $("clear").hidden = !search.value;
     list.innerHTML = "";
-    let total = 0;
+    let total = 0, elsewhere = 0;
     for (const c of data.categories) {
-      if (category && c.id !== category) continue;
       // Desde la app, sin las preguntas que solo son del otro sistema
       const qs = c.questions.filter(q => !(app && q.platform && q.platform !== app) && words.every(w => q.index.includes(w)));
+      // Las de la otra parte no se ven: solo se cuentan si se está buscando
+      if (partOf(c) !== part) { if (words.length) elsewhere += qs.length; continue; }
+      if (category && c.id !== category) continue;
       if (!qs.length) continue;
       total += qs.length;
       const sec = document.createElement("section");
@@ -696,6 +788,11 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     }
     $("empty").hidden = total > 0;
     status.textContent = words.length ? ui.results(total) : "";
+    // Lo que se busca también está en la otra parte: un botón para ir a ella
+    const otherPart = part === "hacer" ? "funciona" : "hacer";
+    $("other").hidden = !elsewhere || $("parts").hidden;
+    $("other").textContent = `${PARTS[lang].also} ${PARTS[lang][otherPart][0]}: ${ui.results(elsewhere)} ›`;
+    $("other").onclick = () => setPart(otherPart);
     // Si la búsqueda deja una sola pregunta, se abre sola
     if (words.length && total === 1) toggle(list.querySelector(".qa"), true, false);
   }
@@ -756,6 +853,15 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 
   function openFromHash() {
     const id = decodeURIComponent(location.hash.slice(1));
+    // Si la pregunta está en la otra parte (o en otro tema), se va allí
+    const home = id && data && data.categories.find(c => c.questions.some(q => q.id === id));
+    if (home && (partOf(home) !== part || (category && category !== home.id))) {
+      part = partOf(home);
+      category = null;
+      renderParts();
+      renderChips();
+      render();
+    }
     const el = id && document.getElementById(id);
     if (el && el.classList.contains("qa")) {
       closeOthers(el);
