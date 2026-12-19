@@ -647,7 +647,10 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
         category = id;
         renderChips();
         render();
-        window.scrollTo({ top: Math.min(window.scrollY, chips.offsetTop - 8), behavior: "smooth" });
+        // Baja hasta el comienzo de las preguntas de esa sección (con «Todas», hasta la primera); si está la nota
+        // de sin conexión, hasta ella, para que se siga viendo
+        const first = $("offline").hidden ? list.firstElementChild : $("offline");
+        if (first) window.scrollTo({ top: first.getBoundingClientRect().top + window.scrollY - 12, behavior: "smooth" });
       });
       chips.appendChild(b);
     };
