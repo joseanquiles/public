@@ -442,6 +442,239 @@
       ]
     },
     {
+      "id": "cuando-me-dicen",
+      "part": "hacer",
+      "title": "当有人跟我说……",
+      "icon": "chat",
+      "questions": [
+        {
+          "id": "dicen-llovido-mas-este-ano-que-el-pasado",
+          "q": "有人跟我说，今年的雨比去年多。我怎么核实？",
+          "a": "<p>先把两年截至同一日期的数据放在一起比，再分别和常年比：也许两年都偏干，或者差别只来自某一个月。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>：打开时已经是今年（蓝色）对去年（橙色），顶部选的是<span class=\"ui\">年</span>。</li><li>顶部那句话就是答案：“截至 12 月 19 日，2026 目前……，降水目前多 18%”。如果去年领先，就会写成“少”。</li><li>在<span class=\"ui\">数据一览</span>中，对比<span class=\"ui\">降水</span>和<span class=\"ui\">雨日</span>两行：如果降水量多了但雨日没有多，差别来自少数几场大雨。</li><li>往下滑到<span class=\"ui\">逐月</span>，轻点<span class=\"ui\">降水</span>：<span class=\"ui\">差值</span>一列会告诉你是哪几个月拉开了差距。</li><li>想知道这两年是偏湿还是偏干，把第二个选择器（橙色）改为<span class=\"ui\">常年值 1991–2020</span>，再在第一个选择器中选去年。</li></ol><p class=\"tip\">如果对方关心的是水库或农田，请在顶部选择<span class=\"ui\">水文年</span>：它从 10 月 1 日算起，蓄水量就是这样计算的。</p>"
+        },
+        {
+          "id": "dicen-esta-estacion-esta-siendo-muy-seca",
+          "q": "有人跟我说，今年秋天（或这个季节）特别干。我怎么核实？",
+          "a": "<p>“年份对比”会告诉你这个季节的降水是常年的百分之几；“历史”还能告诉你土壤是否比平时更干。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>，在顶部选择<span class=\"ui\">季节</span>，再在<span class=\"ui\">季节</span>这一行选择<span class=\"ui\">秋季</span>（或你关心的季节）。</li><li>第一个选择器（蓝色）保留当前季节，第二个选择器（橙色）选择<span class=\"ui\">常年值 1991–2020</span>。</li><li>看顶部那句话：“降水目前少 60%”意思是截至该日期的降水只有常年的 40%。少 10% 到 20% 算稍干的秋天；只有一半或更少，就是非常干。</li><li>在<span class=\"ui\">逐月</span>中选<span class=\"ui\">降水</span>，可以看出是每个月都偏少，还是只有一个月偏少。</li><li>想看对土地的影响，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>，往下滑到<span class=\"ui\">水分平衡（降水 − 蒸散）</span>和<span class=\"ui\">土壤湿度</span>：如果柱子低于灰线，说明土壤比常年更干。</li></ol><p class=\"tip\">这里的季节是气象季节：秋季是 9 月到 11 月。如果想知道它是不是近几年最干的，在第二个选择器中换成其他年份的秋季或某个十年的平均。</p>"
+        },
+        {
+          "id": "dicen-este-mes-ha-llovido-el-doble",
+          "q": "有人跟我说，这个月的雨是常年的两倍。我怎么核实？",
+          "a": "<p>“历史”中的月度摘要会直接给出降水量是常年的百分之几：两倍就是 200%。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">月</span>。打开时是当月；如果说的是上个月，轻点左箭头。</li><li>在顶部的摘要中可以看到本月降水量（“降水 84 mm”），下方是它与这些天常年降水量的比例，例如“为常年降水量的 200%（这些天的常年值为 42 mm）”。</li><li>如果这个月还没过完，常年值只算到今天：10 号时达到 200% 的月份，到月底可能会接近常年。</li><li>往下滑到<span class=\"ui\">总降水量</span>图表：每天一根柱子。你会看到是雨水分布均匀，还是一两天就占了几乎全部。</li><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>想知道它在历年中排第几，进入<span class=\"ui\">历史上的今天</span>：上个月的卡片会写，例如“降水量 84 mm：1997 年以来最多（87 年中第 3）”。</li></ol><p class=\"tip\">在夏季干燥的月份，百分比容易误导：常年值只有 10 mm 时，一场 20 mm 的雷雨就已经是两倍了。想要一张带有对比、可以直接发送的月度卡片，请使用<span class=\"ui\">实用工具</span> › <span class=\"ui\">月度/每周总结</span>。</p>"
+        },
+        {
+          "id": "dicen-nunca-habia-llovido-tanto-en-un-dia",
+          "q": "有人跟我说，一天之内从没下过这么多雨。我怎么核实？",
+          "a": "<p>“纪录”会列出此地 1940 年以来降水最多的五天，“历史上的今天”则告诉你某一天排第几。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">纪录</span>。如果提示下载 1940 年以来的数据，轻点<span class=\"ui\">下载</span>。</li><li>在<span class=\"ui\">日</span>这一栏，查看<span class=\"ui\">降水最多的一天</span>：降水量和日期。如果日期正是对方说的那一天，那就是纪录。</li><li>轻点这项纪录，可查看接下来的 4 个：如果那一天不在其中，说明至少有五天的雨比它多。</li><li>想知道那一天的确切排名，回到“实用工具”，进入<span class=\"ui\">历史上的今天</span>，在<span class=\"ui\">日期</span>中选择那一天，看降水那一行，例如“87 年中第 2 多”。注意：它只和日历上同一天比较。</li><li>想查看那一天的降水量，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>，在列表中轻点那一天。</li></ol><p class=\"tip\">往年的降水数据来自附近有长期序列的气象站（如果有的话），否则来自该区域的再分析：数字可能与另一个雨量计不一致。非常近的日子可能要过几天才会进入“纪录”。</p>"
+        },
+        {
+          "id": "dicen-ya-no-llueve-como-antes",
+          "q": "有人跟我说，现在的雨不像以前那么多了。我怎么核实？",
+          "a": "<p>要谈“以前”和“现在”，得比较不同的十年，而不是单独的年份：“年份对比”可以把某一年与某个十年的平均对比，“年度报告”则给出每个月的趋势。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>，在顶部选择<span class=\"ui\">年</span>。在第一个选择器（蓝色）中选去年，因为它是完整的一年。</li><li>在第二个选择器（橙色）中选一个早年的十年，例如<span class=\"ui\">1970–1979 平均</span>。那句话会告诉你降水多了还是少了多少。</li><li>在第一个选择器中换成其他近年试试：如果几乎都低于那个十年，这个说法就站得住；如果有的高有的低，那只是正常的波动。</li><li>回到“实用工具”，进入<span class=\"ui\">年度报告</span>。在<span class=\"ui\">全年</span>选择器中选一个月份（例如以前雨最多的那个月），查看<span class=\"ui\">每年的降水量</span>：深色线是这个月自 1940 年以来的趋势。</li><li>在同一页面，<span class=\"ui\">每年的降水天数 (≥ 1 mm)</span>会告诉你下雨的天数是否变少了，即使降水总量没变。</li></ol><p class=\"tip\">很多时候全年的雨并没有变少，只是换了季节：所以最好逐月来看。记忆也会骗人：特别多雨的年份比普通年份更容易被记住。</p>"
+        },
+        {
+          "id": "dicen-llevamos-meses-sin-llover",
+          "q": "有人跟我说，已经好几个月没下雨了。我怎么核实？",
+          "a": "<p>几乎从来不会是好几个月一滴雨都没有：通常是好几个月的降水远少于常年。App 让你两方面都能看到。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">今年与常年对比</span>，在顶部选择<span class=\"ui\">水文年</span>（从 10 月 1 日算起）。</li><li>在<span class=\"ui\">累计降水量</span>中，如果蓝线几个月来一直是平的，而且远低于灰线，说明几乎没下雨。那句话会告诉你目前是常年的百分之几。</li><li>往下滑到<span class=\"ui\">无雨期</span>：可以看到最长的连续无雨天数，下方还会说明它是否比这个时节的常年更长。</li><li>想逐月查看，进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">水文年</span>，第一个选择器选今年，第二个选<span class=\"ui\">常年值 1991–2020</span>；在<span class=\"ui\">逐月</span>中轻点<span class=\"ui\">降水</span>。</li><li>想知道确切的连续无雨天数，请前往<span class=\"ui\">热浪、寒潮与干旱期</span> › <span class=\"ui\">干旱</span>。</li></ol><p class=\"tip\">降水达到 1 mm 及以上才算雨日：只是几滴、地面几乎没湿的雨不会打断无雨期。如果“好几个月没下雨”是在地中海气候的夏天，那可能就是常态：一定要和灰线比较。</p>"
+        },
+        {
+          "id": "dicen-en-primavera-es-cuando-mas-llueve",
+          "q": "有人跟我说，这里春天雨最多。我怎么核实？",
+          "a": "<p>“年份对比”会给出每个季节的常年降水量：把四个季节比一比，就知道平均哪个季节雨最多。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年份对比</span>，在顶部选择<span class=\"ui\">季节</span>。</li><li>在第一个选择器（蓝色）中选一个四季都已结束的年份，例如去年；第二个选择器（橙色）选<span class=\"ui\">常年值 1991–2020</span>。</li><li>在<span class=\"ui\">季节</span>这一行选择<span class=\"ui\">春季</span>，记下<span class=\"ui\">数据一览</span>中常年值那一列的降水量。</li><li>换成<span class=\"ui\">夏季</span>、<span class=\"ui\">秋季</span>和<span class=\"ui\">冬季</span>，分别记下常年值。最多的就是雨最多的季节；也要看看<span class=\"ui\">雨日</span>，因为可能一个季节雨天更多，另一个季节雨量更大。</li><li>想按月份看，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>：在<span class=\"ui\">总降水量</span>中，每个月的灰线就是它的常年降水量。</li></ol><p class=\"tip\">第一个选择器不要选正在进行的季节：那样常年值只算到同一日期，会显得偏低。春季是 3 月到 5 月，秋季是 9 月到 11 月。</p>"
+        },
+        {
+          "id": "dicen-en-mi-pueblo-llueve-mas-que-en-la-capital",
+          "q": "有人跟我说，我们镇上的雨比省城多。我怎么核实？",
+          "a": "<p>“按年份对比地点”会给出两个地点 1940 年以来的平均降水量；把时段换成各个月份，就能看出差别是全年都有，还是只在某个时期。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">按年份对比地点</span>，在顶部选好小镇和省城（收藏的地点，或<span class=\"ui\">搜索其他地点…</span>）。如果提示下载 1940 年以来的数据，轻点<span class=\"ui\">下载</span>。</li><li>顶部那句话会告诉你某地是否“降水多 12%”。在<span class=\"ui\">数据一览</span>中，查看<span class=\"ui\">降水</span>和<span class=\"ui\">雨日</span>：可能一地雨量更大，另一地雨天更多。</li><li>在<span class=\"ui\">时段</span>中，把<span class=\"ui\">全年</span>逐一换成几个月份（例如 4 月和 11 月）：有时差别只在夏季雷雨或冬季风暴中。</li><li>在<span class=\"ui\">每年的降水量</span>图表中，看看差别是几乎每年都有，还是由少数几年造成的。</li><li>想看最近这几天，打开<span class=\"ui\">对比</span>标签页，选好两个地点，往下滑到<span class=\"ui\">逐日</span>：降水图表会显示两地过去 7 天的降水。</li></ol><p class=\"tip\">工具下方会说明每个地点的数据来源。如果一地附近有气象站，另一地的数据来自再分析（给出的是几公里范围区域的降水），部分差别可能就来自这一点。</p>"
+        },
+        {
+          "id": "dicen-antes-nevaba-todos-los-inviernos",
+          "q": "有人跟我说，以前每年冬天都下雪，现在不下了。我怎么核实？",
+          "a": "<p>“年度报告”统计了 1940 年以来每年的降雪天数：一眼就能看出哪些年完全没下雪，以及这种情况是否越来越多。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">年度报告</span>。如果提示下载 1940 年以来的数据，轻点<span class=\"ui\">下载</span>。</li><li>往下滑到<span class=\"ui\">每年的降雪天数 (降雪量 ≥ 1 cm)</span>：每年一根柱子。没有柱子的年份就是一场雪都没下的年份。</li><li>数一数早年某个十年（例如 70 年代）和最近十年中没下雪的年份。深色线是趋势，告诉你降雪天数是否在减少。</li><li>用手指在图表上滑动，可查看每年的降雪天数和趋势。</li><li>想看某个月份，在<span class=\"ui\">全年</span>选择器中选以前雪最多的那个月（例如一月）。</li><li>想看纪录，进入<span class=\"ui\">纪录</span>，查看<span class=\"ui\">降雪最多的年份</span>和<span class=\"ui\">降雪最多的一天</span>：如果都是几十年前的，这也是一条线索。</li></ol><p class=\"tip\">降雪数据来自 ERA5 再分析，代表几公里范围的区域：如果附近有山，可能会算进没有落到你家街上的雪。注意：每根柱子是一个自然年，所以一个冬天会分在两根柱子里。今年的情况，<span class=\"ui\">今年与常年对比</span>中有<span class=\"ui\">累计降雪量</span>。</p>"
+        },
+        {
+          "id": "dicen-este-ano-mas-tormentas-que-nunca",
+          "q": "有人跟我说，今年的雷暴比哪年都多。我怎么核实？",
+          "a": "<p>雷暴数据不是来自再分析，而是来自最近气象站的观测报告：“历史”会逐月统计，你可以逐年比较。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">年</span>。</li><li>往下滑到<span class=\"ui\">雨日、雷暴日与冰雹日</span>，查看<span class=\"ui\">雷暴</span>这一系列。下方是全年合计。</li><li>用顶部的箭头（或轻点年份）切换到往年，记下每年的雷暴日合计。选择器会保持不变，所以图表不会丢。</li><li>如果今年的天数比你查看过的所有年份都多，就可以说比那些年多。这一系列没有表示常年值的灰线。</li><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>想要一个参考，进入<span class=\"ui\">出行与活动规划</span>，每个月选一周，查看<span class=\"ui\">雷暴</span>：这是该月出现雷暴日的概率，依据的是这个气象站历年的全部观测报告。</li></ol><p class=\"tip\">如果 25 km 以内没有发布逐小时报告的气象站，卡片会说明，也就无法统计。雷暴日指气象站听到雷声的日子：附近其他镇上的雷暴不算。想看某个月，<span class=\"ui\">月度/每周总结</span>中有<span class=\"ui\">雷暴日（气象站）</span>这一行。</p>"
+        },
+        {
+          "id": "dicen-ahora-las-lluvias-son-mas-torrenciales",
+          "q": "有人跟我说，现在的雨更猛了，常常一下子下很多。我怎么核实？",
+          "a": "<p>如果总雨量不变但雨天变少，每个雨天的雨就更多。App 会统计大雨和大暴雨的天数及其常年值，还有 1940 年以来每年的降水量和降水天数。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，选择<span class=\"ui\">年</span>，往下滑到<span class=\"ui\">雨日、雷暴日与冰雹日</span>。</li><li>在下方的全年合计中，查看<span class=\"ui\">大雨（≥ 10 mm）</span>、<span class=\"ui\">暴雨（≥ 20 mm）</span>和<span class=\"ui\">大暴雨（≥ 50 mm）</span>，括号里是各自的常年值。如果今年高于常年值，说明大雨天比平常多。</li><li>用箭头切换年份，看看是连续几年都这样，还是只有今年。</li><li>紧接着下方是<span class=\"ui\">降水时数</span>：时数少而雨量大，就是阵雨。</li><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">逐年降水</span>：比较<span class=\"ui\">每年的降水量</span>和<span class=\"ui\">每年的降水天数 (≥ 1 mm)</span>的趋势。如果雨量不变而天数减少，说明雨下得更集中了。</li></ol><p class=\"tip\">在<span class=\"ui\">纪录</span> › <span class=\"ui\">降水最多的一天</span>中，轻点这项纪录可查看降水最多的 5 天：如果其中好几天是最近的，就支持这个说法。单独一次强降水不足以说明趋势。</p>"
+        },
+        {
+          "id": "dicen-siempre-llueve-en-fiestas",
+          "q": "有人跟我说，节庆（或某个日子）总是下雨。我怎么核实？",
+          "a": "<p>“出行与活动规划”会告诉你过去 30 年中那几天有多少天下了雨；用“那一天的天气…”可以逐年核对。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">出行与活动规划</span>，在<span class=\"ui\">第一天</span>中填入节庆的第一天。</li><li>查看<span class=\"ui\">雨日概率</span>：那一周每 100 天中有多少天下了 1 mm 及以上的雨。如果是 20%，就是每 5 天下 1 天雨：说“总是”就言过其实了。</li><li>下方的<span class=\"ui\">雷暴</span>给出该月出现雷暴的概率；在夏天，人们记得最清楚的就是午后雷暴。</li><li>想核对具体年份，回到“实用工具”，进入<span class=\"ui\">那一天的天气…</span>，轻点<span class=\"ui\">日期</span>中的日期，逐年选择节庆的正日子：就能看到每一年的降水。</li><li>在<span class=\"ui\">历史上的今天</span>中选择那个日期，会显示历年这一天中降水最多的一天。</li></ol><p class=\"tip\">规划工具用的是整整一周、多年的数据，所以比只看一天更可靠。我们更容易记住游行被淋湿的年份，而忘了没下雨的年份：数据会还原真相。</p>"
+        },
+        {
+          "id": "dicen-este-ano-hidrologico-va-a-ser-seco",
+          "q": "有人跟我说，这个水文年会很干，水库情况会很糟。我怎么看目前的情况？",
+          "a": "<p>App 不知道这一年最终会怎样，也不测量水库，但它能告诉你从 10 月 1 日（开始统计水量的日子）到现在，这里的降水与常年相比如何。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">今年与常年对比</span>，在顶部选择<span class=\"ui\">水文年</span>。</li><li>在<span class=\"ui\">累计降水量</span>中，那句话会告诉你目前的降水量，以及它是常年同期的百分之几。如果蓝线远低于灰线，说明偏干。</li><li>用左箭头查看往年的水文年情况：如果去年已经偏干，问题就会累积。</li><li>想和某一年比较，进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">水文年</span>，在第二个选择器中选你想要的年份或<span class=\"ui\">常年值 1991–2020</span>。</li><li>至于接下来，查看<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>：未来几天的预计降水。超过两周左右，谁也说不准。</li></ol><p class=\"tip\">水库取决于整个流域的降水，往往在遥远的山区，而不只是你所在城市的降水。这里的数据只是一条线索，不是蓄水量数据。</p>"
+        },
+        {
+          "id": "dicen-este-verano-ha-granizado-mas",
+          "q": "有人跟我说，今年夏天的冰雹比往年多。我怎么核实？",
+          "a": "<p>“历史”会统计最近气象站每个月的冰雹日数；切换年份就能比较。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">年</span>。</li><li>往下滑到<span class=\"ui\">雨日、雷暴日与冰雹日</span>，查看 6 月、7 月和 8 月的<span class=\"ui\">冰雹</span>系列。用手指在图表上滑动，可查看每个月的天数。</li><li>把三个月加起来记下。然后用箭头切换年份，对往年的夏天重复同样的操作。</li><li>如果今年夏天的冰雹日比你查看过的其他年份都多，这个说法就站得住。冰雹没有常年值线。</li><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>想知道通常的情况，进入<span class=\"ui\">出行与活动规划</span>，选 7 月的一周，查看<span class=\"ui\">冰雹</span>：该月出现冰雹日的概率。</li></ol><p class=\"tip\">冰雹落下的范围很小：可能你们镇上下了冰雹而气象站没有，反之亦然。所以这些数字适合用来比较气象站的不同年份，而不能用来判断你家街上有没有下冰雹。</p>"
+        },
+        {
+          "id": "dicen-esta-semana-ha-llovido-mas-que-el-mes-pasado",
+          "q": "有人跟我说，这一周的雨比上个月一整月都多。我怎么核实？",
+          "a": "<p>“月度/每周总结”会给出本周和上月的降水量，以及各自是常年的百分之几。</p><ol class=\"steps\"><li class=\"only-ios\">轻点<span class=\"ui\">实用工具</span>按钮（扳手和螺丝刀图标），它位于任一标签页的右上角。</li><li class=\"only-android\">轻点<span class=\"ui\">实用工具</span>按钮（扳手图标），它位于任一标签页的右上角。</li><li>进入<span class=\"ui\">月度/每周总结</span>，在顶部选择<span class=\"ui\">周</span>：打开时是本周，周一到周日，今天的数据截至此刻。</li><li>记下<span class=\"ui\">降水</span>这一行。如果对方说的是最近七天而不是周一到周日，轻点左箭头，把上一周也看一下。</li><li>在顶部选择<span class=\"ui\">月</span>，轻点左箭头回到上个月：把它的<span class=\"ui\">降水</span>一行和这一周比较。</li><li>想逐日查看，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>：<span class=\"ui\">总降水量</span>图表每天一根柱子；用手指滑动查看每一根。</li></ol><p class=\"tip\">如果上个月特别干，不需要多少雨就能超过它：所以除了降水量，也要看看各自是常年的百分之几。最近几天的数据在最终数据到达后可能会略有变化。</p>"
+        },
+        {
+          "id": "me-dicen-mes-mas-caluroso-que-el-del-ano-pasado",
+          "q": "有人跟我说，这个月比去年同月更热。我怎么核实？",
+          "a": "<p>“历史”会把每个月与去年同月的相同日子作比较；再与常年值比较，就知道反常的是今年还是去年。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">月</span>。如果这个月已经结束，用箭头切换过去。</li><li>在日期列表下方的月度摘要中，找到与去年同月对比的部分（例如“与 2025 年 12 月对比”）：“平均来看，比一年前暖 1.4°”。如果这个月还没过完，只比较相同的日子（如果到了 15 号，就比 1 号到 15 号）。</li><li>就在上方，<span class=\"ui\">平均气温</span>会告诉你这个月偏离常年值（1991–2020）多少。</li><li>用箭头切换到去年同月，看它的平均气温与常年相比如何：如果去年那个月特别冷，今年就算一点也不反常，也会显得“更热”。</li><li>想逐日查看差别，打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">年份对比</span>，选择<span class=\"ui\">月</span>，再选好两个年份。</li></ol><p class=\"tip\">月份结束后，<span class=\"ui\">实用工具</span> › <span class=\"ui\">历史上的今天</span>会把它与 1940 年以来历年同月作比较：“2022 年以来最暖（87 年中第 6）”。两年之间差一度并不算多；关键是它在所有年份中处于什么位置。</p>"
+        },
+        {
+          "id": "me-dicen-verano-mas-caluroso-de-la-historia",
+          "q": "有人跟我说，今年夏天是有史以来最热的。我怎么核实？",
+          "a": "<p>App 没有夏季排名，但你可以查看夏季每个月在 1940 年以来排第几，并把整个夏天与最热的几个夏天作比较。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">历史上的今天</span>，轻点<span class=\"ui\">日期</span>这一行的日期，选择今年 8 月的某一天：月份卡片会写，例如“平均 26.8°：87 年中最暖。创纪录！”或“2022 年以来最暖（87 年中第 3）”。再分别选 6 月和 7 月的某一天重复一次。</li><li>想一眼看到所有年份，进入<span class=\"ui\">年度报告</span>，在<span class=\"ui\">全年</span>选择器中选择<span class=\"ui\">七月</span>（或<span class=\"ui\">八月</span>），用手指在<span class=\"ui\">每年的平均气温</span>上滑动：就能看出哪些年份比今年更热。</li><li>想比较整个夏天，进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">季节</span> › <span class=\"ui\">夏季</span>，在第二个选择器中选上一步中最突出的那个夏天：那句话会告诉你哪个更热、热多少。</li><li>在<span class=\"ui\">纪录</span> › <span class=\"ui\">月</span>中，<span class=\"ui\">最暖的月份</span>会告诉你月份的绝对纪录是否出现在今年夏天。</li></ol><p class=\"tip\">这里的“有史以来”从 1940 年算起，也就是 App 中有数据的起点，而且指的是你所在的地点：新闻里说最热的夏天，通常指全国平均，可能与你所在城市的情况不一致。</p>"
+        },
+        {
+          "id": "me-dicen-antes-los-inviernos-eran-mas-frios",
+          "q": "有人跟我说，以前的冬天要冷得多。我怎么核实？",
+          "a": "<p>“年份对比”可以把最近一个冬天与早年某个十年的平均作比较，“年度报告”则展示 1940 年以来每个冬季月份的变化。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">季节</span>，再在下方选择<span class=\"ui\">冬季</span>。</li><li>第一个选择器（蓝色）保留最近一个已结束的冬天；第二个选择器（橙色）选一个早年的十年，例如<span class=\"ui\">1960–1969 平均</span>。</li><li>顶部那句话会告诉你暖了还是冷了多少；在<span class=\"ui\">数据一览</span>中，查看<span class=\"ui\">平均最低气温</span>和<span class=\"ui\">霜冻日</span>，寒冷在这两项上最明显。</li><li>想看完整的变化，回到<span class=\"ui\">实用工具</span>，进入<span class=\"ui\">年度报告</span>，在<span class=\"ui\">全年</span>选择器中选择<span class=\"ui\">一月</span>。在<span class=\"ui\">每年的平均气温</span>下方，趋势会告诉你 1940 年以来每十年上升了多少。</li><li>对<span class=\"ui\">十二月</span>和<span class=\"ui\">二月</span>做同样的操作，并查看<span class=\"ui\">每年的霜冻天数</span>及其趋势线。</li></ol><p class=\"tip\">单独一个冬天说明不了什么：60 年代也有暖冬，近几年也有非常冷的冬天。要相信十年平均和趋势，而不是某一段零散的记忆。</p>"
+        },
+        {
+          "id": "me-dicen-este-invierno-apenas-ha-helado",
+          "q": "有人跟我说，今年冬天几乎没结过霜。我怎么核实？",
+          "a": "<p>“年份对比”会统计冬季的霜冻日，并与常年值或另一个十年截至同一日期的数据放在一起。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">季节</span> › <span class=\"ui\">冬季</span>，第一个选择器保留今年冬天。</li><li>在第二个选择器中选择<span class=\"ui\">常年值 1991–2020</span>。</li><li>在<span class=\"ui\">数据一览</span>中，<span class=\"ui\">霜冻日</span>这一行给出今年冬天的霜冻日数和截至同一日期的常年值，以及差值。如果冬天才刚开始，现在说“几乎没有”还为时过早。</li><li>再往下，<span class=\"ui\">霜冻日（最低气温低于 0°）</span>图表会逐日累计霜冻日：如果今年冬天的线远低于灰线，说明结霜比常年少得多。</li><li>把第二个选择器换成早年的某个十年，例如<span class=\"ui\">1980–1989 平均</span>，看看以前是否结霜更多。</li></ol><p class=\"tip\">离地 2 米处的最低气温低于 0° 的夜晚才算霜冻；地面上即使结了霜，也可能不计入。想查看哪些月份有霜冻，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span> › <span class=\"ui\">雪日与霜冻日</span>。</p>"
+        },
+        {
+          "id": "me-dicen-las-noches-de-verano-ya-no-refrescan",
+          "q": "有人跟我说，夏天的夜晚不像以前那样凉快了。我怎么核实？",
+          "a": "<p>判断夜里是否凉快要看最低气温：“年度报告”展示了 1940 年以来夏季最低气温的变化，以及每年有多少个热带夜。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>，在<span class=\"ui\">全年</span>选择器中选择<span class=\"ui\">七月</span>（或<span class=\"ui\">八月</span>）。</li><li>在<span class=\"ui\">每年的平均最高气温与最低气温</span>中，看蓝线，也就是最低气温那条线：如果它逐年上升，说明夜晚更暖了。用手指滑动，看看早年和近年的数据。</li><li>往下滑到<span class=\"ui\">每年的热带夜数 (最低气温 ≥ 20°)</span>：气温没有降到 20° 以下的夜晚，附有趋势线。</li><li>想把今年夏天和以前的夏天比较，回到<span class=\"ui\">实用工具</span> › <span class=\"ui\">年份对比</span>，选择<span class=\"ui\">季节</span> › <span class=\"ui\">夏季</span>，第二个选择器选<span class=\"ui\">1980–1989 平均</span>：查看<span class=\"ui\">平均最低气温</span>和<span class=\"ui\">热带夜</span>这两行。</li></ol><p class=\"tip\">想逐月查看今年夏天，<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>中有<span class=\"ui\">平均最低气温</span>和<span class=\"ui\">暖夜</span>，常年值用灰线表示。城市中心的夜晚比郊区更暖：这里的数据来自附近的气象站或该区域。</p>"
+        },
+        {
+          "id": "me-dicen-hoy-ha-sido-el-dia-mas-caluroso-del-ano",
+          "q": "有人跟我说，今天是今年最热的一天。我怎么核实？",
+          "a": "<p>把今天的最高气温与“历史”给出的今年每个月的最高气温作比较。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，记下今天的最高气温：它已经包含附近气象站到目前为止的实测值。</li><li>打开<span class=\"ui\">历史</span>，在顶部选择<span class=\"ui\">年</span>。</li><li>往下滑到<span class=\"ui\">极端最高与最低</span>：每根柱子从当月最低的最低气温延伸到最高的最高气温。用手指在炎热的月份上滑动，在小窗口中查看每个月最高的最高气温。</li><li>如果没有一个月达到今天的数值，今天就是今年最热的一天。想知道之前的纪录是哪一天，在顶部选择“月”，切换到那个月，在列表中找到它。</li><li>想知道它对这个日期来说是否也算反常，打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">历史上的今天</span>：“预报最高气温 38°：将是 87 年中第 2 高”。</li></ol><p class=\"tip\">想提前收到提醒，在<span class=\"ui\">齿轮</span> › <span class=\"ui\">事件</span>中打开<span class=\"ui\">过去 365 天中最热的一天</span>：当预报最高气温超过过去一年所有日子时就会提醒你。注意：它算的是过去 365 天，而不是从 1 月 1 日起。</p>"
+        },
+        {
+          "id": "me-dicen-hoy-hace-mucho-mas-frio-de-lo-normal",
+          "q": "有人跟我说，今天比这个时节的常年冷得多。真有那么冷吗？",
+          "a": "<p>“今天”会告诉你今天偏离常年多少度，以及这算少、较多还是很多；“历史上的今天”会告诉你它在 1940 年以来所有年份中排第几。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，轻点穿衣建议下方那句把今天平均气温与常年值比较的话。</li><li>会打开<span class=\"ui\">今天与常年对比</span>：今天的平均、最高和最低气温与常年值并列，还有一句话给出判断。相差 6° 及以上为“远超常年范围”；3 到 6° 为“对这个季节来说明显偏冷”；不到 3° 仍在常年范围内。</li><li>想放到更大的背景中看，打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">历史上的今天</span>：“今天将是 1940 年以来第 5 冷的一天”或“预报最低气温 −3°：将是 87 年中第 4 低”。</li><li>想知道会不会持续，查看<span class=\"ui\">今天</span>中的<span class=\"ui\">逐日</span>：如果接下来连续 3 天最低气温都很低，<span class=\"ui\">实用工具</span> › <span class=\"ui\">热浪、寒潮与干旱期</span> › <span class=\"ui\">寒潮</span>会告诉你是否正处于寒潮中。</li></ol><p class=\"tip\">比较的是全天平均气温，而不仅是最低气温：早上结霜、下午晴朗，全天可能仍属正常。想在出现反常天气时收到提醒，在<span class=\"ui\">齿轮</span> › <span class=\"ui\">提醒</span>中打开<span class=\"ui\">异常天气日</span>。</p>"
+        },
+        {
+          "id": "me-dicen-las-olas-de-calor-son-cada-vez-mas-frecuentes",
+          "q": "有人跟我说，热浪越来越频繁了。我怎么核实？",
+          "a": "<p>热浪工具会统计 1940 年以来每年的热浪天数，并给出每个十年的平均值。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">热浪、寒潮与干旱期</span>，在顶部轻点<span class=\"ui\">热浪</span>。下方会说明你所在地点的阈值。</li><li><span class=\"ui\">每年的热浪/寒潮天数</span>图表每年一根柱子，有表示常年值（1991–2020）的灰线和趋势线：如果趋势线上升，说明热浪天数越来越多。</li><li>图表下方有一行给出每个十年的平均热浪天数（“1960 年代：1.2 · … · 2010 年代：6.8”）：这是比较不同年代最清楚的方式。</li><li>在<span class=\"ui\">最长的</span>中，看看最长的 10 次热浪出现在哪些年份：如果几乎都是最近的，说明热浪也变得更长了。</li><li>想看一般的炎热日，而不只是热浪中的日子，打开<span class=\"ui\">年度报告</span> › <span class=\"ui\">每年的炎热天数 (最高气温 ≥ 30°)</span>。</li></ol><p class=\"tip\">热浪指连续 3 天或以上，最高气温处于你所在地点 1991–2020 年 7、8 月最高的 5% 之列。由于阈值是固定的，如果气候变暖，超过阈值的情况就会越来越多。</p>"
+        },
+        {
+          "id": "me-dicen-ya-no-hay-primavera",
+          "q": "有人跟我说，现在已经没有春天了，一下子就从冷变热。我怎么核实？",
+          "a": "<p>“年份对比”会把春季每天的气温与早年某个十年画在一起，“年度报告”则展示每个春季月份的变化。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">季节</span> › <span class=\"ui\">春季</span>，第一个选择器保留最近一个已结束的春天。</li><li>在第二个选择器中选择<span class=\"ui\">1980–1989 平均</span>（或<span class=\"ui\">常年值 1991–2020</span>）。</li><li>往下滑到<span class=\"ui\">每日平均气温</span>：如果今年的线比另一条上升得快得多，说明从冷到热的转变更突然。用手指滑动可查看每天的两个数值。</li><li>最后，<span class=\"ui\">逐月</span>分别给出 3 月、4 月和 5 月：如果 5 月暖了很多而 3 月差不多，说明春天是从后段缩短了。</li><li>想看很多年，进入<span class=\"ui\">年度报告</span>，在<span class=\"ui\">全年</span>选择器中选择<span class=\"ui\">五月</span>，查看<span class=\"ui\">每年的平均气温</span>的趋势；再对<span class=\"ui\">三月</span>重复一次，比较各自上升了多少。</li></ol><p class=\"tip\">春天向来忽冷忽热，而记忆只留住了反常的日子。多看几个春天再下结论。</p>"
+        },
+        {
+          "id": "me-dicen-en-mi-ciudad-hace-mas-calor-que-en-la-de-al-lado",
+          "q": "有人跟我说，我们城市比旁边那座城市更热。我怎么核实？",
+          "a": "<p>“对比”标签页会告诉你此刻和今天一地比另一地暖多少度；“按年份对比地点”则给出 1940 年以来的平均差别。</p><ol class=\"steps\"><li>打开<span class=\"ui\">对比</span>标签页。轻点右上角的按钮，选择另一座城市（收藏的地点，或<span class=\"ui\">搜索其他地点…</span>）。</li><li>顶部的几句话就是答案：“此刻……比……暖 2 °C”，今天和明天的平均也是如此。</li><li>在<span class=\"ui\">过去和未来几天</span>中，可以看到两地最近几天的最高和最低气温：这样就知道是只有一天如此，还是一向如此。</li><li>想看长期的气候，打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">按年份对比地点</span>，在顶部选好两座城市。那句话会写“……平均比……偏暖 0.8°”，<span class=\"ui\">数据一览</span>会把<span class=\"ui\">平均最高气温</span>和<span class=\"ui\">平均最低气温</span>分开列出。</li><li>如果差别主要在<span class=\"ui\">平均最低气温</span>上，说明夜晚更暖：大城市中心和海边常常如此。</li></ol><p class=\"tip\">“按年份对比地点”下方会说明每个地点的数据来自哪个气象站。如果一座城市附近有气象站而另一座没有，或者两地海拔不同，部分差别就来自这一点：海拔每升高 100 米，气温通常约低 0.6 度。</p>"
+        },
+        {
+          "id": "me-dicen-que-ayer-se-llego-a-40-grados",
+          "q": "有人跟我说，昨天达到了 40 度。我怎么核实？",
+          "a": "<p>App 会保存附近气象站实测的昨天最高气温，并告诉你它在历年同一日期中排第几。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到<span class=\"ui\">逐日</span>，把条带向左滑到昨天：它的最高气温就是附近气象站的实测值。轻点它可打开详情页。</li><li>也可以在<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>中查看：在列表里，昨天会显示最高气温，以及偏离常年多少的标签。</li><li>想知道是否反常，打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">那一天的天气…</span>，在<span class=\"ui\">日期</span>这一行选择昨天，看它的排名：“87 年中第 2 高”。</li><li>想知道今年有多少天达到 40° 及以上，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span> › <span class=\"ui\">晴日、炎热日与沙尘霾日</span>，查看<span class=\"ui\">酷热（最高 ≥ 40°）</span>系列。</li></ol><p class=\"tip\">如果对方说 40° 而 App 显示的更低，看看各自的数据从哪里来：街上的温度计或晒着太阳的汽车温度计，可能比官方气象站高好几度，而气象站是在背阴处、离地 1.5–2 米测量的。另一个街区的另一个气象站，测到的也可能不一样。</p>"
+        },
+        {
+          "id": "me-dicen-este-mes-esta-siendo-muy-templado",
+          "q": "有人跟我说，这个 12 月（或当前这个月）特别暖和。我怎么核实？",
+          "a": "<p>“月度/每周总结”会给出当月截至今天的气温与常年的对比；“历史”则逐日显示。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">月度/每周总结</span>，选择<span class=\"ui\">月</span>：打开时显示当月截至今天的情况。</li><li><span class=\"ui\">平均气温</span>这一行会告诉你目前与常年相比如何，例如“与常年相比 +2.3°”。下方是<span class=\"ui\">最高的最高气温</span>、<span class=\"ui\">最低的最低气温</span>和<span class=\"ui\">霜冻日</span>。</li><li>想逐日查看，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>：每天都有一个红色或蓝色标签（+4°、−2°），表示偏离常年多少。如果几乎全是红色，这个月确实偏暖。</li><li>想在图表上与常年值比较，回到<span class=\"ui\">实用工具</span> › <span class=\"ui\">年份对比</span>，选择<span class=\"ui\">月</span>、这个月份、今年和<span class=\"ui\">常年值 1991–2020</span>。</li></ol><p class=\"tip\">一个月的平均气温比常年高 2° 以上就已经很多了。月份结束后，“历史上的今天”会告诉你它在 1940 年以来历年同月中排第几。</p>"
+        },
+        {
+          "id": "me-dicen-el-calor-ahora-dura-hasta-octubre",
+          "q": "有人跟我说，现在的炎热会一直持续到 10 月。我怎么核实？",
+          "a": "<p>“年度报告”可以只看每年的某一个月：选择 10 月，就能看出它的炎热日和最高气温自 1940 年以来是否上升了。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>，在<span class=\"ui\">全年</span>选择器中选择<span class=\"ui\">十月</span>。</li><li>在<span class=\"ui\">每年的平均最高气温与最低气温</span>中，用手指滑到几十年前的某个 10 月，再滑到最近的某个 10 月：比较最高气温。</li><li>往下滑到<span class=\"ui\">每年的炎热天数 (最高气温 ≥ 30°)</span>：如果最近几年的柱子更高、趋势线上升，说明 10 月达到 30° 的日子越来越多。</li><li>对<span class=\"ui\">九月</span>重复一次：如果炎热期在延长，那里也会有所体现。</li><li>想把某个 10 月和另一个时期比较，回到<span class=\"ui\">实用工具</span> › <span class=\"ui\">年份对比</span>，选择<span class=\"ui\">月</span> › 10 月，第二个选择器选<span class=\"ui\">1980–1989 平均</span>：查看<span class=\"ui\">炎热日</span>这一行。</li></ol><p class=\"tip\">在 10 月几乎从不到 30° 的地方，炎热日图表几乎是空的：此时更应该看平均最高气温。想逐月查看今年的情况，<span class=\"ui\">历史</span> › <span class=\"ui\">年</span> › <span class=\"ui\">平均最高气温</span>用灰线表示常年值。</p>"
+        },
+        {
+          "id": "me-dicen-las-heladas-acaban-cada-vez-antes",
+          "q": "有人跟我说，春天的霜冻结束得越来越早。我怎么核实？",
+          "a": "<p>App 不保存每年最后一次霜冻的日期，但会统计 1940 年以来每个月的霜冻日：如果 3 月和 4 月结霜越来越少，说明霜冻结束得更早了。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>，在<span class=\"ui\">全年</span>选择器中选择<span class=\"ui\">四月</span>。</li><li>往下滑到<span class=\"ui\">每年的霜冻天数 (最低气温 < 0°)</span>：每年一根柱子，附有趋势线。如果趋势线下降，说明 4 月结霜越来越少。对<span class=\"ui\">三月</span>（如果你住在寒冷地区，还有<span class=\"ui\">五月</span>）重复一次。</li><li>想一下子比较不同时期，回到<span class=\"ui\">实用工具</span> › <span class=\"ui\">年份对比</span>，选择<span class=\"ui\">季节</span> › <span class=\"ui\">春季</span>、最近一个春天，第二个选择器选<span class=\"ui\">1970–1979 平均</span>：查看<span class=\"ui\">霜冻日</span>这一行。</li><li>想知道某一年最后一次霜冻的确切日期，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>，切换到那一年的 3 月或 4 月，在列表中找到最后一个最低气温低于 0° 的日子。</li></ol><p class=\"tip\"><span class=\"ui\">齿轮</span> › <span class=\"ui\">事件</span>中的<span class=\"ui\">霜冻结束</span>事件，会告诉你你所在地点最后一次霜冻的常年日期（1991–2020 年），并在这个日期过去后提醒你。</p>"
+        },
+        {
+          "id": "me-dicen-este-ano-ha-habido-mas-dias-de-calor-que-nunca",
+          "q": "有人跟我说，今年的炎热日比哪年都多。我怎么核实？",
+          "a": "<p>“纪录”给出 1940 年以来炎热日最多的年份；“今年与常年对比”给出今年目前的天数；“年份对比”则把两者截至同一日期放在一起比较。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">今年与常年对比</span>，往下滑到<span class=\"ui\">炎热日（30° 及以上）</span>：“目前为 64 天，常年同期为 41 天。”</li><li>回到<span class=\"ui\">实用工具</span>，进入<span class=\"ui\">纪录</span>。在<span class=\"ui\">年</span>中，查看<span class=\"ui\">炎热日最多的年份</span>：年份和天数。</li><li>如果今年已经更多，那就是纪录。注意：“纪录”只统计完整的年份，所以今年要等结束后才会出现在列表中。</li><li>想和纪录年份截至同一日期比较，进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">年</span>，第一个选择器保留今年，第二个选纪录年份：<span class=\"ui\">炎热日</span>这一行会给出两者。</li></ol><p class=\"tip\">炎热日指最高气温达到 30° 及以上的日子。想看逐年的变化，<span class=\"ui\">年度报告</span>中有<span class=\"ui\">每年的炎热天数 (最高气温 ≥ 30°)</span>及其趋势。</p>"
+        },
+        {
+          "id": "el-hombre-del-tiempo-nunca-acierta",
+          "q": "有人跟我说，天气预报员从来报不准。我怎么核实？",
+          "a": "<p>App 无法检查电视上的预报，但可以检查它自己的预报，而它们来自相似的模型：App 会保存每一天的预报，并与你所在地点的实际情况比较。这样就能看出“从来”是不是真的，还是人们主要记住了报错的时候。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">可靠性</span>，在顶部选择<span class=\"ui\">90 天</span>或<span class=\"ui\">全部</span>，以便纳入足够多的日子。</li><li>摘要会告诉你，提前 1、3 和 7 天时，最高和最低气温在 2° 误差以内报准的日子占多少。如果提前 1 天时绝大多数日子都报准了，“从来报不准”就站不住脚。</li><li>往下滑到<span class=\"ui\">降水报得准吗？</span>：蓝线表示下雨的日子中有多少预报了降水，棕线表示干燥的日子中有多少预报了无雨。用手指滑动，看看提前天数越多准确率如何下降。</li><li>在<span class=\"ui\">按天气类型</span>中，可以看出它是不是在雨天、炎热日或霜冻日更容易报错，而这些恰恰是人们记得最清楚的日子。</li><li>想逐一查看报错的日子，打开<span class=\"ui\">预报与实况</span>标签页，选择<span class=\"ui\">提前</span>天数，用手指在<span class=\"ui\">气温</span>和<span class=\"ui\">降水</span>上滑动：误差图中的尖峰就是真正报错的日子。</li></ol><p class=\"tip\">注意提前天数：明天的预报通常比一周后的准得多，10 天后的预报只能作为参考。如果对方说的是很远的预报，他说得也有几分道理。</p>"
+        },
+        {
+          "id": "anunciaban-lluvia-y-no-llovio",
+          "q": "有人跟我说，预报说要下雨，结果没下。我怎么核实？",
+          "a": "<p>你可以查看那一天的确切预报（概率和降水量）与实际降水的对比；统计很多天后，还能知道这里预报的雨通常会不会兑现。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">预报如何变化</span>，用手指在顶部的时间线上滑动选择那一天（如果更早，用<span class=\"ui\">跳转到某天</span>）。</li><li>打开<span class=\"ui\">降雨</span>标签。在概率图中，看前一天给出的概率是多少：如果是 40%，最可能的结果本来就是不下雨。在降水量图中，看预计有多少 mm。</li><li>带虚线的菱形表示实际降水量，下方那句话会告诉你预报从提前几天起就报准了，或者连最后一次也没报准。</li><li>如果那一天已经是 15 天以前，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>，轻点那一天，查看<span class=\"ui\">预报与实况</span>（2024 年起）：提前 1、3 或 7 天时的预报。</li><li>想知道这种情况是否常见，回到<span class=\"ui\">实用工具</span> › <span class=\"ui\">可靠性</span>：摘要会写，例如“提前 1 天预报降水概率为 60% 或以上时，10 次中有 8 次下了雨。”</li></ol><p class=\"tip\">实况是最近气象站的实测值，如果没有气象站，则是该区域的再分析。阵雨或雷暴可能在一个街区下而隔壁街区不下：如果气象站下了雨而你家街上没下，那么对这个区域来说预报是准的。</p>"
+        },
+        {
+          "id": "este-ano-mas-niebla-que-nunca",
+          "q": "有人跟我说，今年的雾比哪年都多。我怎么核实？",
+          "a": "<p>雾没有常年值，所以只能逐年核对：“历史”会根据最近机场的观测报告统计每个月的雾日和雾的小时数，“年份对比”则把两年放在一起比较。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，在顶部选择<span class=\"ui\">年</span>，保留当前年份。</li><li>往下滑到<span class=\"ui\">雾日</span>：下方是全年合计，截至昨天。紧接着下方，<span class=\"ui\">雾的小时数</span>给出每个月有多少小时有雾。</li><li>用顶部的箭头切换到往年，记下相同月份的雾日（当前年份还不完整）。如果今年超过所有年份，对方就说对了，至少在观测报告覆盖的范围内。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>想详细比较两年，进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">年</span>，蓝色选今年，橙色选另一年。往下滑到<span class=\"ui\">雾日</span>：有柱状图和逐月表格，当前年份截至同一日期（最后一个月带星号）。</li></ol><p class=\"tip\">看看每张图表下方用的是哪个气象站：如果不同年份用的气象站不同，部分差别可能来自这一点。如果 25 km 以内没有机场，雾由模型估算，而模型只有 2022 年以来的数据，所以谈不上“哪年都多”。</p>"
+        },
+        {
+          "id": "este-ano-ha-hecho-mas-viento",
+          "q": "有人跟我说，今年的风大多了。我怎么核实？",
+          "a": "<p>“今年与常年对比”会统计目前的大风日，并与截至同一日期的常年值比较；“年度报告”和“纪录”则把它与 1940 年以来的所有年份放在一起。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">今年与常年对比</span>，顶部保留<span class=\"ui\">自然年</span>。</li><li>在<span class=\"ui\">数据一览</span>中，查看<span class=\"ui\">大风日</span>这一行（阵风 60 km/h 及以上）与截至今天的常年值。</li><li>往下滑到<span class=\"ui\">每日最大阵风</span>：红色柱子是大风日，上方会写目前有多少天。灰色虚线是每个日期的常年阵风：如果柱子经常超过它，说明今年风很大。</li><li>想和其他年份比较，回到<span class=\"ui\">实用工具</span>，进入<span class=\"ui\">年度报告</span>：在<span class=\"ui\">每年的大风天数</span>中，用手指滑过往年，查看表示常年值的灰线和趋势。当前年份要等结束后才会显示。</li><li>在<span class=\"ui\">纪录</span>的<span class=\"ui\">年</span>一栏中，<span class=\"ui\">风最大的年份（日最大阵风平均值）</span>会告诉你哪些年风最大；轻点这项纪录可查看接下来的 4 个。</li></ol><p class=\"tip\">这些图表中的风来自 ERA5 再分析：代表几公里范围的区域，而不是你家那条街。一场强风暴会让人印象深刻；要看有多少天刮大风，而不只是最厉害的那一天。</p>"
+        },
+        {
+          "id": "este-ano-menos-sol-muy-gris",
+          "q": "有人跟我说，今年阳光少，天总是灰蒙蒙的。我怎么核实？",
+          "a": "<p>“今年与常年对比”会逐日比较今年至今的日照时数和云量与截至同一日期的常年值。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">今年与常年对比</span>。</li><li>在<span class=\"ui\">数据一览</span>中，查看<span class=\"ui\">日照时数</span>和<span class=\"ui\">平均云量</span>两行与常年值的对比。</li><li>往下滑到<span class=\"ui\">每日日照时数与常年对比</span>：橙色柱子是日照多于常年的日子，灰色柱子是少于常年的日子。上方是平均差值，以及高于和低于常年的天数。</li><li>再往下，<span class=\"ui\">每日云量与常年对比</span>用云量来衡量，单位是百分点。</li><li>想和去年而不是常年比较，轻点数据下方的<span class=\"ui\">与另一年对比</span>：在<span class=\"ui\">数据一览</span>中有两年截至同一日期的日照时数。</li></ol><p class=\"tip\">灰蒙蒙不等于多雨：一年可能雨很少，却有很多低云或雾。想知道年份是否越来越晴朗或越来越阴沉，请查看<span class=\"ui\">年度报告</span>中的<span class=\"ui\">每年的日照时数</span>和<span class=\"ui\">平均云量</span>图表。</p>"
+        },
+        {
+          "id": "esta-primavera-mas-polen-que-nunca",
+          "q": "有人跟我说，今年春天的花粉比哪年都多。我怎么核实？",
+          "a": "<p>你可以把今年的花粉与 App 中所有年份逐月放在一起比较。花粉数据仅限欧洲，且从 2021 年开始，所以“哪年都多”最多也只是指这几年。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>，往下滑到<span class=\"ui\">每年的空气质量</span>。如果还没有这些数据，轻点<span class=\"ui\">下载</span>（每个地点只需一次）。</li><li>打开<span class=\"ui\">历史</span>标签页，选择<span class=\"ui\">年</span>，保留当前年份。往下滑到<span class=\"ui\">花粉指数</span>：每个月的灰线是现有年份中该月的平均值。如果 3 月、4 月或 5 月的柱子超过灰线，说明这个春天的花粉比平常多。当月数据截至昨天。</li><li>紧接着下方，<span class=\"ui\">花粉高的天数</span>统计每个月达到“高”或以上的天数；用顶部的箭头可以和其他年份比较。</li><li>月份结束后，在<span class=\"ui\">实用工具</span> › <span class=\"ui\">年度报告</span>的<span class=\"ui\">时段</span>中选择那个月：<span class=\"ui\">平均花粉指数</span>每年一根柱子，并会告诉你今年是否高于所有年份。</li><li>想知道是哪种花粉，在<span class=\"ui\">今天</span> › <span class=\"ui\">空气质量</span>中，轻点<span class=\"ui\">花粉</span>旁边的<span class=\"ui\">ⓘ</span>：会显示当前占主导的是哪种，以及过去 7 天的最高值。</li></ol><p class=\"tip\">花粉指数取决于情况最差的那一种花粉。可能今年橄榄花粉很多而禾本科花粉很少：如果你只对其中一种过敏，就关注那一种，而不是总指数。</p>"
+        },
+        {
+          "id": "este-invierno-aire-mas-contaminado",
+          "q": "有人跟我说，今年冬天空气污染更严重。我怎么核实？",
+          "a": "<p>“年份对比”可以把今年冬天的空气质量与 2013 年以来另一个冬天的同一时段作比较；“历史”则把每个月与该月历年的平均值比较。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年份对比</span>。在顶部选择<span class=\"ui\">季节</span>，再在下方选择<span class=\"ui\">冬季</span>。</li><li>蓝色保留当前冬天，橙色选择上一个冬天（或其他年份）。空气质量只能在两年之间比较，不能与常年值比较。</li><li>往下滑到<span class=\"ui\">空气质量</span>：那句话会告诉你截至同一日期哪一年的空气更好，并给出各自的欧洲指数平均值。</li><li>在<span class=\"ui\">数据一览</span>中，查看<span class=\"ui\">至少有一小时为中等或更差的天数</span>和各项污染物的平均值：颗粒物（PM2.5 和 PM10）会随着取暖和交通而升高，NO₂ 则随交通升高。</li><li>想和所有冬天比较，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>，往下滑到<span class=\"ui\">平均空气质量 (欧洲指数)</span>：每个月的灰线是有数据的所有年份中该月的平均值。如果 12 月、1 月或 2 月高于灰线，说明空气比平常差。需要先在<span class=\"ui\">年度报告</span>中下载空气质量数据。</li></ol><p class=\"tip\">这些是欧洲 CAMS 模型对该区域的估算，不是气象站的实测值。在高压控制、无风无雨的冬天，污染物会累积：也可以在<span class=\"ui\">今年与常年对比</span>中看看降水是否比平常少。</p>"
+        },
+        {
+          "id": "este-ano-ha-venido-mucha-calima",
+          "q": "有人跟我说，今年来了很多沙尘霾。我怎么核实？",
+          "a": "<p>“历史”会统计最近机场每个月观测到的沙尘霾日；规划工具会告诉你通常有多少天，“年份对比”则比较两年空气中的沙尘。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，选择<span class=\"ui\">年</span>，保留当前年份。</li><li>往下滑到<span class=\"ui\">晴日、炎热日与沙尘霾日</span>：<span class=\"ui\">沙尘霾</span>系列统计最近气象站观测到浮尘的天数，下方是全年合计。</li><li>用顶部的箭头切换到往年，比较相同月份的合计。沙尘霾没有常年值，所以只能这样逐年比较。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>想知道通常有多少，进入<span class=\"ui\">出行与活动规划</span>，在<span class=\"ui\">第一天</span>中填入你关心的那个月的某个日期：<span class=\"ui\">沙尘霾</span>这一行给出该月出现沙尘霾日的概率，依据的是多年的观测报告。</li><li>想看沙尘的含量，进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">年</span>，选好今年和去年，往下滑到<span class=\"ui\">空气质量</span>：<span class=\"ui\">沙尘</span>这一行给出每年的平均值，单位为 µg/m³（2013 年起）。</li></ol><p class=\"tip\">想知道下一次什么时候来，轻点<span class=\"ui\">齿轮</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span>，打开<span class=\"ui\">沙尘霾</span>：当预报未来 3 天沙尘很多时就会提醒你。如果 25 km 以内没有机场，就无法统计沙尘霾日。</p>"
+        },
+        {
+          "id": "los-inviernos-son-cada-vez-mas-cortos",
+          "q": "有人跟我说，冬天越来越短了。我怎么核实？",
+          "a": "<p>App 不测量冬天有多长，但能告诉你冬天两头的月份（比如 11 月和 3 月）是否变暖了，以及结霜的天数是否比以前少，涵盖 1940 年以来的所有年份。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>。如果提示下载 1940 年以来的数据，轻点<span class=\"ui\">下载</span>。</li><li>在<span class=\"ui\">时段</span>选择器中，把<span class=\"ui\">全年</span>换成 11 月。在<span class=\"ui\">每年的平均气温</span>中，沿着深色的趋势线从最早的年份看到现在：如果它上升，说明如今的 11 月比以前暖和。</li><li>对 3 月做同样的操作，如果愿意，也可以看看 12 月和 2 月。</li><li>换回<span class=\"ui\">全年</span>，往下滑到<span class=\"ui\">每年的霜冻天数</span>：如果趋势下降，说明每年结霜的天数减少了，这表明寒冷季节在缩短。</li><li>想把某个冬天和以前的冬天比较，使用<span class=\"ui\">年份对比</span>：<span class=\"ui\">季节</span>、<span class=\"ui\">冬季</span>，橙色选一个十年，例如<span class=\"ui\">1980–1989 平均</span>。</li></ol><p class=\"tip\">单独一年说明不了问题：要看趋势。如果想每年跟踪，轻点<span class=\"ui\">齿轮</span> › <span class=\"ui\">事件</span>，打开<span class=\"ui\">本季首次霜冻</span>和<span class=\"ui\">霜冻结束</span>：它们会告诉你第一次和最后一次霜冻比常年日期来得早还是晚。</p>"
+        },
+        {
+          "id": "en-tal-fecha-siempre-hace-buen-tiempo",
+          "q": "有人跟我说，某个时候（例如 8 月下半月）天气总是很好。我怎么核实？",
+          "a": "<p>规划工具会统计过去 30 年那几天的天气：如果“总是”属实，降雨概率会很低，晴天的比例会很高。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">出行与活动规划</span>。保留你所在的地点，或轻点地点名称选择其他地点。</li><li>在<span class=\"ui\">第一天</span>中选择 8 月 16 日：会使用过去 30 年中这一天及之后 6 天的数据。</li><li>查看<span class=\"ui\">雨日概率</span>（顶部那句话会写成“每 12 天下 1 天雨。”）、<span class=\"ui\">晴天</span>、<span class=\"ui\">炎热（30° 及以上）</span>，以及再往下的<span class=\"ui\">雷暴</span>，夏天最容易坏事的就是雷暴。</li><li>把<span class=\"ui\">第一天</span>改为 8 月 23 日，覆盖下半月的其余日子，然后比较。</li><li>想逐年查看，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">月</span>，轻点月份名称，选择某一年的 8 月；用手指滑过下半月，再用箭头切换年份。</li></ol><p class=\"tip\">统计 30 年时，雨日占 10% 意味着“几乎总是干燥”，而不是“总是”：总有某一年会下雨。想查某个确切的日期，<span class=\"ui\">实用工具</span> › <span class=\"ui\">那一天的天气…</span>会告诉你任意一年那一天的天气。</p>"
+        },
+        {
+          "id": "el-clima-ha-cambiado-desde-que-era-nino",
+          "q": "有人跟我说，从我小时候到现在，气候变了很多。我怎么核实？",
+          "a": "<p>把你童年的那个十年与最近几年比较：“年份对比”可以把近年某一年与某个十年的平均对比，“年度报告”则给出 1940 年以来每项数据的趋势。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年份对比</span>，在顶部选择<span class=\"ui\">年</span>。</li><li>蓝色选最近一个完整的年份；橙色选你童年的那个十年，例如<span class=\"ui\">1970–1979 平均</span>。</li><li>那句话和<span class=\"ui\">数据一览</span>会告诉你暖了或冷了多少、雨多了或少了多少，以及两边各有多少炎热日、热带夜和霜冻日。</li><li>由于单独一年可能比较反常，接着进入<span class=\"ui\">年度报告</span>，用手指在<span class=\"ui\">每年的平均气温</span>上滑动：小窗口中也会给出趋势值。把你童年某一年的趋势值和几年前的比较一下。</li><li>对每年的<span class=\"ui\">炎热天数</span>、<span class=\"ui\">热带夜</span>、<span class=\"ui\">霜冻天数</span>和<span class=\"ui\">降雪天数</span>做同样的操作：这些通常是最明显的变化。</li><li>在<span class=\"ui\">热浪、寒潮与干旱期</span>中，按十年的平均值会告诉你现在的热浪天数是否比那时多。</li></ol><p class=\"tip\">最早那些年份的数据常常来自再分析，而当时的观测较少。如果你小时候住在别的地方，轻点顶部的名称选择那个地点：这些工具使用的是 App 中选定的地点。</p>"
+        },
+        {
+          "id": "el-clima-de-aqui-es-mejor-que-el-de-otra-ciudad",
+          "q": "有人跟我说，这里的气候比另一座城市好。我怎么核实？",
+          "a": "<p>“更好”取决于你看重什么。App 会把两个地点的数据并排列出（炎热、寒冷、降水、风、空气、花粉和日照），让你用数据来判断。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">按年份对比地点</span>，在顶部选好两个地点（收藏的地点，或<span class=\"ui\">搜索其他地点…</span>）。</li><li>想看夏天，在<span class=\"ui\">时段</span>中选择 7 月或 8 月：<span class=\"ui\">平均最高气温</span>告诉你哪里更热。想看冬天，选择 1 月：<span class=\"ui\">平均最低气温</span>告诉你哪里更冷。</li><li>选择<span class=\"ui\">全年</span>，在<span class=\"ui\">数据一览</span>中查看<span class=\"ui\">降水</span>、<span class=\"ui\">雨日</span>和<span class=\"ui\">平均最大阵风</span>：有多少天会被雨或风搅了。</li><li>再往下是空气质量，在欧洲还有花粉：一句话会告诉你平均来看哪个地点的空气更好。</li><li>这个工具里没有日照：打开<span class=\"ui\">出行与活动规划</span>，选一年中的某一周，查看一个地点的<span class=\"ui\">晴天</span>和<span class=\"ui\">平均云量</span>，再轻点地点名称换成另一个地点查看。</li></ol><p class=\"tip\">先写下你在意什么（不想受热、不想下雨、想要阳光），只比较这些。想看两地这几天的天气，请使用<span class=\"ui\">对比</span>标签页。</p>"
+        },
+        {
+          "id": "este-otono-no-parece-otono",
+          "q": "有人跟我说，今年秋天很反常，不像秋天。我怎么核实？",
+          "a": "<p>“不像秋天”通常是说这个时节比常年更热或雨更少。“历史”和“今年与常年对比”会逐日展示，并与 1991–2020 年的常年值比较。</p><ol class=\"steps\"><li>打开<span class=\"ui\">历史</span>标签页，选择<span class=\"ui\">月</span>和当前月份。顶部的摘要会给出降水是常年的百分之几，以及这个月平均是偏暖还是偏冷。</li><li>在图表中，每根柱子代表一天，灰色带是常年值：如果几乎所有柱子都高出灰色带，说明比这个时节应有的更热。</li><li>往下滑到每日图表：在降水图和<span class=\"ui\">日照时数</span>中，每天的灰线就是常年值。用顶部的箭头，也看看秋季的其他月份。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">今年与常年对比</span>，选择从 10 月 1 日开始的<span class=\"ui\">水文年</span>。在<span class=\"ui\">平均气温与常年对比</span>中，红色柱子是比常年暖的日子；在<span class=\"ui\">累计降水量</span>中，如果蓝线低于灰线，说明这是一个偏干的秋天。</li><li>想得到整个季节的数字，使用<span class=\"ui\">年份对比</span>：<span class=\"ui\">季节</span>、<span class=\"ui\">秋季</span>，橙色选<span class=\"ui\">常年值 1991–2020</span>。</li></ol><p class=\"tip\">App 中的秋季是气象秋季，即 9 月到 11 月。几周非常暖和之后又是几周大雨，即使平均值接近常年，也会让人觉得反常：所以最好逐日看柱子。</p>"
+        },
+        {
+          "id": "el-ano-pasado-fue-el-mas-raro",
+          "q": "有人跟我说，去年是记忆中最反常的一年。我怎么核实？",
+          "a": "<p>“反常”就是大幅偏离常年。App 会告诉你去年在气温、降水和其他数据上偏离了多少，以及它在 1940 年以来所有年份中排第几。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年份对比</span>，选择<span class=\"ui\">年</span>，蓝色选去年，橙色选<span class=\"ui\">常年值 1991–2020</span>。那句话和<span class=\"ui\">数据一览</span>会告诉你它在气温、降水、日照时数、炎热日和霜冻日上偏离了多少。</li><li>往下滑到<span class=\"ui\">逐月</span>：可以看出哪些月份偏离最大。即使全年平均接近常年，如果有几个月特别热、另几个月特别冷，这一年也可能很反常。</li><li>进入<span class=\"ui\">年度报告</span>：在<span class=\"ui\">气候条纹</span>中，那一年的条纹颜色越深，偏离越大。用手指滑动查看它的差值，并与其他年份比较。</li><li>在<span class=\"ui\">纪录</span>的<span class=\"ui\">年</span>一栏中，看看它是否是<span class=\"ui\">最暖的年份</span>、<span class=\"ui\">降水最多的年份</span>、<span class=\"ui\">最干的年份</span>……轻点每项纪录可查看接下来的 4 个：如果它在其中，就属于最极端的年份之一。</li><li>在<span class=\"ui\">逐年降水</span>中，用手指滑到那一年：小窗口会给出它的降水量以及是常年的百分之几。</li></ol><p class=\"tip\">“记忆中”通常只有几十年。App 的数据可追溯到 1940 年：如果去年在任何一项上都没有排在前列，那它是多事的一年，但不是最反常的一年。</p>"
+        },
+        {
+          "id": "hoy-mas-viento-del-que-anunciaban",
+          "q": "有人跟我说，今天的风比预报的大。我怎么核实？",
+          "a": "<p>你可以把最近气象站此刻的实测值与模型对这个时刻的预报放在一起，还能看到对今天风的预报是如何变化的。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，在当天的数据里找到<span class=\"ui\">风</span>这一格：此刻的平均风速，下方是阵风，如果有最近的气象站，就是它的实测值。轻点它的<span class=\"ui\">ⓘ</span>，查看蒲福风级以及数据来源。</li><li>往下滑到<span class=\"ui\">逐小时</span>，用手指滑到表示现在的竖线：小窗口会给出这个时刻的预报风速（平均–阵风）。这张图表来自模型，过去的小时也是如此：如果实测值明显更大，说明风比预报的大。</li><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">预报如何变化</span>，轻点<span class=\"ui\">今天</span>，打开<span class=\"ui\">风</span>标签：风、阵风和最大风速的图表会显示此前 15 天中每一天对今天的预报。如果线一直在上升，说明预报早已看到了这一点。</li><li>几天后，当天的数据到达时，同一张图表会用菱形标出实际情况，<span class=\"ui\">预报与实况</span> › <span class=\"ui\">风</span>标签页也会把它与预报放在一起。</li></ol><p class=\"tip\">气象站只在一个点测量，常常是空旷的机场，而模型给出的是几公里范围区域的风：在楼宇之间风通常更小，在高处或海边则更大。<span class=\"ui\">预报如何变化</span>和<span class=\"ui\">预报与实况</span>中的实况来自 ERA5 再分析，而不是气象站。</p>"
+        }
+      ]
+    },
+    {
       "id": "planificar",
       "part": "hacer",
       "title": "规划出行和活动",
@@ -907,6 +1140,31 @@
           "id": "como-calcula-el-sol-la-luna-y-los-planetas",
           "q": "App 如何计算日出日落、月亮和行星？",
           "a": "<p>由手机自己用天文公式离线计算。只有预报中的日出和日落时间是 Open-Meteo 算好提供的。</p><ul><li><strong>太阳和月亮：</strong>使用天文学家 Jean Meeus 的公式。月相以及春分、秋分、夏至、冬至可精确到分钟。</li><li><strong>日出和日落：</strong>指太阳中心位于地平线以下 0.833° 的时刻，这考虑了大气折射（会让太阳看起来稍高一些）和日轮的大小。不考虑周围的山。</li><li><strong>行星：</strong>水星、金星、火星、木星和土星，使用 NASA 喷气推进实验室（JPL）发布的近似轨道，误差在角分量级，足以知道该往哪里看。</li><li><strong>恒星：</strong>一份固定的天空中最亮恒星的列表，包括它们的位置和亮度。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>：月亮、<span class=\"ui\">此刻地平线以上的行星</span>和指南针。</li><li>轻点指南针旁边的地平线上的太阳按钮，查看全年的<span class=\"ui\">日出、日落和太阳正午</span>。</li></ol><p class=\"tip\"><span class=\"ui\">今天</span>和预报中的日出日落来自 Open-Meteo，全年的则由 App 计算，算法相近但不完全相同，所以可能略有差异。</p>"
+        },
+        {
+          "id": "de-donde-salen-horas-de-sol-y-nubosidad",
+          "q": "日照时数和云量来自哪里？",
+          "a": "<p>来自模型，而不是来自某台仪器：App 不从气象站获取日照和云，因为气象站很少测量这些。预报部分来自 Open-Meteo 的预报，过去部分来自 ERA5 再分析。只有当前的天空状况会用最近机场观测到的情况来校正。</p><ul><li><strong>日照时数</strong>：根据模型的计算，太阳强烈照射、没有云遮挡的时间。它永远不会超过白昼的时长。</li><li><strong>云量</strong>：各个高度的云遮住了多大比例的天空，从 0%（晴）到 100%（阴）。一天的云量是其各小时的平均值。</li><li><strong>预报</strong>：逐日预报可达 16 天；逐小时预报（日照以分钟计，以及云量）从昨天到后天。后者单独下载，保存约 3 小时。</li><li><strong>过去的日子和常年值</strong>：来自 ERA5 再分析（对过去天气的重建），1991–2020 年的常年值也是如此。即使附近有气象站，日照和云也仍然来自 ERA5。</li><li><strong>当前天空</strong>：使用模型的天空状况；如果最近的机场在 25 km 以内、其观测报告不到一个半小时，而且没有在下雨，就换成机场报告的天空状况。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">云量</span>格子给出全天的预报平均值。</li><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>或<span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">太阳</span>或<span class=\"ui\">云量</span>。</li><li>查看过去时，打开<span class=\"ui\">历史</span>并选择<span class=\"ui\">年</span>：<span class=\"ui\">日照时数</span>图表带有表示常年值的灰线。</li></ol><p class=\"tip\">这是对几公里范围区域的估算：你所在山谷里的雾，或者贴在山脊上的云，可能不会显示出来。</p>"
+        },
+        {
+          "id": "de-donde-salen-visibilidad-y-niebla",
+          "q": "能见度和雾来自哪里？",
+          "a": "<p>当前能见度是最近机场在其观测报告中给出的数值，这种报告每 30 到 60 分钟发布一次。即将出现的雾来自预报，过去几天的雾来自保存下来的机场观测报告。</p><ul><li><strong>现在</strong>：如果机场在 25 km 以内、报告不到一个半小时，就使用该报告；格子下方会写出机场的名称。否则使用预报的数值，并标注<span class=\"ui\">预报</span>。</li><li><strong>未来</strong>：模型给出的每小时能见度。雾的小时数如何计算，请看关于 App 如何预报雾的问题。</li><li><strong>过去</strong>：如果一份报告在当前天气中报有雾，或者在没有降雨的情况下能见度不足 1 km，就算作有雾。每天的雾小时数来自爱荷华州立大学（IEM）保存的机场报告；每月的雾日数来自最近一个有逐小时报告的气象站，2024 年以前取自 NOAA 档案，2025 年起取自 IEM，且始终在 25 km 以内。</li><li>如果 25 km 内一个站都没有，过去的雾就用 Open-Meteo 保存的预报来估算，而这些预报只从 2022 年开始有：更早的年份就没有雾的数据。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，查看<span class=\"ui\">能见度</span>和<span class=\"ui\">雾</span>格子；每个格子的 ⓘ 都会说明数据来源。</li><li>查看过去时，打开<span class=\"ui\">历史</span>：<span class=\"ui\">月</span>给出每天的雾小时数，<span class=\"ui\">年</span>给出每月的雾日数，并附有说明数据来源的注释。</li></ol><p class=\"tip\">过去的数据几乎都来自 ERA5 再分析，而它不包含雾：所以才需要机场的观测报告。</p>"
+        },
+        {
+          "id": "de-donde-salen-records-y-efemerides",
+          "q": "纪录和历史上的今天来自哪里？为什么和官方的不一致？",
+          "a": "<p>来自该地 1940 年 1 月 1 日以来的数据序列，也就是在“实用工具”中下载一次的那份：ERA5 再分析，以及（如果 25 km 内有 NOAA 长序列气象站）该站的气温和降水。官方纪录来自某一支具体的温度计，往往年份更长，所以可能不一致。</p><ul><li><strong>地点不同</strong>：官方纪录是某个气象站的（例如城市的气象台）；App 使用附近的 NOAA 气象站，可能是另一个站，或者是一片约 25–30 km 的区域。</li><li><strong>极值更温和</strong>：没有气象站时，ERA5 是区域平均值，会削平峰值：纪录最高气温通常比温度计测得的略低，纪录最低气温则略高。</li><li><strong>年份不同</strong>：App 只看 1940 年以来的数据。如果官方纪录出现在更早，App 就看不到。</li><li><strong>缺测</strong>：气象站没有测量的日子，或者质量标记存疑的日子，使用 ERA5 的数据。</li><li><strong>其他数据</strong>：阵风、日照时数和降雪无论有没有气象站，都始终来自 ERA5。</li></ul><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">历史上的今天</span>（某个日期的纪录）或<span class=\"ui\">纪录</span>（有史以来的纪录）。下方会说明其数据来源。</li></ol><p class=\"tip\">要和你所在国家的气象部门对比，请查找最近气象站同一时期（1940 年以来）的纪录：这样通常会非常接近。</p>"
+        },
+        {
+          "id": "que-es-meteoclimatic",
+          "q": "Meteoclimatic 是什么？为什么有时当前天气来自业余气象站？",
+          "a": "<p>Meteoclimatic 是西班牙的一个业余气象站网络，站点比官方的多得多。如果其中一个站比官方气象站或机场离你所在地点近得多（在 5 km 以内，且至少近 2 km），App 就会从它获取当前天气，因为它更能反映你所在的街道，但前提是它通过了几项检查。</p><ul><li><strong>经过质量审核</strong>：只使用该网络自己审核过的站点；未经审核的从不使用。</li><li><strong>读数合理</strong>：不到半小时前的数据，且处于该站当天最高和最低气温之间。如果过了凌晨 3 点，它的最高和最低气温仍然相同，就认为该站已停止工作。</li><li><strong>与邻近站对比</strong>：它的气温与该网络 25 km 内其他站点中位数的偏差不能超过 3°（如果其他站少于两个，则与模型的偏差不能超过 4°）。</li><li><strong>取用哪些数据</strong>：气温和湿度；如果该网络也审核过它的风，还会取用风。当前降水、阵风和气压来自模型和雷达。</li><li><strong>只用于当前</strong>：过去的小时和日子仍然使用官方气象站或机场的数据。不需要密钥。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，气温下方会写着“Meteoclimatic 于……在……观测”。</li><li>轻点当前天气卡片，往下滑到<span class=\"ui\">每项数据的来源</span>：这里说明它通过了哪些检查，以及比官方气象站近多少。</li></ol><p class=\"tip\">业余气象站可能放在烈日下或者靠着墙。因此，如果它和周围的站点偏差太大，App 就会舍弃它，改回官方气象站。</p>"
+        },
+        {
+          "id": "de-donde-sale-la-nieve",
+          "q": "即将落下的雪和地上的积雪数据来自哪里？",
+          "a": "<p>即将落下的雪来自 Open-Meteo 的预报，单位是厘米雪。地上的积雪 App 不提供今天的数据：只提供过去几天的积雪深度，用哥白尼的 ERA5-Land 再分析估算。</p><ul><li><strong>逐小时</strong>（从昨天到后天）和<strong>逐日</strong>（最多 16 天）：将要落下的厘米数。它们单独下载，保存约 3 小时。</li><li><strong>未来几小时</strong>：<span class=\"ui\">未来 12 小时提醒</span>中的<span class=\"ui\">降雪</span>卡片和<span class=\"ui\">降雪日</span>事件来自天气代码（降雪、米雪或阵雪），而不是来自某个数量。</li><li><strong>未来几分钟</strong>：如果在<span class=\"ui\">未来 2 小时降水</span>中雪比雨多，那句话会说“下雪”。</li><li><strong>过去的降雪</strong>：来自 ERA5 再分析，和 1940 年以来序列的其他数据一样。</li><li><strong>地上的积雪</strong>：每月最大积雪深度和有积雪的日子来自 ERA5-Land（一种地表再分析），并附有 1991–2020 年的常年值。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>或<span class=\"ui\">未来几天</span>中，在图表选择器里选择<span class=\"ui\">降雪</span>。</li><li>查看过去时，打开<span class=\"ui\">历史</span>，选择<span class=\"ui\">年</span>，往下滑到<span class=\"ui\">雪</span>：<span class=\"ui\">当月降雪量</span>和<span class=\"ui\">最大积雪深度</span>。</li></ol><p class=\"tip\">一天的降水量包含折算成水的雪。而雪线很难预报：在山区，几米的高度差就能决定是雪还是雨。</p>"
         }
       ]
     },
@@ -945,6 +1203,26 @@
           "id": "como-mide-la-app-lo-que-acierta",
           "q": "App 如何衡量预报准不准？",
           "a": "<p>方法是保存每一天的预报，等到那天到来时，再与实际发生的情况进行对比。每天的误差就是预报值减去实际值，App 按提前天数加以汇总。</p><ul><li><strong>预报值：</strong>每天一次，App 会保存你的收藏地点和所选地点的预报副本（当天最后一次下载的）。为了从一开始就有数据，它还会从 Open-Meteo 取回过去 90 天里提前 1 到 7 天做出的预报（从 2024 年起才有）。</li><li><strong>实际值：</strong>按质量排序，依次来自 AEMET（需要你的密钥）或荷兰的 KNMI、25 km 以内的 NOAA 气象站，或者在其日汇总到达之前，来自当前气象站的逐小时实测。如果没有气象站，则来自再分析，仅用于 11 天以前的日子，并标注为“估算”。仍在等待数据的日子显示为“待定”。</li><li><strong>气温预报准确：</strong>最高或最低气温误差在 2° 以内。</li><li><strong>降水预报准确：</strong>降水 1 mm 或以上算作雨天。如果预计降水 1 mm 或以上，或者没有降水量时概率达到 60% 或以上，就算预报有雨。两者一致即为报准。</li><li>带正负号的平均误差说明这里的预报通常偏低（负值）还是偏高（正值）。</li></ul><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>选择<span class=\"ui\">可靠性</span>查看汇总，或打开<span class=\"ui\">预报与实况</span>标签页逐日查看。</li></ol><p class=\"tip\">校正后的预报也是用这些数据计算的。气象站可能要一个多月才发送数据，所以 App 会在 90 天内持续请求。</p>"
+        },
+        {
+          "id": "que-corrige-la-prevision-ajustada",
+          "q": "“本地校正”预报到底改了什么？",
+          "a": "<p>只改“未来几天”中从明天起每天的最高和最低气温。它通过对比模型当初的预报和最近气象站后来的实测，去掉模型在你所在地点常见的偏差。</p><ul><li><strong>改动哪些</strong>：最高气温、最低气温，以及随之变化的当天平均气温和体感温度。每天的降水、风、云和天气状况不变。</li><li><strong>哪些不校正</strong>：今天（已经用实测数据补全）、逐小时预报和当前天气。</li><li><strong>改多少</strong>：按提前天数计算的平均偏差，最多 5°。如果校正后最低气温高于最高气温，两者会取为相同。</li><li><strong>依据什么</strong>：只用气象站实测的日子。用再分析估算的日子不算。</li><li><strong>在哪里看到</strong>：在<span class=\"ui\">未来几天</span>的列表和图表中、每天的详情卡片里（“未校正时，模型给出……”），以及<span class=\"ui\">未来几天</span>小组件中。</li></ul><ol class=\"steps\"><li>打开<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>，看右上角：<span class=\"ui\">本地校正</span>，带有开关和 ⓘ。</li><li>如果没有开关，ⓘ 会说明原因：实测的日子还不够（大约需要 20 天），或者这里的预报本来就准，不需要校正。</li></ol><p class=\"tip\">它在山谷、海岸和山区尤其有用，因为那里的模型往往总是朝同一个方向偏低或偏高。</p>"
+        },
+        {
+          "id": "lluvia-por-horas-y-del-dia-no-cuadran",
+          "q": "为什么逐小时降水和全天降水不总是对得上？",
+          "a": "<p>因为两者的含义不同：一天的概率不是各小时概率之和，也不是平均值；小的数量会被四舍五入；而未来几分钟的卡片使用的是另一套数据。全天的毫米数和各小时的毫米数来自同一份预报。</p><ul><li><strong>概率</strong>：全天概率取各小时中最高的那个。十个小时都是 30%，全天就是 30%，尽管总体来说下点雨的可能性更大。</li><li><strong>四舍五入</strong>：每小时的数值保留一位小数，在“今天”中不足 0.1 mm 的小时不显示数量。许多几乎看不出的毛毛雨小时，加起来一天可能有 1 mm。</li><li><strong>哪些小时</strong>：在“逐小时”中，每小时的数值是从这一小时到下一小时的降水（14:00 那一格是 14:00 到 15:00）。而今天的总量也包括已经过去的小时，按的是预报，而不是实测。</li><li><strong>未来几分钟</strong>：<span class=\"ui\">未来 2 小时降水</span>使用经雷达校正的 15 分钟时段。它可能说不下雨，而该小时却预报了零点几毫米，或者相反。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">降水</span>格子给出全天的概率和毫米数。</li><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">降水量</span>，查看每小时的毫米数。</li></ol><p class=\"tip\">想知道会不会淋湿，看概率；想知道会下多少，看全天的毫米数。</p>"
+        },
+        {
+          "id": "como-preve-la-app-la-niebla",
+          "q": "App 如何预报雾？",
+          "a": "<p>依据 Open-Meteo 的逐小时预报：如果模型给出的能见度不足 1 km，或者该小时的天气为雾，这一小时就算作有雾。一天的雾小时数就是满足这一条件的小时数。</p><ul><li><strong>雾和轻雾</strong>：能见度不足 1 km 为雾（这是世界气象组织的定义）；1 到 5 km 为轻雾；10 km 或以上为良好。</li><li><strong>浓度</strong>：500 m 到 1 km 为中等；200 到 500 m 为浓雾；200 m 以下为强浓雾。天气为雾但能见度超过 1 km 的小时算作轻度。</li><li><strong>一天的小时数</strong>：只统计所有小时都在预报范围内的日子。到后天为止用逐小时预报；之后用 16 天预报。</li><li>今天的时段（“7:00–11:00”）把连续的有雾小时合在一起，也包括已经过去的小时，按的是预报。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">雾</span>格子给出今天的小时数和时段；如果未来 12 小时有雾，<span class=\"ui\">雾</span>卡片会把每小时画成柱子，雾越浓柱子越高。</li><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>中，在图表选择器里选择<span class=\"ui\">雾的小时数</span>。</li></ol><p class=\"tip\">雾很难预报，因为它取决于一个山谷、一条河或一个晴朗的夜晚。如果这里经常有雾，可以在“预报与实况”中看看它报得有多准。</p>"
+        },
+        {
+          "id": "hasta-cuantos-dias-llega-la-prevision",
+          "q": "预报的每个部分能覆盖多少天？为什么不能更多？",
+          "a": "<p>预报最多覆盖 16 天（含今天）：这是 Open-Meteo 能提供的最大范围。App 的每个部分有自己的时间范围，有些短得多。</p><ul><li><strong>未来几分钟</strong>：<span class=\"ui\">未来 2 小时降水</span>，以 15 分钟为一段。</li><li><strong>未来几小时</strong>：<span class=\"ui\">未来 12 小时提醒</span>。</li><li><strong>逐小时</strong>：<span class=\"ui\">逐小时</span>从昨天 0:00 到后天结束。</li><li><strong>空气质量</strong>：约 5 天；花粉约 4 天，且只限欧洲。</li><li><strong>逐日</strong>：<span class=\"ui\">未来几天</span>，16 天（今天再加 15 天）。最精细的模型只能覆盖一两天；最后几天来自全球模型。</li></ul><p>再往后，逐日预报就没有意义了：小误差会增长得非常大，提前几周时，预报已经不比这个日期的常见天气更准。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>对于更远的日期，进入<span class=\"ui\">出行与活动规划</span>：它会根据过去 30 年的情况，告诉你一年中的这一周通常是什么天气。</li></ol><p class=\"tip\">要知道在你所在地点预报能信到第几天，可以在“可靠性”中看看误差如何随提前天数增长。</p>"
         }
       ]
     },
@@ -993,6 +1271,46 @@
           "id": "que-cuenta-como-fenomeno-importante-ahora",
           "q": "“今天”中什么算作当前的重要天气现象？",
           "a": "<p>在<span class=\"ui\">最高</span>和<span class=\"ui\">最低</span>下方，只有在出现时，才会显示此刻达到其阈值的天气现象，按危险程度从高到低排列。如果没有特别的情况，就不显示任何一行。</p><ul><li>此刻正在生效的官方预警，按级别从高到低；不同区域或机构发布的同一预警只显示一次。</li><li>雷暴（或伴有冰雹的雷暴）、雪、冻雨、雨或毛毛雨，依据当前的天空状况：来自模型，并用气象站、降雨雷达和机场观测加以校正。</li><li>雾：天空状况显示有雾，或能见度不足 1 km；这时会说明能见度是多少。</li><li>风：阵风 50 km/h 或以上（或平均风速 30）；大风，70 起（或平均 40）；狂风，90 起（或平均 60）。</li><li>酷热：35° 或以上。结冰：0° 或以下。这是当前气温，有气象站时用气象站的。</li><li>紫外线指数很高：8 或以上，仅限白天。</li><li>空气质量较差或更差（指数 60 或以上），并注明影响最大的污染物。</li><li>花粉高或很高，并注明起主导作用的类型。每种类型都有自己的阈值：例如，禾本科超过每立方米 30 粒就算高，橄榄超过 200 粒才算高。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中轻点当前天气卡片：它的窗口会解释这些行及其阈值。</li><li>要查看官方预警的详情，请往下滑到<span class=\"ui\">今天</span>中的预警。</li></ol><p class=\"tip\">这些是此刻的现象，而不是未来几小时的：要了解即将发生的天气，请看“今天”中更下方的未来 12 小时提醒。</p>"
+        },
+        {
+          "id": "como-calcula-la-tendencia-del-calentamiento",
+          "q": "App 如何计算我所在地区 1940 年以来是否变暖了（趋势）？",
+          "a": "<p>它取 1940 年以来每年的平均气温，画出最贴合所有这些点的直线（用最小二乘法，即最常用的统计方法），然后看这条直线每 10 年上升或下降多少。</p><ul><li>每年的平均值是该年各天平均气温的平均。只统计有 360 天或以上数据的年份：当年要等到结束才算进去。</li><li>“每十年”是这条直线 10 年里上升的幅度，“总计”是从第一年到最后一年上升的幅度。每十年不到 0.05° 时，会说“几乎没有变化”。</li><li>至少需要 20 年的数据；不足时不显示这句话。</li><li>另外，它还只用最近 30 年（例如 1996 年到 2025 年）再算一条直线，看看变化速度是否改变。这是最可靠的数字：早年的再分析所依据的观测要少得多。</li><li>图表中的<span class=\"ui\">趋势 (11 年平均)</span>线是另一回事：每一年取它本身、前 5 年和后 5 年的平均。它能平滑起伏，但不给出每十年的数字。</li></ul><p>气温来自附近有长序列数据的 NOAA 气象站（如果有）；否则来自 ERA5 再分析，即对该地区天气的重建。计算以 °C 进行，使用 °F 时乘以 1.8。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>，往下滑到<span class=\"ui\">每年的平均气温</span>：关于趋势的那句话就在正下方。</li><li>如果在<span class=\"ui\">全年</span>选择器中选一个月份，直线就会用每年的这个月来画（只用完整的月份）：例如可以看出八月是否比一月升温更快。</li></ol><p class=\"tip\">一个特别冷或特别热的年份，几乎不会让一条 80 多年的直线发生变化：要相信趋势，而不是单独某一年。</p>"
+        },
+        {
+          "id": "como-se-pintan-las-tiras-del-clima",
+          "q": "气候条纹是怎么画的？每一年是什么颜色？",
+          "a": "<p>每一条代表一年，它的颜色取决于该年平均气温偏离同一地点 1991–2020 年平均值的程度：偏冷为蓝色，偏暖为红色，共 16 种色调。</p><ul><li>每年的平均值是该年各天平均气温的平均，只统计有 360 天或以上数据的年份。当年要等到结束才显示；如果某个早年缺少数据，它的条纹就是空的（手指划过时显示<span class=\"ui\">年份不完整：无数据</span>）。</li><li>常年值是 1991 到 2020 年各年平均值的平均。每一年都减去它：+0.8° 表示比常年值暖 0.8°。</li><li>色阶从 −界限到 +界限，平均分成 16 种色调，8 种蓝、8 种红：每种色调占界限的八分之一。界限为 1.2° 时，每种色调是 0.15°。超过界限的年份取最深的色调。</li><li>没有中性色：比常年值高百分之一度的年份显示为很浅的粉色，低百分之一度的显示为很浅的蓝色。</li><li>界限是该地 1991–2020 年各年之间通常波动幅度（标准差）的 2.6 倍，且绝不小于半度。上方那句话会写出来：“最深的颜色表示高于或低于 1.2° 及以上”。</li><li>下方显示最暖的一年、最冷的一年，以及有数据的最近 10 年比最早 10 年暖（或冷）多少；最后这一项只在有 20 年或以上数据时显示。</li></ul><p>至少需要 10 年数据，并且其中要有 1991–2020 年间的年份。这是气候学家 Ed Hawkins 原版条纹的方法，使用相同的 16 种颜色。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">年度报告</span>：条纹在最上方。</li><li>用<span class=\"ui\">全年</span>选择器选择一个月份：这样每一条就是每年的这个月（只用完整的月份），与该月的常年值对比。</li></ol><p class=\"tip\">由于界限是按每个地点调整的，不要在两个地点之间比较颜色：在气候非常稳定的地方，深红可能比另一个地方的浅红度数还少。</p>"
+        },
+        {
+          "id": "como-decide-si-hay-hielo-en-la-carretera",
+          "q": "App 如何判断道路可能结冰？",
+          "a": "<p>它查看第二天上午的逐小时预报：如果气温将降到 1° 或以下，而之前下过雨或雪，或者空气几乎被水汽饱和，路面就可能结冰，App 会给你一条提醒。</p><ul><li>什么时候查看：从 18:00 起，查看明天上午；凌晨到 6:00 为止，查看今天上午。6:00 到 18:00 之间不提醒。</li><li>哪个上午：0:00 到 10:00。它找出其中最冷的小时，该小时必须降到 1° 或以下。之所以用 1° 而不是 0°，是因为这是离地 2 m 处的气温，而路面，尤其是桥上和背阴处，会冷得更厉害。</li><li>可能结冰的原因，按以下顺序：最冷小时之前的 12 小时内预报有雪；这 12 小时内累计降雨达到 0.3 mm 或以上，使地面潮湿；或者，在都没有的情况下，气温降到 0° 或以下，且这些零下的小时里湿度达到 95% 或以上，水汽会在地面上冻结。</li><li>消息会写明日期、最冷的小时、最低气温和原因（例如“2 mm 降雨后将降到 0°”），并附有驾驶建议。每个上午、每个地点只发一条。</li></ul><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span>，打开<span class=\"ui\">道路结冰</span>。</li><li>提醒以通知的形式送达，并保留在铃铛中。</li></ol><p class=\"tip\">这是根据气温做的估算：App 不知道路面的温度，也不知道是否撒了盐。在高处或背阴的路段，即使没有提醒也可能结冰。</p>"
+        },
+        {
+          "id": "como-calcula-el-peligro-al-sol-y-las-horas-de-luz",
+          "q": "App 如何计算日晒危险和白昼时长？",
+          "a": "<p>白昼时长由手机根据太阳的位置计算。每小时的危险来自预报：取紫外线指数和阳光下炎热程度中较差的那个。</p><ul><li><strong>白昼时长：</strong>该地从日出到日落的时间，以太阳中心位于地平线下 0.833° 为准。如果某天太阳不落或不升（在极地附近），就是 24 或 0 小时。</li><li><strong>日照时数：</strong>在<span class=\"ui\">此刻的天空</span>中，<span class=\"ui\">日照时数</span>给出白昼时长，括号里（“无云”）则是预报中扣除云层后能看到太阳的小时数。</li><li><strong>按紫外线：</strong>每小时的紫外线指数，四舍五入，采用世界卫生组织的分级：3 到 5 为<span class=\"ui\">注意</span>；6 和 7 为<span class=\"ui\">高</span>；8 或以上为<span class=\"ui\">很高</span>。</li><li><strong>按炎热：</strong>App 计算 WBGT，这是职业医学和体育运动中使用的一种炎热指数。它综合预报中的气温、湿度、风和阳光强度，衡量身体散热的难度。采用日本环境省的界限：25 起为<span class=\"ui\">注意</span>；28 起为<span class=\"ui\">高</span>；31 起为<span class=\"ui\">很高</span>。</li><li>只统计太阳在地平线以上的白天小时。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>：在<span class=\"ui\">今天的太阳高度</span>图表中，用手指按住一根柱子，会显示它的级别，以及是因为紫外线、炎热还是两者兼有。</li><li>全年的白昼时长在地平线上的太阳按钮里，即<span class=\"ui\">每天的白昼时长</span>。</li><li>要设置提醒，轻点<span class=\"ui\">齿轮</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">日晒危险 (紫外线与高温)</span>，在<span class=\"ui\">提醒起点</span>中选择级别（不修改的话为<span class=\"ui\">高</span>）。每天最多提醒一次，从 7:00 起，告诉你还剩哪些危险时段。</li></ol><p class=\"tip\">WBGT 是近似值：柏油路面、反射阳光的墙或一片阴凉，都会让实际的炎热程度相差很大。</p>"
+        },
+        {
+          "id": "como-calcula-el-planificador-las-probabilidades",
+          "q": "规划工具如何计算某个日期下雨或天气好的概率？",
+          "a": "<p>这不是预报：它统计的是真实发生过的情况。它取你选择的那一周（当天及之后 6 天）在最近 30 个完整年份中的每一年，共约 210 天，看每种情况在其中多少天里出现过。</p><ul><li>每个概率就是出现该情况的天数所占的比例：如果 210 天中有 63 天降雨达到 1 mm 或以上，就是 30%。强降雨（10 mm 或以上）、炎热（最高气温 30° 或以上）、霜冻（最低气温低于 0°）、降雪（1 cm 或以上）和大风（阵风 60 km/h 或以上）也是如此；后四项只有在出现过时才显示。</li><li>好天气：<span class=\"ui\">晴天</span>统计阳光照射至少占白昼时长 75% 的日子，<span class=\"ui\">平均云量</span>则加上晴朗的日子（云量不到 20%）和阴天（80% 或以上）。</li><li>上方那句话把降水概率换算成“每 N 天 1 天”，四舍五入：30% 就是每 3 天 1 天。低于 5% 时会说<span class=\"ui\">几乎从不下雨。</span></li><li>最高和最低气温是这些日子的平均值，纪录是这 30 年的纪录，而不是整个序列的。</li><li>雷暴、冰雹和沙尘霾不在每日数据中：它们来自最近气象站（通常是 25 km 内的机场）的逐小时报告，按整个月份和最近 10 年统计：该月所有日子中，有多少天出现过。</li></ul><p>在非闰年，2 月 29 日移到 28 日。气温和降水来自附近的 NOAA 气象站（如果有）；日照、云、雪和风来自 ERA5 再分析。</p><ol class=\"steps\"><li class=\"only-ios\">轻点右上角的扳手和螺丝刀按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li class=\"only-android\">轻点右上角的扳手按钮（在铃铛和<span class=\"ui\">?</span>之间），打开<span class=\"ui\">实用工具</span>。</li><li>进入<span class=\"ui\">出行与活动规划</span>，轻点<span class=\"ui\">如何估算？轻点查看说明</span>：这里会写明所用的年份和确切日期。</li></ol><p class=\"tip\">只有约 210 天，罕见的事（一场降雪、一次风暴）只取决于极少数几次：把它当作参考，而不是精确的数字。</p>"
+        },
+        {
+          "id": "como-detecta-una-inversion-termica",
+          "q": "App 如何发现逆温？",
+          "a": "<p>它逐小时对比离地 2 m 处的预报气温和更高一层空气的气温，两者都来自 Open-Meteo 的预报。通常高处更冷；如果高处更热，就是逆温。</p><ul><li>上层是 850 hPa 层，即气压降到 850 百帕的高度：海拔约 1500 m。如果在你所在地点它离地面不到 300 m，就改用 700 hPa 层，约 3000 m。海拔超过约 2700 m 时，两层都不够高，就不显示卡片。</li><li>为什么只要高处更热就够了：空气上升时通常每公里降温约 6.5°，所以当该层离地 300 m 或以上时，预期高处应冷 2° 或更多。</li><li>卡片查看当前小时和之后的 12 小时，寻找第一个至少连续 3 小时高处更热、且某一小时温差达到 2° 的时段。</li><li>那句话会写明该层离你所在地面的高度（取整到百位），以及该时段内的最大温差。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">未来 12 小时提醒</span>：如果有逆温，会出现<span class=\"ui\">逆温</span>卡片。</li><li>要让它出现，必须在<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>中打开<span class=\"ui\">“今天”中的逆温</span>。</li></ol><p class=\"tip\">出现逆温时，下层空气不会和上层空气混合，雾和污染会被困住：如果出现这张卡片，也看看空气质量。</p>"
+        },
+        {
+          "id": "como-cuenta-las-rachas-secas-y-de-lluvia",
+          "q": "App 如何统计连续无雨和连续降雨的天数？",
+          "a": "<p>干燥日是降雨不足 1 mm 的日子，雨日是 1 mm 或以上的日子。一段持续期就是连续的同类日子：一旦出现另一类的日子，就中断了。</p><ul><li><strong>在<span class=\"ui\">今天</span>中</strong>显示仍在持续的时段。到昨天为止统计的是真实发生的情况，和<span class=\"ui\">逐日</span>中一样（气象站实测，否则为再分析）；如果实测和预报显示今天仍在延续，今天也算进去（“含今天”），如果今天中断了，就不显示。如果缺少之前日子的数据，会说“至少”。</li><li>连续无雨的句子从 10 天起显示，连续下雨的句子从 4 天起。按同样的规则，还有连续雾日（3 天起）、连续零下的夜晚和连续 30° 或以上的日子（5 天起）。最多显示两条：与各自起点相比最长的两条。</li><li><strong>在<span class=\"ui\">热浪、寒潮与干旱期</span> › <span class=\"ui\">干旱</span>中</strong>，使用 1940 年以来的序列：图表显示每年最长的干旱期（算在它开始的那一年），灰线是 1991–2020 年这些干旱期的平均值。列表只收录 15 天或以上的干旱期，当前干旱期的卡片从 7 天起显示。</li><li>今年最长的干旱期从 1 月 1 日起算（从 12 月延续过来的，只从这一天算起），并与到同一日期为止的常年值对比。</li><li><span class=\"ui\">纪录</span> › <span class=\"ui\">持续期</span>给出整个序列中最长的 5 段无雨期。</li></ul><p>连续降雨只在“今天”中显示：没有 1940 年以来的统计。在长序列中，没有降水数据的一天会中断干旱期。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">今天</span>中关于持续期的那句话：它的窗口说明统计的是什么、从哪天开始，以及是否包含今天。</li></ol>"
+        },
+        {
+          "id": "como-calcula-la-sensacion-termica",
+          "q": "App 如何计算体感温度？什么时候会说感觉更冷或更热？",
+          "a": "<p>体感温度由 Open-Meteo 的预报模型给出，它综合了气温、湿度、风和阳光强度。App 不使用自己的公式：它用气象站的实测加以校正，并用自己的阈值来解释。</p><ul><li>校正：在模型的体感温度上，加上气象站与模型气温的偏差。如果模型没有给出体感温度，穿衣建议和提醒就使用气温。</li><li>什么时候说感觉不同：与气温相差 1.5° 或以上时。如果感觉更冷且风速达到 10 km/h 或以上，就归因于风；否则归因于潮湿而没有阳光的空气。</li><li>如果感觉更热，且气温 20° 或以上、湿度 60% 或以上，就归因于闷热；否则归因于阳光和无风。相差不到 1.5° 时，会说感觉和温度计显示的一样。</li><li>主要用在哪里：推荐穿衣（未来 3 小时中最低的体感温度），以及<span class=\"ui\">最佳出门时间</span>提醒，它偏好体感温度最接近 16° 的小时，并在将达到 30° 或以上时提醒。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，轻点当前天气卡片：顶部会说体感是多少度以及原因。</li><li>再往下，<span class=\"ui\">每项数据的来源</span>给出模型的体感温度，以及气象站把它调整了多少。</li></ol>"
         }
       ]
     },
@@ -1041,6 +1359,309 @@
           "id": "inversion-termica-frio-en-el-valle",
           "q": "为什么有时山谷比山上还冷？",
           "a": "<p>这是逆温：在晴朗无风的夜晚，尤其是冬季，较重的冷空气会沉积在谷底，高处反而更暖。会出现逆温时，App 会提醒你。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>标签页中，往下滑到页面最下方的<span class=\"ui\">未来 12 小时提醒</span>。</li><li>如果会出现逆温，就会显示<span class=\"ui\">逆温</span>卡片（这一部分的最后一张），其中有一句话，例如“22:00 至 11:00 有逆温：约 600 m 高处将比地面暖最多 6°。”</li><li>它的图表每小时一根柱子，表示高处与地面的温差：向上的是有逆温的小时；向下且颜色较淡的是正常的小时。</li><li>轻点它的<span class=\"ui\">ⓘ</span>，查看完整说明：如何计算，以及为什么它有利于雾和污染的形成。</li></ol><p class=\"tip\">只有连续至少 3 小时出现逆温且温差达到 2° 时才会显示这张卡片，海拔约 2,700 m 以上不会显示。如果从来没见过它，请检查<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>中的<span class=\"ui\">“今天”中的逆温</span>是否已打开。</p>"
+        },
+        {
+          "id": "que-es-una-racha-de-viento",
+          "q": "什么是阵风？它和平均风有什么不同？",
+          "a": "<p>平均风是几分钟内平均的风速；阵风是最猛烈的一下，只持续几秒钟。阵风通常比平均风强得多，正是它会吹倒东西、把伞吹翻或者推动汽车。</p><p>两者都在离地 10 米处测量。平均风按蒲福风级来衡量，从 0 级（无风）到 12 级（飓风），依据的是人能感受到的效果：从 39 km/h（6 级）起，打伞就已经很费劲了。阵风，App 这样衡量：</p><ul><li>低于 40 km/h：正常，没有问题。</li><li>40 到 60 km/h：能明显感觉到，伞可能被吹翻。</li><li>60 到 90 km/h：大风；小心松动的物品、树木，开车时也要注意。</li><li>90 km/h 或以上：非常强，可能造成破坏。</li></ul><p>这些界限与 App 其他地方相同：在统计中，阵风达到 60 km/h 或以上的日子算大风日，达到 90 km/h 算风暴日；<span class=\"ui\">强阵风</span>提醒从 60 km/h 起触发。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">风</span>格子给出当前的平均风（大数字），下方是阵风。它们来自最近的气象站（如果有）；如果气象站不提供阵风，就显示今天预报的最强阵风。</li><li>轻点这个格子：顶部会说明它在蒲福风级中是几级、能感受到什么，以及当前的阵风意味着什么。</li></ol><p class=\"tip\">在图表中，每小时的阵风是截至该小时的那一小时内最强的阵风：15:00 那一格是 14:00 到 15:00 的。阵风是最难预报的：一条狭窄的街道、一道山坡或海岸，阵风都可能比预报的强得多。</p>"
+        },
+        {
+          "id": "que-es-la-presion-atmosferica",
+          "q": "气压是什么？它下降或上升意味着什么？",
+          "a": "<p>它是我们头顶上空气的重量。比起它的数值，更能预示未来天气的是它的变化：如果迅速下降，通常是低压正在靠近；如果上升，天气往往会好转或保持稳定。</p><p>App 给出的是订正到海平面的气压，和天气图一样：在山上，实际气压要低得多，但这样才能比较不同海拔的地方。单位是百帕（hPa），平均约为 1013 hPa。</p><ul><li>低于 1000 hPa：很低，是低压的典型数值：天气恶劣，有风有雨。</li><li>1000 到 1010 hPa：偏低；天气不稳定，云较多，可能下雨。</li><li>1010 到 1020 hPa：正常。</li><li>1020 到 1030 hPa：偏高，是高压的典型数值：天气稳定，风小；冬季多雾和霜冻。</li><li>1030 hPa 或以上：很高；天气连续几天都非常稳定。</li></ul><p>对于趋势，App 把最近一小时的气压与 3 小时前对比：如果下降了 1 hPa 或以上，就说在下降（3 hPa 或以上则说迅速下降）；如果上升了 1 hPa 或以上，就说在上升；否则说保持稳定。</p><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，<span class=\"ui\">气压</span>格子给出当前气压（来自最近的气象站，如果有；否则来自模型），下方是它的变化；例如“下降：3 小时内 −2.1 hPa（天气可能变差）”。</li><li>轻点它，查看这个数值和这种趋势通常带来什么天气。</li><li>查看未来几小时，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">气压</span>。</li></ol><p class=\"tip\">3 小时趋势来自预报的逐小时气压，即使当前数值来自气象站。你可以在<span class=\"ui\">设置</span> › <span class=\"ui\">单位</span> › <span class=\"ui\">气压</span>中改用 inHg 或 mmHg 显示气压。</p>"
+        },
+        {
+          "id": "que-es-la-calima",
+          "q": "沙尘霾是什么？App 如何追踪它？",
+          "a": "<p>它是悬浮在空气中的极细尘土，几乎总是由风从撒哈拉沙漠带来。天空看起来发白或发橙，能见度降低，如果下雨，落下的是泥雨。</p><p>它会让空气变差：PM10 颗粒物大幅升高，刺激眼睛和呼吸道，加重哮喘和过敏。App 用三种方式追踪它：</p><ul><li><strong>现在和未来几小时：</strong>CAMS 模型（哥白尼）估算的你所在地区的空气中的沙尘，单位为微克每立方米（µg/m³）。低于 20，没有沙漠尘土；20 到 50，有一些沙尘霾；50 到 200，沙尘霾；200 或以上，强烈的沙尘入侵。</li><li><strong>提醒：</strong>当预报未来 3 天内达到 100 µg/m³ 或以上时，会发出<span class=\"ui\">沙尘霾</span>提醒，说明从何时开始、到何时结束以及最大值。每次过程提醒一次。</li><li><strong>过去的日子：</strong>由最近一个有逐小时报告的气象站（几乎总是 25 km 内的机场）统计，它会记录空气中的沙尘、干霾以及被风扬起的尘土或沙子；火灾的烟不算。再分析没有这项数据：附近没有气象站时，就没有沙尘霾日。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">空气质量</span> › <span class=\"ui\">空气中的其他成分</span>，查看<span class=\"ui\">空气中的沙尘</span>。该部分的 ⓘ 会告诉你现在是否有沙尘霾。</li><li>要接收提醒，请在<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span> › <span class=\"ui\">更多提醒</span>中打开<span class=\"ui\">沙尘霾</span>：它默认是关闭的。</li><li>要查看每月的沙尘霾日，打开<span class=\"ui\">历史</span>，选择<span class=\"ui\">年</span>，往下滑到<span class=\"ui\">晴日、炎热日与沙尘霾日</span>。</li></ol><p class=\"tip\">沙尘本身不计入空气质量等级，但被它大幅推高的 PM10 会计入。如果你所在地区有关于空气中沙尘的官方预警，也会和官方预警一起显示。</p>"
+        },
+        {
+          "id": "que-es-el-cape-riesgo-de-tormenta",
+          "q": "CAPE 是什么？App 如何判断是否有雷暴风险？",
+          "a": "<p>CAPE 是空气自行上升并形成雷暴云的能量，单位为焦耳每千克（J/kg）。但光有它还不够：只有当空气同时不稳定，而且模型预报有一些降水来触发雷暴时，App 才会谈到风险。</p><p>App 根据 Open-Meteo 预报中每小时的数据，给每小时定三个级别之一，每天则取其最糟糕的小时：</p><ul><li><strong>很可能有雷暴</strong>（红色）：预报该小时有雷暴，无论有没有冰雹，也无论 CAPE 是多少。</li><li><strong>可能有雷暴</strong>（橙色）：CAPE 达到 500 J/kg 或以上，<strong>抬升指数</strong>为 −2 或更低（负值表示下层空气比上层暖，会自行上升），并且预报降水至少 0.1 mm 或概率达到 30% 或以上。</li><li><strong>无风险</strong>（灰色）：其余所有情况，即使 CAPE 很高。</li></ul><ol class=\"steps\"><li>在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">雷暴</span>：每根柱子是一小时的 CAPE，颜色表示其风险。虚线标出<span class=\"ui\">不稳定（500 J/kg）</span>，如果达到，还有<span class=\"ui\">非常不稳定（2500 J/kg）</span>。</li><li>在<span class=\"ui\">未来几天</span>中，<span class=\"ui\">雷暴</span>图表给出每天最高的 CAPE，列表中日期旁的橙色或红色闪电也表示同样的意思。</li><li>如果风险出现在未来 12 小时内，<span class=\"ui\">今天</span>中的<span class=\"ui\">未来 12 小时提醒</span>里会出现<span class=\"ui\">雷暴</span>卡片。如果从来看不到它，请检查<span class=\"ui\">设置</span> › <span class=\"ui\">提醒</span>中的<span class=\"ui\">“今天”中的雷暴</span>是否已打开。</li></ol><p class=\"tip\">这是模型的预报，不是实测：雷暴非常局地，可能落在几公里外，也可能根本形成不了。没有使用闪电潜势，因为 Open-Meteo 只为中欧提供这项数据。</p>"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia",
+      "part": "funciona",
+      "title": "气象学",
+      "icon": "drop",
+      "questions": [
+        {
+          "id": "diferencia-entre-tiempo-y-clima",
+          "q": "天气和气候有什么区别？",
+          "a": "<p>天气是某个地方某个时刻的大气状况：今天的气温、湿度、气压、风、云和降水。气候则是这些要素在很多年里（通常是 30 年）的常态：它们的平均值、随季节的变化，以及偏离常态的幅度。</p><ul><li><strong>天气：</strong>明天毕尔巴鄂下雨、14°，这是天气；它可能在几小时内改变。</li><li><strong>气候：</strong>毕尔巴鄂一年中下雨的日子很多、夏天温和，塞维利亚的夏天干燥而酷热，这是气候；它以几十年为尺度变化。</li></ul><p>所以，一个寒冷的冬天并不能否定全球变暖，一个 40° 的日子也不能证明它：气候要看许多年的总和，而不是单独某一天。</p><p class=\"tip\">App 总是把天气与气候相比较：在<span class=\"ui\">今天</span>中，有一句话把今天的平均值与常年值（1991–2020）对比；对于整年，可以在<span class=\"ui\">实用工具</span> › <span class=\"ui\">年份对比</span>中，在第二个选择器里选<span class=\"ui\">常年值 1991–2020</span>。</p>"
+        },
+        {
+          "id": "capas-de-la-atmosfera",
+          "q": "大气分为哪几层？天气发生在哪一层？",
+          "a": "<p>大气按照温度随高度的变化分成几层。我们感受到的几乎所有天气（云、雨、风、雷暴）都发生在最低的一层：<strong>对流层</strong>。</p><ul><li><strong>对流层</strong>：从地面到平均约 12 km 的高度（两极上空约 8 km，赤道上空约 16 到 18 km）。它容纳了大部分空气和几乎全部水汽，而且温度随高度升高而降低。因此空气会混合、上升并形成云。</li><li><strong>平流层</strong>：到约 50 km。臭氧层就在这里，它吸收太阳的紫外线辐射并使空气增温，所以温度随高度升高而上升。上方这层较暖的空气就像一个盖子：最强大的雷暴撞到它，就被压平成砧状。</li><li><strong>中间层</strong>：到约 85 km。这是最冷的一层；流星就在这里燃烧。</li><li><strong>热层</strong>：再往上，空气稀薄到几乎什么都没有。极光在这里形成，国际空间站也在这里运行。</li></ul><p>民航客机在约 10 到 11 km 的高度飞行，接近对流层顶，在大多数云的上方。所以飞行通常很平稳，直到需要下降。</p>"
+        },
+        {
+          "id": "por-que-hay-estaciones-del-ano",
+          "q": "为什么会有四季？",
+          "a": "<p>是因为地轴倾斜了约 23.4°，而不是因为与太阳的距离：事实上，地球在一月初离太阳最近。一年中，每个半球时而倾向太阳，时而背离太阳，这改变了太阳升得多高，以及它在天空中停留多少小时。</p><ul><li><strong>太阳更高：</strong>夏天，阳光照射得更直，能量集中在更小的面积上，穿过的空气也更少。在马德里，正午时太阳在六月升到约 73°，十二月只有约 26°。</li><li><strong>白昼更长：</strong>马德里在六月的夏至约有 15 小时白昼，十二月的冬至则只有 9 小时多一点。加热的时间更长，冷却的夜晚更短。</li><li><strong>滞后：</strong>陆地，尤其是海洋，升温和降温都需要时间。所以最热的时候在七月和八月，而不是六月，最冷的时候在一月。</li><li><strong>南半球正好相反：</strong>这里是夏天的时候，阿根廷或澳大利亚是冬天。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，往下滑到<span class=\"ui\">此刻的天空</span>，轻点地平线上的太阳按钮：<span class=\"ui\">每天的白昼时长</span>和<span class=\"ui\">每天太阳的最大高度</span>两张图表贯穿全年，春分、秋分和夏至、冬至都用红线标出。</p>"
+        },
+        {
+          "id": "efecto-invernadero-natural",
+          "q": "什么是自然温室效应？它对每天的气温有什么作用？",
+          "a": "<p>它是大气中的一层气体“毯子”，让阳光通过，却留住地面散向太空的一部分热量。没有它，地球的平均气温约为零下 18°，而不是约 15°。</p><p>被太阳晒热的地面以看不见的红外线形式散发热量。水汽、CO₂ 和其他气体吸收了其中很大一部分，再向各个方向发射出去，也包括向下。贡献最大的是水汽，而它也是每天变化最大的。</p><ul><li>所以在沙漠里，或者冬季空气非常干燥的高原上，昼夜温差极大：留住热量的水汽很少，夜里热量就散失到太空中。</li><li>在海边，空气潮湿，即使天空晴朗，夜晚也比较温和。</li><li>在高山上，头顶的空气更少，水汽也更少，热量更容易散失，夜晚更冷。</li></ul><p>气候变化是另一回事：它是指我们燃烧煤、石油和天然气所增加的 CO₂ 和甲烷，使这种自然效应增强。</p>"
+        },
+        {
+          "id": "que-es-el-albedo-y-el-frio-de-la-nieve",
+          "q": "反照率是什么？为什么地上有雪时会更冷？",
+          "a": "<p>反照率是一个表面反射而不是吸收的那部分阳光。新雪能反射 80% 到 90%，所以它几乎不被太阳晒热，还会冷却它上方的空气。</p><ul><li>每种表面都有自己的反照率：柏油路面和海洋反射不到 10%；森林约 10–15%；草地和农田约 20–25%；浅色沙地约 30–40%。没有被反射的部分被吸收，使地面变热，地面再加热空气。</li><li>夜里，雪很容易向太空散失热量，而且它是很好的隔热层，不让下面地面储存的热量透上来。所以一个冬天里最低的气温，往往出现在地上有雪、天空晴朗而又无风的时候。</li><li>雪反射得这么多，也会增强你受到的辐射，更容易晒伤：所以在积雪的山上需要戴墨镜、涂防晒霜。</li></ul><p>大尺度上也是如此：如果北极的冰融化，留下的深色海面会吸收更多阳光，升温更多，从而融化更多的冰。</p>"
+        },
+        {
+          "id": "por-que-el-cielo-es-azul-y-el-atardecer-rojo",
+          "q": "为什么天空是蓝色的，而日落是红色的？",
+          "a": "<p>因为空气散射蓝光比红光强得多。空气分子把光向各个方向偏折，波长越短，散射越强：蓝光的散射比红光强好几倍，于是布满了整个天空。</p><p>紫光散射得更强，但太阳发出的紫光较少，我们的眼睛对它也不太敏感，所以我们看到的天空是蓝色的。</p><ul><li><strong>日落时</strong>，阳光要穿过厚得多的大气才能到达你这里。一路上它几乎失去了所有蓝光，被散射到别处，到达的主要是橙光和红光。</li><li><strong>有沙尘霾或烟雾时</strong>，颗粒比分子大，对所有颜色的散射程度相同：白天天空发白，日落则更红、更暗淡。</li><li><strong>云是白色的</strong>也是同样的道理：云滴很大，同时反射所有颜色。云太厚、光几乎透不过去时，看起来就是灰色的。</li><li>在高山上，头顶的空气更少，天空看起来是更深的蓝色。</li></ul>"
+        },
+        {
+          "id": "como-se-mide-la-temperatura-oficial",
+          "q": "官方气温是怎样测量的？为什么街上的温度计显示得更高？",
+          "a": "<p>官方气温是背阴处空气的温度，在离地 1.25 到 2 m 处测量，放在通风、刷成白色的百叶箱或防护罩里，下面是草地或自然地面，远离建筑物和柏油路面。全世界的气象站都这样测量，所以不同地方之间可以比较。</p><ul><li><strong>在背阴处：</strong>在阳光下，温度计本身会被晒热，显示的是它自己的温度，而不是空气的温度。</li><li><strong>通风：</strong>空气必须在里面流通，仪器才不会积聚热量。</li><li><strong>远离地面和墙壁：</strong>阳光下的柏油路面和建筑外墙比空气热得多，会把热量散发出来。</li></ul><p>药店门口或街上的温度计通常在太阳下、贴着墙或在柏油路面上方，夏天可能高出好几度。汽车的温度计也会被柏油路面烤热，停车时尤其如此。另外，一座城市确实可能比它的机场更热，特别是在夜里，因为建筑物和柏油路面会在夜间释放白天储存的热量。</p><p class=\"tip\">你在<span class=\"ui\">今天</span>中看到的当前气温，是最近的官方气象站测得的。轻点当前天气卡片，往下滑到<span class=\"ui\">每项数据的来源</span>：在<span class=\"ui\">温度</span>中可以看到气象站、它在几公里外，以及测量时间。</p>"
+        },
+        {
+          "id": "por-que-la-maxima-llega-por-la-tarde",
+          "q": "为什么最高气温出现在下午，最低气温恰好在日出时？",
+          "a": "<p>因为只要地面从太阳得到的热量多于散失的热量，气温就会上升，而这种情况在正午之后还会持续几个小时。反过来，只要散失的多于得到的，气温就会下降，整个夜晚都是如此，直到太阳再次加热。</p><ul><li>太阳在真太阳时正午最高，但地面会继续积累热量，直到太阳降得足够低。所以最高气温通常在正午之后 2 到 4 小时出现。</li><li>在西班牙，实行夏令时期间，真太阳时正午在下午 2 点左右，所以最高气温通常出现在 4 点到 6 点之间。</li><li>最低气温出现在日出时或稍后，这时地面已经向天空散失了一整夜的热量。</li></ul><p>并不总是这样：如果冷空气随锋面进入，最高气温可能出现在中午，甚至凌晨；一个多云或有风的夜晚，最低气温可能出现在傍晚。</p><p class=\"tip\">在<span class=\"ui\">今天</span>的<span class=\"ui\">逐小时</span>中，用手指划过图表，就能看到今天的最高和最低气温出现在几点。</p>"
+        },
+        {
+          "id": "como-influyen-las-nubes-en-la-temperatura",
+          "q": "云对白天和夜间的气温有什么影响？",
+          "a": "<p>白天，云像一把遮阳伞：挡住阳光，下午更凉爽。夜里，云像一条毯子：把地面散失的一部分热量送回去，夜晚更温和。</p><p>所以阴天的最高和最低气温相差很小，晴天则相差很大。在伊比利亚半岛内陆，冬天一个晴朗的夜晚可能结霜，而有云时则可能比零度高出好几度。</p><ul><li>低而厚的云白天降温最多，夜里保暖也最多。</li><li>高而薄的云，比如一层卷云薄幕，会让大部分阳光透过，几乎不改变气温。</li><li>强霜冻和山谷里的雾几乎总是出现在晴朗的夜晚。</li></ul><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，先后在图表选择器里选择<span class=\"ui\">云量</span>和<span class=\"ui\">气温</span>：阴天时，气温曲线要平坦得多。</p>"
+        },
+        {
+          "id": "por-que-hace-mas-frio-en-la-montana",
+          "q": "山上离太阳更近，为什么反而更冷？",
+          "a": "<p>因为近那么一两公里根本不算什么：太阳在约 1.5 亿公里之外。关键在于，空气不是被太阳直接加热的，而是从地面加热的，而且空气上升时会膨胀、变冷。</p><ul><li><strong>空气从下方加热：</strong>空气让几乎所有阳光通过而自身不变热。阳光加热地面，地面再加热它上方的空气，所以最暖的空气在下面。</li><li><strong>气压越低，温度越低：</strong>越往高处，头顶的空气越少，气压越低。上升的空气会膨胀，膨胀时就会变冷。平均来说，每升高 1 公里，气温下降约 6.5°。</li><li><strong>一个例子：</strong>纳瓦塞拉达山口比马德里高约 1200 m，通常要冷 7 到 8°。</li><li><strong>在太阳下确实能感觉到：</strong>高处的空气更稀薄、更洁净，所以即使空气很冷，阳光也更晒。</li></ul><p class=\"tip\">有时情况正好相反：在晴朗无风的夜晚，冷空气沉到山谷底部，高处反而更暖。这就是逆温，App 会在<span class=\"ui\">今天</span>的<span class=\"ui\">未来 12 小时提醒</span>中用<span class=\"ui\">逆温</span>卡片提醒你。</p>"
+        },
+        {
+          "id": "por-que-hace-mas-frio-en-altura-y-tormentas",
+          "q": "为什么气温随高度降低？这和云和雷暴有什么关系？",
+          "a": "<p>空气主要是从地面加热的，而高处气压更低。空气上升时会膨胀、变冷：平均来说，高度每升高 1 公里，气温下降约 6.5°。</p><ul><li>如果一团潮湿的空气上升，它会冷却到露点，水汽凝结：云就是这样形成的。所以即使山谷里晴朗，山上也会有云。</li><li>水汽凝结时会释放热量，气团冷却得更慢。如果这样它仍比周围的空气暖，就会继续上升，像气球一样：大气是不稳定的。</li><li>当地面很热而高空空气很冷时，这些气团会升得非常高，形成雷暴云，高度可以超过 10 km。这是夏日午后的典型情形。</li><li>如果高处比低处热（逆温），空气就无法上升：不会有雷暴，但雾和污染会积聚。</li></ul><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">雷暴</span>：<span class=\"ui\">雷暴风险（CAPE）</span>图表显示 CAPE，即每小时空气上升并形成雷暴所具有的能量。</p>"
+        },
+        {
+          "id": "como-influyen-el-mar-y-el-suelo-en-la-temperatura",
+          "q": "海洋和土壤湿度如何影响一个地方的气温？",
+          "a": "<p>水升温和降温都比陆地慢得多。所以海洋让海岸的气候变得温和：冬天比内陆暖和，夏天也不那么极端。</p><ul><li>在海边，昼夜之间、夏冬之间的温差都很小：这是海洋性气候。在远离海洋的内陆，温差很大：这是大陆性气候，伊比利亚半岛中部高原的大部分地区就是这样。</li><li>夏天，海风在下午给海岸降温；夜里，温暖的海水使气温降不了多少，夜晚炎热而潮湿。</li><li>潮湿的土壤会把大量阳光用于蒸发水分，升温较少。所以下了几天雨之后，最高气温会温和一些。</li><li>非常干燥的土壤升温要多得多：干旱和热浪会相互加强。</li></ul><p class=\"tip\">要比较一个沿海地点和一个内陆地点，打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">按年份对比地点</span>，放入这两个地点：你会看到它们逐年的平均最高和最低气温。</p>"
+        },
+        {
+          "id": "isla-de-calor-urbana",
+          "q": "什么是城市热岛？",
+          "a": "<p>它是城市比周围乡村多出来的热量。夜里最明显：在大城市，最低气温可能比附近村镇高出好几度，有时超过 5 °C。</p><ul><li>柏油、混凝土和石头白天吸收大量热量，夜里再像暖炉一样慢慢释放出来。</li><li>在高楼之间，地面散出的热量在墙壁之间来回反射，难以散向天空，风也更小。</li><li>植被和湿润的土壤很少：缺少能在蒸发时为空气降温的水。</li><li>汽车、暖气和空调也向街道排放热量。</li></ul><p>所以夏天城市里的热带夜（最低气温 20 °C 或以上）比周边更多，人也睡得更差。公园、树木、水体和浅色屋顶有助于减轻热岛效应。</p><p class=\"tip\">在<span class=\"ui\">实用工具</span> › <span class=\"ui\">年度报告</span>中，查看每年的<span class=\"ui\">热带夜</span>。请注意，在没有气象站的地方，数据来自对整个区域的重建，很难反映城市本身的热量。</p>"
+        },
+        {
+          "id": "humedad-relativa-y-humedad-absoluta",
+          "q": "相对湿度和绝对湿度有什么区别？",
+          "a": "<p>绝对湿度是空气中实际含有的水，单位是每立方米多少克水汽。相对湿度则把这些水与空气在当前温度下所能容纳的最大值相比，用百分比表示。</p><p>这个最大值很大程度上取决于温度：0° 时，每立方米约 5 克水汽空气就饱和了；30° 时约 30 克。所以这两个量可能讲出相反的故事。</p><ul><li>布尔戈斯一个 2° 的雾天早晨，相对湿度为 100%，但每立方米只有约 5 到 6 克水。</li><li>塞维利亚一个 38° 的夏日午后，相对湿度 30%，含水量却是前者的两倍多：每立方米约 14 克。它显得干燥，只是因为这么热的空气还能容纳多得多的水。</li><li>决定是否形成云、雾或露水的是相对湿度：空气达到 100% 之前，水汽不会变成水滴。而绝对湿度说明的是有多少水可以降雨，或者造成闷热。</li></ul><p class=\"tip\">App 给出的是相对湿度：在<span class=\"ui\">今天</span>的<span class=\"ui\">湿度</span>格子里，以及<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>的<span class=\"ui\">湿度</span>图表中。</p>"
+        },
+        {
+          "id": "por-que-la-humedad-sube-de-noche",
+          "q": "为什么即使空气不变，相对湿度也是夜里升高、下午降低？",
+          "a": "<p>因为相对湿度取决于温度。热空气能容纳的水汽比冷空气多得多：空气中的水量不变时，下午升温湿度就降低，夜里降温湿度就升高。</p><p>大致来说，温度每升高 10°，空气能容纳的水汽就翻一倍。所以下午 4 点、30° 时湿度 40% 的空气，到凌晨可能达到 80% 或 90%，而其实一滴水都没有增加。</p><ul><li>如果想知道空气中的水是真的多了还是少了，请看露点，它不随一天中的温度变化而变化。</li><li>所以晾的衣服在下午早些时候干得最快：这时空气离饱和最远。</li><li>家里也是这样：冬天打开暖气时，外面又冷又湿的空气在室内被加热后，会变得非常干燥。</li></ul><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，先后在图表选择器里选择<span class=\"ui\">气温</span>和<span class=\"ui\">湿度</span>：你会看到一个上升时另一个恰好下降。</p>"
+        },
+        {
+          "id": "temperatura-punto-de-rocio-niebla-escarcha",
+          "q": "气温、露点与雾、露、霜之间有什么关系？",
+          "a": "<p>当气温降到露点时，空气达到饱和，多余的水汽就变成小水滴。如果在空气中形成，就是雾；如果在地面、草或汽车上形成，就是露；如果发生在 0° 以下，就是霜。</p><ul><li>气温和露点越接近，越容易起雾。如果下午两者只差 2 到 3°，一个晴朗无风的夜晚就可能起雾。</li><li>露和霜首先出现在地面和车顶上，因为它们比空气冷得快：夜里它们向天空散失热量。</li><li>所以即使离地 2 m 的温度计显示 2 到 3°，挡风玻璃上也可能结霜。</li><li>如果露点很低（空气非常干燥），可能出现强霜冻却没有白霜：这就是“黑霜”，看不见，却会冻伤植物。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>最下方的<span class=\"ui\">未来 12 小时提醒</span>中，预计未来几小时会出现雾或零下气温时，会显示<span class=\"ui\">雾</span>和<span class=\"ui\">零下</span>卡片。</p>"
+        },
+        {
+          "id": "por-que-la-humedad-hace-notar-mas-calor-y-frio",
+          "q": "为什么潮湿时热的感觉更强，冷的感觉也更强？",
+          "a": "<p>天热时，身体靠汗水蒸发来降温。如果空气已经很潮湿，汗水难以蒸发，热量就留在身上：这就是闷热。</p><p>例如，32°、湿度 70% 时，感觉约 40° 或更高。同样的温度，如果空气干燥，比如在伊比利亚半岛内陆，就更容易忍受。</p><p>冷的时候情况不同：潮气会浸透衣服和皮肤，而水的导热能力比干燥空气强得多，所以身体散失的热量更多。因此海边或雾中的湿冷，比同样温度的干冷更刺骨。</p><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">体感</span>：<span class=\"ui\">气温和体感</span>图表会显示什么时候湿度或风让体感有所不同。</p>"
+        },
+        {
+          "id": "evaporacion-y-evapotranspiracion",
+          "q": "蒸发和蒸散是什么？为什么它们对农业很重要？",
+          "a": "<p>蒸发是从土壤、水坑或水库变成水汽的水。蒸散则在此基础上加上植物的蒸腾：植物通过根吸水，再从叶片的气孔把水释放出去。这就是田地“消耗”的水。</p><p>蒸发水需要能量，而能量主要来自太阳。所以蒸散随着辐射、炎热、风（它带走叶面上方的潮湿空气）和干燥空气而增加。</p><ul><li>盛夏时，在西班牙内陆，一块灌溉充足的农田每天可能损失 5 到 6 mm 或更多；冬天则不到 1 mm。</li><li>所以八月的 20 mm 雨几天就消耗掉了，而在十二月，它能让土壤湿润好几周。</li><li>水蒸发时会带走热量：在烈日下，灌溉过的田地或有草坪的公园比干燥的土地或柏油路面凉爽。</li></ul><p>降水减去蒸散就是水分平衡：如果是负值，土壤就会变干，需要灌溉。</p><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>或<span class=\"ui\">未来几天</span>中，在图表选择器里选择<span class=\"ui\">蒸散量</span>或<span class=\"ui\">水分平衡（降水 − 蒸散）</span>。这是参考蒸散量，即灌溉充足的草坪的蒸散量。要看一年中各月的情况，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>。</p>"
+        },
+        {
+          "id": "presion-y-viento",
+          "q": "气压和风有什么关系？",
+          "a": "<p>风产生于气压差：空气倾向于从气压高的地方流向气压低的地方。在短距离内气压差越大，风就越强。</p><ul><li>在等压线图上，线条很密意味着在很小的范围内气压差很大：风大。如果线条相隔很远，风就小。</li><li>由于地球自转，空气不会直线流向低压：在我们所在的北半球，它绕着低压逆时针旋转，绕着高压顺时针旋转。</li><li>在近地面，摩擦使风减速，并让它稍稍偏向低压。所以空气流入低压、上升并形成云，从高压流出、下沉并让天空放晴。</li></ul><p>所以一个强烈的低压会带来风暴，而高压通常带来平静的天气。</p><p class=\"tip\">在<span class=\"ui\">天气地图</span>中，先选择<span class=\"ui\">等压线</span>，再选择<span class=\"ui\">风</span>：等压线越密集的地方，风越大。</p>"
+        },
+        {
+          "id": "por-que-sopla-el-viento",
+          "q": "为什么会刮风？",
+          "a": "<p>因为太阳对各处的加热并不均匀。空气受热的地方会上升，留下较低的气压；空气变冷的地方会下沉，重量更大。空气从气压高的地方流向气压低的地方，以求平衡：这就是风。</p><ul><li><strong>它不走直线：</strong>地球自转使它偏转，所以风最终绕着高压和低压旋转，而不是直接从一个吹向另一个。</li><li><strong>地面使它减速：</strong>建筑物、树木和地形使风减速，并让它变得阵阵的：所以海岸、海上和山顶的风更大。</li><li><strong>海陆风：</strong>白天陆地比海洋热得快，空气在陆地上方上升，海风就吹进来；夜里正好相反。夏天海岸的下午就是靠它变凉爽的。</li><li><strong>地方性风：</strong>地形会引导风，并赋予它名字：埃布罗河谷的 cierzo（西北风），安普尔丹的 tramontana（北风），直布罗陀海峡的 levante（东风）和 poniente（西风），或者罗讷河谷的 mistral（密史脱拉风）。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，轻点<span class=\"ui\">风</span>格子：它会告诉你蒲福风级的级别以及阵风意味着什么。要在地图上查看，选择<span class=\"ui\">风</span>图层；查看未来几小时，在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中选择<span class=\"ui\">风</span>。</p>"
+        },
+        {
+          "id": "efecto-coriolis-y-giro-de-las-borrascas",
+          "q": "什么是科里奥利效应？为什么低压会旋转？",
+          "a": "<p>它是在自转的地球上一切运动物体所受到的偏转：在北半球，空气向其行进方向的右侧偏转；在南半球，向左侧偏转。所以风不会从高压直接吹向低压，而是最终绕着它们旋转。</p><ul><li>想要流入低压的空气向右偏转，最终沿逆时针方向打转。高压中正好相反：沿顺时针方向旋转。</li><li>在南半球，旋转方向相反：那里的低压是顺时针旋转的。</li><li>这种效应在赤道为零，向两极逐渐增强。所以飓风不会紧贴赤道形成：缺少让它旋转起来的那股推力。</li><li>它只在大范围、长时间的运动中才明显，比如几百公里或许多小时。洗手池里的漩涡取决于水池的形状和水原来的流动方式，与半球无关。</li></ul><p>由此得出一条实用的规则：在北半球，如果你背对着风站立，低压就在你的左边、稍稍偏前。</p><p class=\"tip\">在<span class=\"ui\">天气地图</span>中，先打开<span class=\"ui\">等压线</span>，再打开<span class=\"ui\">风</span>：在低压周围，风羽沿逆时针方向旋转。</p>"
+        },
+        {
+          "id": "como-se-mide-el-viento-escala-beaufort",
+          "q": "风是怎样测量的？蒲福风级是什么？",
+          "a": "<p>风用风速计测量，通常是风杯式的，风越大转得越快，再用风向标测风向，安装在 10 米高、远离障碍物的地方。蒲福风级把风转化为能看到和感受到的效果，共 13 级，从 0 级（静风）到 12 级（飓风）。</p><ul><li><strong>平均风和阵风</strong>：平均风是约 10 分钟的平均值；阵风是最猛烈的一下，只持续几秒钟。在有风的日子里，阵风可能比平均风强 50% 或更多。</li><li><strong>风向</strong>：说的是风从哪里来，而不是往哪里去。北风从北方吹来，通常带来冷空气；直布罗陀海峡的 poniente 从西方吹来。</li><li><strong>风级</strong>：它由弗朗西斯·蒲福海军上将在 19 世纪初为船只设计，依据的是风对海面和船帆的影响。后来被改编用于陆地：2 级（6 到 11 km/h）时树叶摇动；4 级（20 到 28）时尘土和纸张被吹起；6 级（39 到 49）时打伞很费劲；8 级（62 到 74）时是大风，树枝会被折断。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，轻点<span class=\"ui\">风</span>格子的 ⓘ：它会给出当前风在蒲福风级中的级别、名称（“微风”“清劲风”“大风”……）以及能感受到什么。</p>"
+        },
+        {
+          "id": "como-influye-el-viento-en-heladas-y-niebla",
+          "q": "风如何影响气温、霜冻和雾？",
+          "a": "<p>风会让空气混合。夜里，它让最冷的空气无法贴在地面上，所以有风的夜晚不那么冷，也更难结霜或起雾。</p><ul><li>最强的霜冻和山谷中的雾出现在晴朗无风的夜晚：较重的冷空气停留在下面。</li><li>一点微风有助于雾扩散；更强的风会把雾抬升或吹散。</li><li>风还会带来别处的空气：冬天的北风使气温下降，夏天的南风可能使气温大幅上升。</li><li>空气沿山坡下沉时会变暖、变干。这就是焚风效应：所以坎塔布里亚沿海有时在刮南风时会出现非常暖和的日子。</li></ul><p>风不会改变温度计某一刻的读数，但会改变体感温度：它会带走身体的热量。</p><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">风</span>。有利于山谷变冷的无风夜晚，会以<span class=\"ui\">逆温</span>卡片的形式出现在<span class=\"ui\">今天</span>中。</p>"
+        },
+        {
+          "id": "radiacion-solar-nubes-e-indice-uv",
+          "q": "太阳辐射、云量和紫外线指数之间有什么关系？",
+          "a": "<p>太阳辐射是到达地面的全部太阳能量；紫外线指数只衡量其中的紫外线部分，也就是会晒伤人的部分。两者主要取决于太阳有多高，其次是云。</p><ul><li>太阳高时，穿过的大气更少：所以两者都在真太阳时正午前后和夏季达到最大，冬季则低得多。</li><li>厚云会大大降低辐射和紫外线，但薄云会让大部分紫外线透过：天空蒙着一层薄云时，你也可能被晒伤。</li><li>有零散的云时，云边反射的阳光可能会在一段时间内让辐射比晴天时还强。</li><li>紫外线还取决于臭氧层、海拔以及地面的反射（雪、水、沙），而这些几乎不改变总辐射。</li></ul><p>辐射加热地面和空气：辐射越强，白天气温上升得越多。</p><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">太阳辐射</span>、<span class=\"ui\">云量</span>和<span class=\"ui\">紫外线指数</span>，逐小时比较它们。</p>"
+        },
+        {
+          "id": "de-que-depende-la-visibilidad",
+          "q": "能见度取决于什么？为什么有些日子能看到极远处的山？",
+          "a": "<p>取决于你和你所看之物之间的空气中飘浮着什么：小水滴、尘土、烟、污染物或者正在落下的东西。空气越干净、越干燥，看得越远。</p><ul><li><strong>小水滴</strong>：有雾时能见度不到 1 km；有轻雾时为 1 到 5 km。此外，湿度很大时，尘土和污染颗粒会吸水膨胀，让空气更加浑浊。</li><li><strong>沙尘霾和烟</strong>：撒哈拉的沙尘或火灾的烟，即使不潮湿，也会让天空发白、景物模糊。</li><li><strong>降水</strong>：雪对能见度的影响比雨大得多；在一场大雪中，能见度可能不到 100 米。</li><li><strong>逆温</strong>：当冷空气被困在下面时，污染物无法扩散，看起来像一顶褐色的帽子罩在城市上空。</li></ul><p>能见度极好的日子通常出现在锋面过境之后，刮着北风：空气洁净、干燥，而且是刚刚到来的。这时从马德里能清清楚楚地看到山脉。</p><p class=\"tip\">在<span class=\"ui\">今天</span>中，<span class=\"ui\">能见度</span>格子告诉你现在能看多远；如果附近有机场，就是它最新报告中的测量值。查看未来几小时，请在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中选择<span class=\"ui\">能见度</span>。</p>"
+        },
+        {
+          "id": "por-que-llueve-y-como-se-forman-las-nubes",
+          "q": "为什么会下雨？云是怎样形成的？",
+          "a": "<p>当潮湿的空气上升并冷却时，就会形成云：冷空气能容纳的水汽更少，多余的水汽变成极小的水滴或冰晶。当这些水滴长得太大、再也飘浮不住时，就下雨了。</p><ul><li><strong>空气为什么上升：</strong>因为太阳加热地面，上方的空气像锅里的水一样上升（夏日午后的云）；因为它撞上山并沿山坡爬升（所以加利西亚或格拉萨莱马山脉的雨这么多）；或者因为锋面或低压推动它上升。</li><li><strong>为什么会冷却：</strong>高处气压更低，空气膨胀，膨胀时就会变冷。</li><li><strong>云：</strong>水汽在极细的尘埃、海盐或烟的颗粒上凝结。云中的水滴非常小，空气就能托住它们。</li><li><strong>雨：</strong>水滴相互碰撞、合并；或者在云的寒冷部分，冰晶靠吸收水滴而长大。在欧洲，几乎所有的雨在高空都是以雪的形式开始，下落时融化的。</li></ul><p class=\"tip\">当前的云可以在地图上的<span class=\"ui\">云</span>图层中看到（来自卫星）。查看未来几小时，在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>的图表选择器中选择<span class=\"ui\">云量</span>或<span class=\"ui\">降水量</span>。</p>"
+        },
+        {
+          "id": "tipos-de-nubes-y-que-anuncian",
+          "q": "云有哪些类型？每种云预示着什么天气？",
+          "a": "<p>云按高度和形状分类：层状云（层云）来自缓慢上升的空气，通常带来阴沉的天气或连续的降雨；积状云（积云）来自强烈上升的空气，最后可能变成阵雨或雷暴。</p><ul><li><strong>高云</strong>（约 6 km 以上，由冰晶构成）：卷云，细如笔触；卷积云，呈细小颗粒状，就是所谓的“鱼鳞天”；卷层云，一层发白的薄幕。如果卷云从西边过来，天空逐渐被遮满，通常是锋面正在靠近，雨可能在一天或更短时间内到来。</li><li><strong>中云</strong>（2 到 6 km）：高积云，呈团块状或滚轴状；高层云，一层灰色的云幕，透过它看太阳就像隔着毛玻璃。夏日清晨出现带小塔状的高积云，通常预示下午有雷暴。</li><li><strong>低云</strong>：层云，低处的一层灰色云，会带来毛毛雨或雾；层积云，带有间隙的灰色云堤，很少下比几滴更多的雨；雨层云，连续降雨天里那层又厚又暗的云。</li><li><strong>垂直发展的云</strong>：积云，如果个头小、底部平，就是晴天的“棉花团”；积雨云，巨大的云塔，可以高达 10 km 以上，顶部呈砧状。它们是唯一会产生闪电和冰雹的云。</li></ul><p class=\"tip\">在“今天”中，轻点当前天气卡片上的地图按钮，选择<span class=\"ui\">云</span>：这是红外卫星图像。云越白，就越高、越冷：卷云和积雨云显得非常白，而层云和雾几乎看不见。</p>"
+        },
+        {
+          "id": "diferencia-llovizna-lluvia-chubasco",
+          "q": "毛毛雨、雨和阵雨有什么区别？",
+          "a": "<p>区别在于雨滴的大小和它们来自哪种云。毛毛雨是来自低云的极小水滴；雨是来自厚层状云的较大水滴；阵雨则是突然开始又突然停止的雨，因为它来自积状云。</p><ul><li><strong>毛毛雨</strong>：直径不到半毫米的水滴，轻得好像飘在空中。它来自层云，即又低又薄的云，累计只有零点几毫米，但因为会持续几个小时，能把人淋得很湿。它是坎塔布里亚沿海和加利西亚的典型天气（当地称为“orbayu”“calabobos”）。</li><li><strong>雨</strong>：较大的水滴，来自雨层云，即遮满整个天空的厚云。它通常是连续的，强度几个小时都差不多，就像锋面带来的雨。</li><li><strong>阵雨</strong>：来自大块积云和积雨云，它们是分散的云。所以它突然开始，可能猛烈几分钟后就停，两场之间还会出太阳。它常见于高空有冷空气的日子和春天的午后。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，正在下的时候，最高和最低气温下方会显示“<span class=\"ui\">正在下毛毛雨</span>”或“<span class=\"ui\">正在下雨</span>”，天空状况的描述也会区分毛毛雨、雨和阵雨。</p>"
+        },
+        {
+          "id": "como-se-mide-la-lluvia-litro-por-metro-cuadrado",
+          "q": "雨量是怎样测量的？为什么 1 毫米就是每平方米 1 升？",
+          "a": "<p>用雨量计测量：一个口径已知的容器，收集落下的雨水。测量的是雨水不流走、不蒸发时能积到的高度，单位是毫米。</p><p>1 平方米上 1 毫米深的水，体积是 1 m × 1 m × 0.001 m，也就是千分之一立方米：正好 1 升。所以“10 mm”和“每平方米 10 升”是一回事。</p><ul><li>自动气象站使用翻斗式雨量计：雨水经漏斗落进一个小斗，装满固定的量（通常是 0.1 或 0.2 mm）后就翻倒，记一次。</li><li>雪要先融化再测量。大致来说，1 cm 新雪约折合 1 mm 水，不过湿雪折合的要多得多，粉雪则少一些。</li><li>雷达不测量落到地面的雨：它根据空中雨滴返回的回波来估算。所以要用雨量计加以校准。</li></ul><p class=\"tip\">要逐小时查看降水，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">降水量</span>。在<span class=\"ui\">今天</span>中，下雨时，<span class=\"ui\">湿度</span>格子的说明会告诉你现在雨有多大，或者过去一小时下了多少。</p>"
+        },
+        {
+          "id": "cuando-nieva-en-vez-de-llover",
+          "q": "什么时候下的是雪而不是雨？",
+          "a": "<p>取决于雪花下落途中所经过的空气的温度。在我们所在的纬度，几乎所有的雨在云中都是以雪的形式产生的；如果它在下落途中穿过相当长一段 0° 以上的空气，就会融化，以雨的形式落地。</p><ul><li><strong>雪线：</strong>雪能落到地面的最低高度。由于雪花融化需要时间，它通常比空气为 0° 的高度低约 300 m。</li><li><strong>湿度也有关系：</strong>如果云下的空气很干燥，一部分雪花会蒸发，而蒸发会让空气降温。所以温度计显示 2 到 3° 时也可能下雪，这也是为什么雨有时刚开始不久就变成了雪。</li><li><strong>雨夹雪：</strong>雪花落地时已经半融化，和雨滴混在一起。</li><li><strong>冻雨：</strong>与通常情况相反，高空有一层暖空气，近地面却是零下的空气。雪在高处融化，雨滴一碰到地面、汽车或电线就冻结。它在西班牙很少见，在中欧和东欧更常见。</li></ul><p>雪能不能积起来是另一回事：需要地面寒冷，而且雪下得够大。“冷得下不了雪”的说法并不对：非常冷时空气含水较少，降雪通常较弱，但仍然可以下雪。</p><p class=\"tip\">要查看每小时预计的降雪量，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>，在图表选择器中选择<span class=\"ui\">降雪</span>。</p>"
+        },
+        {
+          "id": "aguanieve-nieve-granulada-granizo-pedrisco",
+          "q": "雨夹雪、霰、冰雹和大冰雹有什么区别？",
+          "a": "<p>它们都是落下来的冰冻的水，但形成方式不同：雨夹雪和霰是在下落途中发生变化的雪；冰雹和大冰雹则是在雷暴云中长大的冰球。</p><ul><li><strong>雨夹雪</strong>：雪花穿过略高于 0° 的空气时半融化，与雨混在一起。落到地上就是积不起来的湿雪。</li><li><strong>霰</strong>：白色、松软的小颗粒，只有几毫米，用手指一捏就碎，落地会弹起。它是雪花在穿过含有过冷小水滴的云时，表面裹上一层冰晶形成的。它常见于冬春季冷空气中的阵性降水。</li><li><strong>冰雹</strong>：坚硬的冰球，透明或有分层，直径 5 mm 或以上。它在积雨云中形成：云中上下翻腾的气流使冰球不断与小水滴碰撞，水滴一层一层冻结在上面，直到它重得托不住而落下。所以它在春夏季的雷暴中更常见，即使地面很热。</li><li><strong>大冰雹</strong>：指的是大颗粒的冰雹，会损坏农作物、汽车和屋顶。它只在非常强的雷暴中形成，那里的上升气流极快。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，出现时最高和最低气温下方会显示“<span class=\"ui\">雷暴伴有冰雹</span>”。要了解每月通常有几天下冰雹，请前往<span class=\"ui\">历史</span> › <span class=\"ui\">年</span>，查看<span class=\"ui\">雨日、雷暴日与冰雹日</span>图表。</p>"
+        },
+        {
+          "id": "lluvia-orografica-y-sombra-de-lluvia",
+          "q": "什么是地形雨？山后的“雨影”又是什么？",
+          "a": "<p>当风撞上山时，空气不得不上升；上升时它会冷却，水汽凝结成云，在迎风坡降下雨水。到了山的另一侧，下沉的空气已经没有了水分，气候要干燥得多：这就是雨影。</p><ul><li>加的斯的格拉萨莱马山脉是西班牙最多雨的地方之一，因为它是来自大西洋的潮湿气流遇到的第一座山。</li><li>坎塔布里亚山脉的北坡造就了一片绿意盎然、多雨的海岸，而南边的中部高原，在同样的北方风暴中得到的雨要少得多。</li><li>东南部，包括阿尔梅里亚的塔韦纳斯沙漠，处在贝蒂卡山系的背风面，挡住了西风。</li><li>在加那利群岛，面向信风的北坡潮湿、葱绿，南坡则干燥、阳光充足。</li></ul><p>所以相距几公里、分别位于山脉两侧的两个村镇，年降水量可能相差一倍。</p><p class=\"tip\">在<span class=\"ui\">对比</span>标签页中，在山脉两侧各放一个地点，例如桑坦德和布尔戈斯，然后查看<span class=\"ui\">逐日</span>：刮北风的日子，你会看到一边的雨比另一边多得多。</p>"
+        },
+        {
+          "id": "tipos-de-niebla-y-por-que-en-otono-e-invierno",
+          "q": "雾有哪些类型？为什么秋冬季的雾更多？",
+          "a": "<p>雾是贴着地面的云：当近地面的空气冷却，或得到大量水汽，以致水汽变成小水滴时，就会出现。按照使它冷却或变湿的原因，雾分为几种类型。</p><ul><li><strong>辐射雾：</strong>在晴朗无风的夜晚，地面向天空散失热量，冷却上方的空气。这是山谷和内陆平原的雾，比如中部高原或埃布罗河谷，通常在上午太阳晒热地面时消散。</li><li><strong>平流雾</strong>（平流指空气从别处移来）：温暖潮湿的空气经过较冷的地面或海面，从下方被冷却。这是许多海岸的雾，比如加利西亚和坎塔布里亚沿海，有风时、在任何时刻都可能形成。</li><li><strong>地形雾或山坡雾：</strong>风把潮湿的空气推上山坡；空气上升时冷却，形成遮住山顶的雾。</li><li><strong>蒸发雾：</strong>非常冷的空气经过较暖的水面，比如河流或水库，水面冒出的水汽立刻凝结：这就是寒冷的早晨水面上能看到的“烟”。</li></ul><p>秋冬季夜晚很长，地面有很多小时可以冷却；太阳低而弱，更难把雾驱散；雨后地面潮湿；冬季的高压又带来无风的日子。所以在山谷中，辐射雾可能整日整日都不消散。夏天，雾更多出现在某些海岸，那时来自海上的暖空气经过较冷的海水。</p><p class=\"tip\">要知道今天会不会有雾、在几点，请查看<span class=\"ui\">今天</span>中的<span class=\"ui\">雾</span>格子；查看未来几天，请前往<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>，在选择器中选择<span class=\"ui\">雾的小时数</span>。</p>"
+        },
+        {
+          "id": "helada-de-noche-despejada-y-de-ola-de-frio",
+          "q": "晴夜的霜冻和寒潮带来的霜冻有什么不同？",
+          "a": "<p>它们是降到零下的两种方式。辐射霜冻是地面本身在夜间冷却造成的；平流霜冻则是一团本来就很冷的气团从别处移来。</p><ul><li><strong>辐射霜冻：</strong>需要漫长的夜晚、晴朗的天空、干燥的空气和无风。地面向天空散失热量，冷却与它接触的空气层。它非常局地：洼地、谷底和空旷的田野会结霜，而山坡上或市中心几乎降不到零下。它在贴近地面处通常比温度计的高度更强，太阳一出来就消失。</li><li><strong>平流霜冻：</strong>由北极或大陆冷空气的入侵带来，常常伴有风，即使有云也会出现。几乎到处都会结冰，山顶也不例外，而且可能整天都不解冻。大寒潮中的霜冻就是这种。</li></ul><p>最严重的霜冻是两者兼有：一团非常冷的空气到来后，风停了、天晴了，晴朗的夜晚让它变得更冷，尤其是地上有雪时。</p><p class=\"tip\">如果未来 12 小时内气温将降到 0° 或以下，<span class=\"ui\">今天</span>中会出现<span class=\"ui\">零下</span>卡片，列出时段和最低气温。要在当天下午就收到提醒，请在<span class=\"ui\">设置</span> › <span class=\"ui\">事件</span>中打开<span class=\"ui\">今夜有霜冻</span>。</p>"
+        },
+        {
+          "id": "arcoiris-y-halos",
+          "q": "彩虹和晕是怎样形成的？它们预示着什么吗？",
+          "a": "<p>两者都是被偏折的阳光：彩虹是雨滴造成的；晕是高云中的冰晶造成的。两者都能提供关于天气的线索。</p><ul><li><strong>彩虹</strong>：光进入每一滴雨滴，在其后壁反射，再分解成各种颜色射出，因为每种颜色偏折的程度略有不同。你要背对太阳、面向雨幕才能看到它，它总是在你头部影子周围约 42° 处，红色在外侧。如果外面还有一道较暗的副虹，它的颜色顺序是反过来的。由于太阳必须很低，彩虹出现在早晨或傍晚。</li><li>由于在欧洲天气通常自西向东移动，傍晚出现在东边的彩虹说明雨已经远去；早晨出现在西边的彩虹说明雨正向你走来。</li><li><strong>晕</strong>：围绕太阳或月亮的一个发白的光环，有时内缘带点红色。它由卷层云中的冰晶形成，这些冰晶把光偏折约 22°。</li><li>这些卷层云通常走在锋面的前面，所以晕常常预示一两天内会下雨。但并不总是这样：有时那层云幕会自行消散。</li></ul>"
+        },
+        {
+          "id": "masas-de-aire-que-llegan-a-espana",
+          "q": "什么是气团？有哪些气团会到达西班牙？",
+          "a": "<p>气团是一大片空气，范围达数百甚至数千公里，在某片海洋或大陆上空停留多日，获得了那里的温度和湿度。当风把它带到这里时，也带来了它的天气。</p><ul><li><strong>极地海洋气团</strong>，来自北大西洋：凉爽而潮湿。带来阵雨、多变的天空和北部山区的降雪。</li><li><strong>热带海洋气团</strong>，来自亚速尔群岛一带：温和而潮湿。冬天带来温和的日子、低云，以及加利西亚和坎塔布里亚沿海的小雨。</li><li><strong>北极气团</strong>，来自北冰洋：非常寒冷。当它从北方直接南下时，会带来雪线最低的降雪和寒潮。</li><li><strong>极地大陆气团</strong>，来自俄罗斯和东欧：冬季寒冷而干燥。带来晴朗的天空、强霜冻和刺骨的东风。</li><li><strong>热带大陆气团</strong>，来自撒哈拉：非常炎热而干燥。带来热浪，还常常带来沙尘霾（空气中的沙尘）。</li></ul><p>所以空气从哪个方向来非常重要：同样是一月的某一天，西南气流时可能是 18°，东北气流时可能只有 3°。</p><p class=\"tip\">在<span class=\"ui\">天气地图</span>中，<span class=\"ui\">气温</span>图层能把气团显示为大片的色块，<span class=\"ui\">风</span>图层则显示它们从哪里来。</p>"
+        },
+        {
+          "id": "que-es-un-anticiclon-y-una-borrasca",
+          "q": "什么是高压（反气旋）？什么是低压（气旋）？",
+          "a": "<p>它们分别是气压高的区域（高压）和气压低的区域（低压）。决定一切的是空气的运动方向：在高压中空气从高处下沉，在低压中空气上升，云、风和雨都取决于此。</p><ul><li><strong>高压：</strong>气压高，约 1020 hPa 以上。空气下沉、受到压缩、变暖、变干，所以云会消散：天气稳定，天空晴朗，风小。夏天炎热；冬天白天阳光明媚，但夜里寒冷，山谷里有霜冻和雾，污染物停留在近地面。在北半球，空气绕着它顺时针旋转。亚速尔高压通常给伊比利亚半岛带来干燥的夏天。</li><li><strong>低压：</strong>气压低，约 1005 hPa 以下。空气流向中心并上升、冷却、形成云：天空阴沉，有雨有风，低压越深风越大。它的旋转方向与高压相反。来自大西洋的低压主要在秋冬季到来，最强的会被命名，例如 2021 年的 Filomena。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，轻点<span class=\"ui\">气压</span>格子：它会告诉你这是高压还是低压的气压，下方还显示 3 小时内变化了多少。在地图上，<span class=\"ui\">等压线</span>图层显示高压和低压的位置。</p>"
+        },
+        {
+          "id": "que-es-un-frente-frio-y-un-frente-calido",
+          "q": "什么是冷锋和暖锋？",
+          "a": "<p>锋面是温度和湿度不同的两个气团之间的边界。由于冷空气更重，暖空气总是最终位于上方，上升时形成云和雨。锋面通常与低压相伴。</p><ul><li><strong>暖锋：</strong>温暖潮湿的空气到来，沿着一个非常平缓的斜坡缓慢爬升到冷空气上方。先看到又高又薄的云，然后天空完全被遮住，下起持续几个小时的连续小雨。之后气温和湿度上升。</li><li><strong>冷锋：</strong>冷空气从暖空气下方楔入，把它猛地抬起。在短时间内带来发展旺盛的云、强阵雨，有时还有雷暴和阵风。锋后气温下降，空气更干燥、更洁净，风向改变（在伊比利亚半岛，常常转为西北风）。</li><li><strong>气压：</strong>锋面靠近时下降，冷锋过后再次上升。</li></ul><p class=\"tip\">App 不画锋面，但可以在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中把它们认出来：在图表选择器中选择<span class=\"ui\">气压</span>、<span class=\"ui\">风</span>和<span class=\"ui\">气温</span>，找出气压停止下降、开始上升，风向改变，气温下降的那个小时。</p>"
+        },
+        {
+          "id": "circulacion-general-alisios-y-vientos-del-oeste",
+          "q": "全球的空气是怎样流动的？为什么会有信风和西风？",
+          "a": "<p>太阳对赤道的加热比两极多得多，大气不停地流动来重新分配这些热量。由于地球自转，这种分配不是一个单一的大环流，而是几条环绕地球的风带。</p><ul><li>在赤道，又热又湿的空气上升，形成巨大的雷暴云，几乎每天都下雨。在高空，它向北和向南流去。</li><li>在纬度 30° 附近，这些空气下沉。下沉时受到压缩，变暖、变干：所以那里有大型高压，如亚速尔高压，也有大沙漠，如撒哈拉。</li><li>从这条纬度带出发，经由低层流回赤道的空气形成<strong>信风</strong>，在北半球是稳定的东北风。正是它们把大帆船送到美洲，也正是它们几乎常年吹拂着加那利群岛。</li><li>在 30° 到 60° 之间，盛行<strong>西风</strong>，大西洋的低压就沿着这条风带移向欧洲。</li><li>在两极附近，非常冷的空气下沉，形成向外吹的东风。</li></ul><p>伊比利亚半岛正好位于边界上：夏天，亚速尔高压盘踞在它上空，天气晴好干燥；冬天，这条边界南移，西边来的低压就进来了。这种交替解释了我们夏季干燥、雨水集中在寒冷季节的气候。</p>"
+        },
+        {
+          "id": "que-es-la-corriente-en-chorro",
+          "q": "急流是什么？为什么它会影响欧洲的天气？",
+          "a": "<p>它是一条风力极强的风带，位于约 9 到 12 km 的高空，自西向东环绕地球。它产生于极地冷空气与热带暖空气的交汇处：两者温差越大，它就越强，风速常常超过 200 km/h。</p><ul><li><strong>引导低压：</strong>大西洋的低压沿着急流生成和移动。急流经过哪里，低压就经过哪里。</li><li><strong>如果它又直又强：</strong>低压一个接一个地抵达欧洲，带来风雨，尤其是在不列颠群岛和伊比利亚半岛北部。如果它的纬度偏南，低压也会到达西班牙其他地区。</li><li><strong>如果它弯曲得很厉害：</strong>会形成巨大的弯曲，停滞几天甚至几周。下方是阻塞高压，夏天带来热浪，冬天带来雾和霜冻，而在另一侧，极地空气南下。有时一块冷空气从急流中分离出来，孤立存在：这就是 DANA（高空孤立低压，即切断低压），在秋季地中海仍然温暖时，它可能给西班牙东部带来暴雨。</li></ul><p>飞机也能感受到它：从美洲飞往欧洲的航班顺着急流飞，通常比返程用时更短。</p><p class=\"tip\">急流在 App 的地图上看不到，因为它太高了，但它引导的低压和高压可以看到：从<span class=\"ui\">今天</span>打开地图，选择<span class=\"ui\">等压线</span>图层。</p>"
+        },
+        {
+          "id": "que-es-una-dana-o-gota-fria",
+          "q": "什么是 DANA（“冷滴”）？",
+          "a": "<p>DANA（高空孤立低压，即切断低压）是位于几公里高空的一团非常冷的空气，它已经脱离了西风带，孤立存在，移动缓慢，路径难以预测。“冷滴”（gota fría）是它在西班牙的俗称。</p><ul><li><strong>为什么危险：</strong>上面是非常冷的空气，下面是温暖潮湿的空气，大气变得不稳定：下层空气像水中的软木塞一样猛烈上升，形成能在几小时内降下大量雨水的雷暴。</li><li><strong>何时何地：</strong>主要在夏末和秋季的地中海地区，那时海水仍然很热，提供大量水汽。2024 年 10 月瓦伦西亚的洪灾就是一次 DANA 造成的。</li><li><strong>为什么不总能看到：</strong>它在高空；低层的气压可能几乎正常，所以在地面等压线图上有时看不到任何低压。</li></ul><p class=\"tip\">App 不显示高空的空气，但当 DANA 带来强降雨时，你会在<span class=\"ui\">今天</span>的<span class=\"ui\">官方预警</span>中看到，也可以在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>的图表选择器中选择<span class=\"ui\">雷暴</span>和<span class=\"ui\">降水量</span>来查看。</p>"
+        },
+        {
+          "id": "que-es-una-ciclogenesis-explosiva",
+          "q": "什么是爆发性气旋？",
+          "a": "<p>它是一个形成并加深得非常快的低压：中心气压在 24 小时内下降 24 hPa 或以上（确切数字取决于纬度）。所以它也被称为“气象炸弹”。</p><ul><li>它通常在秋冬季的大西洋上生成，那里北方非常冷的空气与南方温暖潮湿的空气相遇，恰好位于一支非常强的急流下方，急流把空气向上“抽吸”。</li><li>大量水汽凝结时释放热量，使空气上升得更猛，低压进一步加深：它会自我增强。</li><li>由于气压在很小的范围内变化极大，它会带来非常强的风、海上巨浪滔天的风暴和强降雨，尤其是在加利西亚、坎塔布里亚沿海和法国西部。</li></ul><p>一个著名的例子是 2009 年 1 月的 Klaus 风暴，它在西班牙北部和法国西南部带来了飓风级的阵风。如今，模型通常能提前几天预见到它们。</p><p class=\"tip\">在<span class=\"ui\">今天</span>中，<span class=\"ui\">气压</span>格子会告诉你过去 3 小时内气压变化了多少：如果迅速下降，通常是低压正在靠近。在<span class=\"ui\">天气地图</span>中打开<span class=\"ui\">等压线</span>，它看起来是许多挤在一起的圆圈。</p>"
+        },
+        {
+          "id": "como-se-forma-una-tormenta-y-el-granizo",
+          "q": "雷暴是怎样形成的？为什么夏天会下冰雹？",
+          "a": "<p>雷暴是一朵巨大的云，即积雨云，当低层温暖潮湿的空气因为高空冷得多而强烈上升时，它就会长大。在高空，即使是夏天，也是零下好几十度：冰雹就是在那里形成的。</p><ul><li><strong>需要的条件：</strong>近地面又热又湿，高空有冷空气，还要有东西把空气向上推：午后的太阳、一座山或一个锋面。所以夏天的雷暴通常在下午、在山脉上空形成。</li><li><strong>如何长大：</strong>上升的空气冷却形成云；水汽凝结时释放热量，把空气推得更高。云可以高过 10 km，并在顶部展平成砧状。</li><li><strong>闪电和雷声：</strong>小冰粒之间的碰撞使电荷分离，闪电把它们释放出来。雷声是被闪电瞬间加热的空气发出的。数一数闪电和雷声之间隔了多少秒，再除以 3：就是它离你多少公里。</li><li><strong>冰雹：</strong>上升气流把小冰球托在高处，它们与过冷的水滴碰撞，一层一层地长大。当它们重得托不住时就落下，如果个头大，就来不及融化。夏天地面更热，上升气流更强，冰雹也就更大。</li></ul><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中，在图表选择器里选择<span class=\"ui\">雷暴</span>。如果未来 12 小时内有风险，<span class=\"ui\">今天</span>中的<span class=\"ui\">未来 12 小时提醒</span>里会出现<span class=\"ui\">雷暴</span>卡片，如果有冰雹也会提醒。</p>"
+        },
+        {
+          "id": "tornados-y-mangas-marinas-en-espana",
+          "q": "什么是龙卷风和水龙卷？西班牙有吗？",
+          "a": "<p>龙卷风是一根快速旋转的空气柱，从雷暴云向下延伸，直到接触地面。水龙卷也一样，只不过是在水面上。是的，西班牙每年都有，不过几乎都很小，持续时间也很短。</p><ul><li>它们形成于雷暴中有大量空气上升、同时风向和风速随高度变化的时候：这种变化让空气旋转起来，而上升气流把它拉长、加速，就像花样滑冰运动员收拢双臂一样。</li><li>它们按造成的破坏分级，采用增强藤田级数（EF0 到 EF5）。在西班牙，大多数是 EF0 或 EF1：会刮断树枝、掀掉瓦片，但也有过摧毁厂房和屋顶的情况。</li><li>它们在秋季的地中海沿岸和巴利阿里群岛更常见，冬季则随着低压过境，在加的斯湾更常见。</li><li>水龙卷在夏末和秋季的地中海上很常见，那时海水仍然温暖。许多水龙卷一上岸就消散了。</li></ul><p>大型龙卷风，比如美国的那些，需要非常温暖潮湿的空气与非常干冷的空气混合，这种条件在这里很少出现。</p><p class=\"tip\">App 无法探测龙卷风，但如果你所在地区有强雷暴的官方预警，它会显示在<span class=\"ui\">今天</span>中。</p>"
+        },
+        {
+          "id": "huracanes-y-medicanes-en-espana",
+          "q": "什么是飓风和“地中海飓风”？为什么它们几乎从不到达西班牙？",
+          "a": "<p>飓风是一种热带气旋：它靠非常温暖的海洋（约 26 °C 或以上）的热量和水汽维持，而不像我们这里的低压那样依靠冷暖空气的交汇。它中心有一个平静的眼，周围的风速超过 118 km/h。</p><ul><li>它们几乎从不到达西班牙，因为伊比利亚半岛外的大西洋太冷，无法维持它们。北上欧洲的飓风通常在途中失去热带特征，抵达时已变成普通的低压，尽管有时非常强，比如 2018 年袭击葡萄牙的 Leslie。</li><li>位置更南的加那利群岛离它们的活动区更近，但周围的海水通常也低于那个温度。</li><li><strong>地中海飓风</strong>（medicane，来自“Mediterranean hurricane”）是看起来像小型飓风的地中海低压：有眼，云呈螺旋状。它们主要在秋季形成，那时海水仍然温暖，高空又有冷空气到来。它们比飓风小、比飓风弱，但可能带来灾难性的降雨，比如 2023 年袭击利比亚的 Daniel。</li></ul><p>随着海水越来越暖，人们正在研究这些风暴将来是否会变得更强。</p><p class=\"tip\">在<span class=\"ui\">天气地图</span>中，<span class=\"ui\">云</span>图层是卫星图像：地中海飓风可以从围绕一个中心的螺旋状云带认出来。</p>"
+        },
+        {
+          "id": "brisas-de-mar-y-de-montana",
+          "q": "什么是海陆风和山谷风？",
+          "a": "<p>它们是太阳本身造成的风，源于相邻两地受热的差异。它们出现在平静晴朗的日子里，即没有低压主导风的时候，并且昼夜之间会改变方向。</p><ul><li><strong>海风：</strong>白天，陆地升温比海洋快得多。陆地上方的空气上升，空出来的位置由海上更凉爽、更潮湿的空气填补。它从上午开始，下午最强，夏天让海岸凉爽下来：在加泰罗尼亚叫 marinada，在马略卡岛叫 embat。</li><li><strong>陆风：</strong>夜里正好相反：陆地比海洋先冷却，一股较弱的风从陆地吹向海洋。</li><li><strong>谷风：</strong>白天，向阳的山坡加热空气，空气沿山谷向上爬升。所以夏天的雷暴云会在下午于山上长大。</li><li><strong>山风：</strong>夜里，在山坡上冷却的空气更重，沿坡下沉到谷底，冷空气在那里聚积。</li></ul><p>所以在海边，夏天的下午通常比往内陆几公里处凉快，但更潮湿。</p>"
+        },
+        {
+          "id": "que-es-el-efecto-foehn",
+          "q": "什么是焚风效应，即从山上吹下的干热风？",
+          "a": "<p>它是风越过山脉时发生的现象：风到达另一侧山坡时，比出发时更暖、更干。这个名字来自阿尔卑斯山，那里把这种风叫作 Föhn。</p><ul><li><strong>上升时：</strong>潮湿的空气沿迎风坡（面向风的一侧）上升时冷却。它的水汽凝结成云，在这一侧降下雨或雪。水滴形成时会释放热量，所以下雨期间它每升高 100 m 只冷却约 0.5°。</li><li><strong>下降时：</strong>这些已经失去大部分水分的空气，沿背风坡（被遮挡的一侧）下沉时，每下降 100 m 升温约 1°，速度是上升时降温的两倍。到达山下时，它更温暖，湿度也很低。</li></ul><p>在西班牙，坎塔布里亚沿海最能体现这一点：刮南风时，已经把云留在中部高原的空气下沉到毕尔巴鄂或桑坦德，可能在秋季或冬季带来非常炎热的日子，空气干燥得会增加火灾风险。马拉加的 terral（从山上吹向海岸的陆风）也有一些这样的效应。</p><p class=\"tip\">它刮起来时，湿度骤降，气温上升，而且不是阳光造成的。你可以在<span class=\"ui\">今天</span>的<span class=\"ui\">湿度</span>格子里看到，也可以在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>的图表选择器中选择<span class=\"ui\">湿度</span>和<span class=\"ui\">气温</span>逐小时查看。</p>"
+        },
+        {
+          "id": "vientos-regionales-cierzo-tramontana-levante-poniente",
+          "q": "cierzo、tramontana、levante、poniente 和其他有专名的风是什么？",
+          "a": "<p>它们是在某个特定地区经常刮的风，因为山脉和山谷把空气引向同一个方向。它们有专门的名字，因为它们塑造了当地的气候。</p><ul><li><strong>Cierzo</strong>：埃布罗河谷的西北风。当坎塔布里亚海一侧是高压、地中海一侧是低压时就会刮起，夹在比利牛斯山脉和伊比利亚山系之间的狭窄河谷使它加速。它又干又冷，在萨拉戈萨可能超过 80 km/h。</li><li><strong>Tramontana</strong>：安普尔丹和梅诺卡岛的北风，从比利牛斯山上吹下来。寒冷、干燥，阵风很强；过后天空格外澄澈。它是罗讷河谷 mistral（密史脱拉风）的“近亲”。</li><li><strong>Levante</strong>：东风。在直布罗陀海峡，它在两块大陆之间加速，可能持续好几天；在地中海沿岸，它带来湿气，秋季还会带来降雨。</li><li><strong>Poniente</strong>：西风。在直布罗陀海峡，它较凉爽、潮湿；到了瓦伦西亚和穆尔西亚，它已经穿过半岛、从山上下来，又干又热。</li><li><strong>Terral</strong>：在马拉加，夏天从内陆吹向大海的风，干燥而灼热。</li><li><strong>Galerna</strong>：在坎塔布里亚沿海，夏天突然转为西北风，来势迅猛，气温骤降好几度，海面变得危险。</li></ul><p class=\"tip\">在<span class=\"ui\">天气地图</span>中，<span class=\"ui\">风</span>图层显示风从哪里吹来（每个风羽的杆指向风的来向），以及风如何在山间被引导。</p>"
+        },
+        {
+          "id": "por-que-se-produce-una-ola-de-calor",
+          "q": "热浪是怎样产生的？",
+          "a": "<p>几乎总是几种因素叠加：来自北非的非常炎热的空气，加上一大片停滞好几天的高压。这个下沉空气的“热穹顶”使天气变热、变晴，夏天的太阳完成剩下的工作。</p><ul><li><strong>高压脊</strong>：在高空，来自南方的热空气向北推进，在天气图上形成一条“舌头”。在它下方，空气缓慢下沉。</li><li><strong>下沉增温</strong>：下沉的空气受到压缩而变热（干空气每下降 100 m 升温近 1 °C）。它还阻止云的形成，所以太阳整天都在加热地面。</li><li><strong>非洲空气</strong>：如果刮南风，就会带来一团已经非常炎热的撒哈拉气团，有时还伴有沙尘霾。</li><li><strong>干燥的土壤</strong>：没有水可蒸发，太阳的全部能量都用来加热地面和空气。所以在干燥的春天之后，热浪会更严重。</li><li><strong>阻塞</strong>：如果形势停滞，热量就会日复一日地累积，夜里也凉不下来。</li></ul><p>当来自大西洋的较凉爽空气进入时，热浪就结束了，往往伴随着雷暴，或者一股把热量扫走的西风或北风。</p><p class=\"tip\">要查看你所在地点 1940 年以来出现过的热浪，请打开<span class=\"ui\">实用工具</span> › <span class=\"ui\">热浪、寒潮与干旱期</span>。</p>"
+        },
+        {
+          "id": "lluvia-y-viento-en-el-aire-y-el-polen",
+          "q": "降雨和风如何影响空气质量和花粉？",
+          "a": "<p>雨能净化空气：它把颗粒物和花粉冲到地面。风能让空气更新、驱散污染，但也会扬起并散播花粉。</p><ul><li>下了一天雨之后，空气通常更干净，花粉也更少。</li><li>干燥、晴朗、有风的日子对过敏最不利：植物释放更多花粉，风又把它们带到远处。</li><li>雷暴开始时，湿气可能把花粉粒打碎成更小的碎片，在一段时间内加重症状。</li><li>在高压控制、无风又无雨时，污染会积聚，尤其是在冬季城市出现逆温时。</li><li>臭氧则不同：它在阳光强烈、天气炎热时生成，所以在夏天的下午升高。</li><li>南风可能带来撒哈拉的沙尘：即使没有本地污染，沙尘霾也会让空气变差。</li></ul><p class=\"tip\">在<span class=\"ui\">今天</span>中，<span class=\"ui\">空气质量</span>部分显示当前的污染和花粉。查看未来几小时，请在<span class=\"ui\">预报</span> › <span class=\"ui\">逐小时</span>中选择<span class=\"ui\">空气质量</span>或<span class=\"ui\">花粉</span>。</p>"
+        },
+        {
+          "id": "el-nino-y-la-nina-en-espana",
+          "q": "厄尔尼诺和拉尼娜是什么？它们会影响西班牙的天气吗？",
+          "a": "<p>它们是热带太平洋一种振荡的两个方面：厄尔尼诺时，太平洋中部和东部的表层海水比常年偏暖；拉尼娜时则偏冷。它们每 2 到 7 年出现一次，每次通常持续一年左右。</p><ul><li><strong>影响最明显的地方：</strong>太平洋周边。厄尔尼诺给秘鲁和厄瓜多尔沿海带来强降雨，给印度尼西亚和澳大利亚带来干旱；拉尼娜大致相反。</li><li><strong>对全球：</strong>厄尔尼诺会把海洋的一部分热量释放到大气中，所以强厄尔尼诺的年份通常是全球最热的年份之一，拉尼娜的年份则稍凉一些。</li><li><strong>对西班牙和欧洲：</strong>它的影响很弱，也不可靠；同一次厄尔尼诺可能碰上干燥的冬天，也可能碰上多雨的冬天。在这里起主导作用的是北大西洋涛动，即亚速尔高压与冰岛低压之间的平衡：两者气压差大时，低压从北边经过，伊比利亚半岛的冬天通常干燥；气压差小时，进来的低压更多，雨也更多。</li></ul><p>所以，当你读到厄尔尼诺要来了的消息时，不要据此推断你所在城市的冬天会怎样。</p>"
+        },
+        {
+          "id": "como-afecta-el-cambio-climatico",
+          "q": "气候变化如何影响气温、降水和极端天气？",
+          "a": "<p>我们燃烧煤、石油和天然气排放的气体，让大气留住了更多热量。地球已经比工业化之前暖了 1 °C 多一点，而欧洲变暖的速度比全球平均更快。</p><ul><li><strong>气温</strong>：平均值在上升，但上升最明显的是极端值。热浪更频繁、更持久、更强烈，热带夜更多，夏天开始得更早、结束得更晚。</li><li><strong>降水</strong>：气温每升高 1 度，空气能多容纳约 7% 的水汽。所以下大雨时，雨可能更大。与此同时，在西班牙的大部分地区，降水趋于持平或减少，而且更不规律，干旱也更严重，因为天气更热时土壤中蒸发的水更多。</li><li><strong>海洋</strong>：更温暖的地中海为 DANA 和秋季雷暴提供更多能量和水汽。</li><li><strong>寒冷和降雪</strong>：寒潮和降雪仍然会有，但比以前少，山上的积雪也保持得更短。</li></ul><p>某一天的冷或热什么也证明不了：气候变化要从几十年的长序列中才能看出。</p><p class=\"tip\">在<span class=\"ui\">实用工具</span> › <span class=\"ui\">年度报告</span>中，<span class=\"ui\">气候条纹</span>和<span class=\"ui\">每年的平均气温</span>显示你所在地点 1940 年以来的变化，并附有每十年的趋势。<span class=\"ui\">热带夜</span>和<span class=\"ui\">每年的炎热天数 (最高气温 ≥ 30°)</span>则显示极端情况。</p>"
+        },
+        {
+          "id": "como-se-observa-la-atmosfera",
+          "q": "大气是怎样观测的：气象站、无线电探空仪、卫星和雷达？",
+          "a": "<p>靠分布在世界各地的成千上万台仪器同时测量，从地面一直到太空。没有这些测量，就无法知道大气现在的状态，而不知道这一点，就不可能做预报。</p><ul><li><strong>气象站</strong>：在地面测量气温、湿度、气压、风和降水，许多站每 10 分钟测一次。机场的气象站还提供能见度和云的信息。</li><li><strong>无线电探空仪</strong>：带有小型仪器的气球，每天在全世界同一时间释放两次。它们上升到约 30 km，测量每个高度的气温、湿度和风，直到气球破裂。</li><li><strong>卫星</strong>：地球静止卫星位于约 36000 km 高处，始终注视着同一片区域，每隔几分钟拍摄一次，比如位于欧洲和非洲上空的 Meteosat；极轨卫星低得多，以更多细节扫过整个地球。它们测量云、温度、水汽，甚至海面上的风。</li><li><strong>雷达</strong>：发射在雨滴、雪花或冰雹上反射回来的脉冲；根据回波，可以知道约 200 km 半径内哪里在下雨、下得多大。</li><li>此外，还有民航飞机、海上的船只和浮标，以及闪电探测器。</li></ul><p>所有这些数据每天多次输入预报模型，用来确定它们的起点。</p><p class=\"tip\">在 App 中这三样都能看到：<span class=\"ui\">今天</span>中最近气象站的实测值，<span class=\"ui\">天气地图</span>中<span class=\"ui\">云</span>图层的卫星图像，以及其<span class=\"ui\">降水</span>图层的雷达。</p>"
+        },
+        {
+          "id": "como-funciona-un-modelo-de-prevision",
+          "q": "天气预报模型是怎样工作的？",
+          "a": "<p>它是一个根据物理定律计算大气将如何变化的程序。它从当前的天气状况出发，一步一步向未来推进。</p><ol><li><strong>把大气分成格子：</strong>一张覆盖全球或某个区域的网格，在高度上有几十层。每个格子里只有一个温度、湿度、气压和风的数值。区域模型的格子边长一两公里，全球模型则十多公里。</li><li><strong>给它一个起点：</strong>收集过去几小时由气象站、探空气球、飞机、船只、浮标和卫星测得的数百万条数据，据此估算每个格子的状态。这叫作分析。</li><li><strong>计算未来：</strong>用描述空气如何运动、如何升温降温、水如何蒸发和凝结的方程，算出每个格子几分钟后的状态，然后不断重复，直到几天之后。这需要超级计算机，而且每天要用新数据重新运行好几次。</li><li><strong>近似处理小尺度的东西：</strong>比一个格子还小的东西，比如一朵云或一场雷暴，无法直接计算，要用公式来估算。</li></ol><p>大气是混沌的：起点上一个极小的误差会随着天数增长。所以，还会对模型做许多次带有微小改动的运行（这就是集合预报）：如果所有版本都一致，预报就可靠；如果它们分散开，预报就不确定。</p><p class=\"tip\">在地图上可以看到这些格子：从<span class=\"ui\">今天</span>打开地图，选择<span class=\"ui\">气温</span>图层。它以 ICON 模型约 25 km 的方块显示，所以山脉看起来比周围的山谷更冷。</p>"
+        },
+        {
+          "id": "limite-de-la-prevision-caos-y-conjuntos",
+          "q": "为什么超过几天就无法准确预报天气？",
+          "a": "<p>因为大气是一个混沌系统：今天状态中极其微小的差异，几天后会导致截然不同的天气。而我们永远无法完全准确地知道它的状态：测量点之间有空白，每台仪器也都有小误差。</p><ul><li>这是气象学家爱德华·洛伦茨在 20 世纪 60 年代发现的：他把一个数据在小数点后第三位四舍五入后重复计算，结果预报完全变了样。<strong>蝴蝶效应</strong>的概念就由此而来：一个微小的变化可能不断放大，最终改变一切。</li><li>这些小误差会随着天数增长。所以头几天的预报相当可靠，一周以后预报只能作为参考，超过两周左右，每一天的细节就不可能预报了。</li><li>并不是所有东西都同样可预报：一个大型低压能提前几天看到，但夏天的一场雷暴究竟落在哪里，提前几小时都很难知道。</li></ul><p>为了衡量这种不确定性，人们做<strong>集合预报</strong>：同一个模型运行许多次（欧洲中期天气预报中心是 51 次），每次的起点略有不同。如果几乎所有结果都一样，预报就是可靠的；如果它们分散开，预报就值得怀疑。</p><p class=\"tip\">在<span class=\"ui\">预报</span> › <span class=\"ui\">未来几天</span>中，轻点某一天，再轻点<span class=\"ui\">这一天的预报如何变化</span>：日子越远，预报变动得越厉害。</p>"
         }
       ]
     },
@@ -1089,6 +1710,26 @@
           "id": "cada-cuanto-se-actualizan-los-widgets",
           "q": "小组件多久更新一次？它们的数据从哪里来？",
           "a": "<p>小组件使用与 App 相同的数据，这些数据由 App 保存在手机上，过期的部分则由小组件自己请求。它们大约每 15 到 30 分钟自动刷新一次，但确切的时间由系统决定。</p><ul><li>刷新时，预报如果已有 15 分钟或更久会重新请求，空气质量和花粉则在超过一小时后重新请求。</li><li class=\"only-ios\">在 iPhone 上，每个小组件请求每 15 分钟刷新一次，气象站实测值超过 9 分钟就重新请求。每次它都会预先准备好四幅画面，每 15 分钟一幅，这样即使 iOS 迟迟不再唤醒它，“现在”的那条线也会继续前进。</li><li class=\"only-android\">在 Android 上，小组件每 30 分钟刷新一次，如果你开启了任何提醒或事件，则每 15 分钟。气象站实测值超过 4 分钟就重新请求。</li><li>打开 App 或在“今天”中向下滑动时，小组件会立即用新数据更新。</li><li>使用 1940 年以来数据的小组件（全年与常年对比、历史上的今天和气候条纹）不会下载任何东西：它们使用手机上已有的数据序列。</li><li class=\"only-ios\">设置为其他地点的小组件会自己请求预报和最近气象站的实测值；常年值要等 App 已有该地点的数据后才会显示。</li><li class=\"only-android\">设置为其他地点的小组件会自己请求预报和空气质量，如果常年值已下载就会使用；当前气温来自预报，不使用气象站的数据。</li></ul><ol class=\"steps\"><li>小组件发出的每次调用都和 App 的调用一起显示在<span class=\"ui\">齿轮</span> › <span class=\"ui\">API 用量</span> › <span class=\"ui\">调用日志</span>中。</li></ol><p class=\"tip\"><span class=\"only-ios\">在低电量模式下，iOS 唤醒小组件的次数会少得多。</span><span class=\"only-android\">如果 Android 限制了 App 的电池使用，小组件会延迟更新。</span>没有网络时，它们会继续显示最近一次下载的内容。</p>"
+        },
+        {
+          "id": "por-que-pide-permiso-de-ubicacion",
+          "q": "App 为什么要定位权限？如果我不给会怎样？",
+          "a": "<p>只是为了用<span class=\"ui\">当前位置</span>这个地点告诉你所在之处的天气。如果你不给，App 照样可以使用你手动添加的地点。</p><ul><li class=\"only-ios\"><strong>什么时候请求：</strong>第一次需要查找你的位置、且选中的是<span class=\"ui\">当前位置</span>时（如果你还没有任何地点，就是第一次打开 App 时）。它请求“使用App期间”的权限，理由是“用于显示你所在位置的天气。”。</li><li class=\"only-android\"><strong>什么时候请求：</strong>第一次，在欢迎页和引导之后，如果选中的是<span class=\"ui\">当前位置</span>。它只请求一次；之后只有在你轻点<span class=\"ui\">使用我的位置</span>时才会再请求。它同时请求大致位置和精确位置，但有大致位置就够了。</li><li><strong>什么时候使用：</strong>只在 App 打开时：打开 App 时，如果所选地点是<span class=\"ui\">当前位置</span>；在<span class=\"ui\">设置</span>中轻点这一行时；以及与你的当前位置作对比时。它查找一次，一拿到就停止。它不在后台请求位置：小组件和提醒使用 App 最后找到的位置。</li><li><strong>如果你不给：</strong><span class=\"ui\">当前位置</span>无法使用；如果你没有其他地点，<span class=\"ui\">今天</span>会显示<span class=\"ui\">选择地点</span>。请在<span class=\"ui\">齿轮</span> › <span class=\"ui\">添加地点</span>中添加你的地点：预报、历史、提醒和小组件用它也一样能用。</li><li class=\"only-ios\">这时，用来在天空中寻找天体的<span class=\"ui\">指南针</span>会使用磁北而不是地理北，并在下方注明。</li><li class=\"only-android\">如果你完全拒绝了，<span class=\"ui\">今天</span>会显示<span class=\"ui\">没有使用你位置的权限</span>和一个按钮<span class=\"ui\">打开应用设置</span>，用来授予权限；回来后，App 会自动查找你的位置。</li></ul><ol class=\"steps\"><li class=\"only-ios\">要随时授予或收回权限，请在 iPhone 的“设置”中前往“隐私与安全性”›“定位服务”›“Weather Then &amp; Next”。</li><li class=\"only-android\">要随时授予或收回权限，请前往 Android 的“设置”›“应用”›“Weather Then &amp; Next”›“权限”›“位置信息”。</li><li>回到 App，轻点<span class=\"ui\">齿轮</span>，在<span class=\"ui\">地点</span>中轻点<span class=\"ui\">当前位置</span>，让它重新查找你的位置。</li></ol><p class=\"tip\">坐标会发送给谁、手机上保存了什么，请看关于 App 是否保存或发送你的位置的问题。</p>"
+        },
+        {
+          "id": "que-es-el-registro-de-llamadas",
+          "q": "“设置”中的“调用日志”是什么？有什么用？",
+          "a": "<p>它是 App 及其小组件向数据服务发出的所有请求的列表：什么时间、向哪个服务、请求了什么，以及是否成功。它可以让你看到 App 下载了什么，以及在某些内容加载不出来时是哪个服务出了问题。</p><ol class=\"steps\"><li>轻点<span class=\"ui\">齿轮</span>，往下滑到<span class=\"ui\">API 用量</span>，轻点<span class=\"ui\">调用日志</span>。它会打开今天的记录。</li><li>每一行包括时间、服务、请求的内容（<span class=\"ui\">预报</span>、<span class=\"ui\">空气质量</span>、<span class=\"ui\">雷达图像</span>、<span class=\"ui\">官方预警</span>……）及详细信息（如坐标或气象站），右侧是<span class=\"ui\">OK</span>或<span class=\"ui\">ERROR</span>（如果服务有回应，还会附上错误代码）。</li><li>相同的调用如果接连出现，彼此间隔不到 2 分钟，会合并成一行并注明次数：“×3”。</li><li>顶部的<span class=\"ui\">调用</span>给出总数。你可以在<span class=\"ui\">API</span>中只看某一个服务，用<span class=\"ui\">从</span>和<span class=\"ui\">到</span>只看某几个小时，用<span class=\"ui\">查看更多…</span>查看其他日子。</li><li>底部的<span class=\"ui\">删除日志…</span>可删除两个日期之间的记录。</li></ol><p>日志只保存在手机上，不包含你的密钥，也不包含服务返回的数据。默认保存 30 天：可以在<span class=\"ui\">调用日志</span>正下方的<span class=\"ui\">删除早于以下时间的日志</span>中修改，从<span class=\"ui\">0 天（不保存）</span>到 365 天。更早的记录会在打开 App 时<span class=\"only-android\">或修改该选项时</span>自动删除。</p><p class=\"tip\">日志中的调用与<span class=\"ui\">API 用量</span>中的请求不是一回事：如果一次调用请求的数据超过 10 项或时间超过 2 周，Open-Meteo 会把它算作好几次请求。</p>"
+        },
+        {
+          "id": "cuanta-bateria-gasta-la-app",
+          "q": "App 耗电多吗？",
+          "a": "<p>很少。它不在后台使用定位，也没有自己的服务器来唤醒它：几乎所有耗电都发生在你打开它的时候，不打开时只是偶尔在系统允许时做一些简短的检查。</p><ul><li><strong>定位：</strong>只在 App 打开且选中<span class=\"ui\">当前位置</span>时使用。它查找一次，一拿到就停止；如果找不到，<span class=\"only-ios\">15</span><span class=\"only-android\">20</span> 秒后停止。</li><li><strong>App 打开时：</strong>每 5 分钟更新已过期的内容；预报只有几 KB。最耗电的是天气地图，因为每块图像都是一次下载；还有<span class=\"ui\">指南针</span>，它使用手机的传感器，但只在打开时使用。</li><li><strong>离线时没有下载耗电：</strong>太阳、月亮、行星和统计数据都在手机上计算。</li><li class=\"only-ios\"><strong>App 关闭时：</strong>如果有小组件，它们大约每 15 分钟刷新一次。此外，App 会请 iOS 最早在上一次之后 4 小时唤醒它一下。开启低电量模式时，iOS 这样做的次数会少得多。</li><li class=\"only-android\"><strong>App 关闭时：</strong>每 4 小时保存一次当天的预报副本。只有当你打开了某个提醒、事件或纪念日时，才会另外每 15 分钟检查一次。这一切都只在联网时进行。小组件每 30 分钟刷新一次，打开了提醒或事件时则每 15 分钟一次。</li></ul><ol class=\"steps\"><li class=\"only-ios\">要查看它耗了多少电，请前往 iPhone 的“设置”›“电池”：App 列表会给出每个 App 的百分比。</li><li class=\"only-android\">要查看它耗了多少电，请前往“设置”›“应用”›“Weather Then &amp; Next”›“应用的电池使用情况”。</li><li>要知道系统最近一次唤醒 App 是什么时候，轻点<span class=\"ui\">齿轮</span>和<span class=\"ui\">已存数据</span>：底部写着<span class=\"ui\">上次后台下载</span>。</li></ol><p class=\"tip\">想更省电，可以关闭不用的提醒，移除不看的小组件<span class=\"only-android\">（没有任何提醒或事件时，只剩每 4 小时一次的检查）</span>。在系统中限制 App 的电池使用也能省电，但会推迟提醒。</p>"
+        },
+        {
+          "id": "idiomas-y-unidades-de-la-app",
+          "q": "App 有哪些语言？它如何选择语言和单位？",
+          "a": "<p>它有八种语言：西班牙语、英语、法语、德语、葡萄牙语、意大利语、荷兰语和简体中文。一开始，它采用手机的语言，并根据手机的地区选择单位；之后你可以分别修改每一项。</p><ul><li><strong>语言：</strong>依次查看手机的首选语言，选用第一个它支持的；如果一个都不支持，就用英语。中文只适用于简体：如果是繁体，就跳到列表中的下一种语言。</li><li><strong>日期和数字：</strong>跟随 App 的语言，采用某个国家的格式：西班牙语用西班牙的，英语用英国的，法语用法国的，德语用德国的，葡萄牙语用葡萄牙的，意大利语用意大利的，荷兰语用荷兰的，中文用中国的。</li><li><strong>单位：</strong>不取决于语言，而取决于手机的地区。在美国（以及利比里亚和缅甸），使用 °F、mph、英寸和 inHg；在英国，使用 °C、mph、mm 和 hPa；其他地方使用 °C、km/h、mm 和 hPa。</li><li>数据始终以 °C、km/h、mm 和 hPa 保存，只在显示时换算：更改单位不会重新下载任何东西。</li></ul><ol class=\"steps\"><li>要更改语言，轻点<span class=\"ui\">齿轮</span>，在<span class=\"ui\">语言</span>中选择一种：文字、日期、数字、帮助、手册和小组件都会随之改变。</li><li>要更改单位，往下滑到<span class=\"ui\">单位</span>，逐项选择：<span class=\"ui\">温度</span>、<span class=\"ui\">风速</span>、<span class=\"ui\">降水量</span>和<span class=\"ui\">气压</span>。</li></ol><p class=\"tip\">你当前位置的名称也会用所选语言书写。各服务发布的内容，比如某些官方预警的文字，只有在服务提供你的语言版本时才会以你的语言显示。</p>"
         }
       ]
     }

@@ -582,14 +582,14 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 
   // Las dos partes: nombre, subtítulo y «También en» (para las preguntas de la otra parte que coinciden con la búsqueda)
   const PARTS = {
-    es: { hacer: ["Cómo hacer", "Guías paso a paso para resolver cada caso con la app: qué pestaña, qué sección y qué gráfica."], funciona: ["Cómo funciona", "Cómo funciona la app y de dónde saca los datos: qué miden las estaciones, qué da el modelo y qué significa cada dato."], also: "También en" },
-    en: { hacer: ["How to", "Step-by-step guides to solve each case with the app: which tab, which section and which chart."], funciona: ["How it works", "How the app works and where it gets its data: what stations measure, what the model gives and what each figure means."], also: "Also in" },
-    fr: { hacer: ["Comment faire", "Des guides pas à pas pour résoudre chaque cas avec l'app : quel onglet, quelle section et quel graphique."], funciona: ["Comment ça marche", "Comment fonctionne l'app et d'où viennent ses données : ce que mesurent les stations, ce que donne le modèle et ce que veut dire chaque donnée."], also: "Aussi dans" },
-    de: { hacer: ["So geht's", "Schritt-für-Schritt-Anleitungen für jeden Fall in der App: welcher Tab, welcher Bereich und welches Diagramm."], funciona: ["So funktioniert's", "Wie die App funktioniert und woher ihre Daten kommen: was Stationen messen, was das Modell liefert und was jeder Wert bedeutet."], also: "Auch unter" },
-    pt: { hacer: ["Como fazer", "Guias passo a passo para resolver cada caso com a app: que separador, que secção e que gráfico."], funciona: ["Como funciona", "Como funciona a app e de onde vêm os dados: o que medem as estações, o que dá o modelo e o que significa cada dado."], also: "Também em" },
-    it: { hacer: ["Come fare", "Guide passo dopo passo per risolvere ogni caso con l'app: quale scheda, quale sezione e quale grafico."], funciona: ["Come funziona", "Come funziona l'app e da dove prende i dati: cosa misurano le stazioni, cosa dà il modello e cosa significa ogni dato."], also: "Anche in" },
-    nl: { hacer: ["Hoe doe ik het", "Stap-voor-stap-uitleg voor elke situatie in de app: welk tabblad, welk onderdeel en welke grafiek."], funciona: ["Hoe het werkt", "Hoe de app werkt en waar de gegevens vandaan komen: wat stations meten, wat het model geeft en wat elk gegeven betekent."], also: "Ook in" },
-    "zh-Hans": { hacer: ["如何操作", "一步步教你用应用解决各种情况：哪个标签页、哪个板块、哪张图表。"], funciona: ["工作原理", "应用如何运作、数据从哪里来：气象站测量什么、模型提供什么、每个数据是什么意思。"], also: "另见" },
+    es: { hacer: ["Cómo hacer", "Guías paso a paso para resolver cada caso con la app: qué pestaña, qué sección y qué gráfica."], funciona: ["Cómo funciona", "Cómo funciona la app y de dónde saca los datos: qué miden las estaciones, qué da el modelo, qué significa cada dato y cómo funciona el tiempo."], also: "También en" },
+    en: { hacer: ["How to", "Step-by-step guides to solve each case with the app: which tab, which section and which chart."], funciona: ["How it works", "How the app works and where it gets its data: what stations measure, what the model gives, what each figure means and how the weather works."], also: "Also in" },
+    fr: { hacer: ["Comment faire", "Des guides pas à pas pour résoudre chaque cas avec l'app : quel onglet, quelle section et quel graphique."], funciona: ["Comment ça marche", "Comment fonctionne l'app et d'où viennent ses données : ce que mesurent les stations, ce que donne le modèle, ce que veut dire chaque donnée et comment fonctionne la météo."], also: "Aussi dans" },
+    de: { hacer: ["So geht's", "Schritt-für-Schritt-Anleitungen für jeden Fall in der App: welcher Tab, welcher Bereich und welches Diagramm."], funciona: ["So funktioniert's", "Wie die App funktioniert und woher ihre Daten kommen: was Stationen messen, was das Modell liefert, was jeder Wert bedeutet und wie das Wetter funktioniert."], also: "Auch unter" },
+    pt: { hacer: ["Como fazer", "Guias passo a passo para resolver cada caso com a app: que separador, que secção e que gráfico."], funciona: ["Como funciona", "Como funciona a app e de onde vêm os dados: o que medem as estações, o que dá o modelo, o que significa cada dado e como funciona o tempo."], also: "Também em" },
+    it: { hacer: ["Come fare", "Guide passo dopo passo per risolvere ogni caso con l'app: quale scheda, quale sezione e quale grafico."], funciona: ["Come funziona", "Come funziona l'app e da dove prende i dati: cosa misurano le stazioni, cosa dà il modello, cosa significa ogni dato e come funziona il tempo."], also: "Anche in" },
+    nl: { hacer: ["Hoe doe ik het", "Stap-voor-stap-uitleg voor elke situatie in de app: welk tabblad, welk onderdeel en welke grafiek."], funciona: ["Hoe het werkt", "Hoe de app werkt en waar de gegevens vandaan komen: wat stations meten, wat het model geeft, wat elk gegeven betekent en hoe het weer werkt."], also: "Ook in" },
+    "zh-Hans": { hacer: ["如何操作", "一步步教你用应用解决各种情况：哪个标签页、哪个板块、哪张图表。"], funciona: ["工作原理", "应用如何运作、数据从哪里来：气象站测量什么、模型提供什么、每个数据是什么意思，以及天气是如何形成的。"], also: "另见" },
   };
 
   // Botón de compartir: [botón, copiar enlace, enlace copiado, enviar por correo, abrir en el navegador, más opciones]
@@ -622,6 +622,8 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
+    chat: '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.5-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/>',
+    drop: '<path d="M12 3s-6 6.6-6 11a6 6 0 0 0 12 0c0-4.4-6-11-6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>',
     question: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/>',
   };
   const CHEVRON = '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
