@@ -296,6 +296,13 @@ main { max-width: 800px; margin: 0 auto; padding: 8px 20px 24px; }
 .a-inner a:hover { text-decoration: underline; }
 .a-inner ul, .a-inner ol { padding-left: 1.3em; }
 .a-inner img { max-width: 100%; border-radius: 14px; }
+.a-inner .to-top { margin: 14px 0 0; text-align: right; }
+.a-inner .to-top button {
+  border: 0; background: none; padding: 6px 2px; cursor: pointer;
+  font: inherit; font-size: 14px; font-weight: 500; color: var(--accent);
+}
+.a-inner .to-top button::before { content: "↑ "; }
+.a-inner .to-top button:hover { text-decoration: underline; }
 .a-inner .tip {
   background: var(--accent-soft);
   border-radius: 12px;
@@ -459,14 +466,14 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 
   // Textos de la página (las preguntas van en data/)
   const UI = {
-    es: { title: "Preguntas frecuentes", subtitle: "Cómo encontrar y hacer cada cosa en la app, paso a paso: qué pestaña, qué sección y qué gráfica.", search: "Busca una pregunta", all: "Todas", results: n => n === 1 ? "1 pregunta" : `${n} preguntas`, empty: "No hay preguntas que coincidan. Prueba con otras palabras.", foot: "¿No encuentras lo que buscas? Mira el manual de usuario completo en la ayuda de la app.", error: "No se han podido cargar las preguntas. Comprueba la conexión e inténtalo de nuevo.", clear: "Borrar", offline: "Sin conexión: estas son las preguntas guardadas la última vez y pueden no estar al día." },
-    en: { title: "Frequently asked questions", subtitle: "How to find and do everything in the app, step by step: which tab, which section and which chart.", search: "Search for a question", all: "All", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "No questions match. Try other words.", foot: "Can't find what you're looking for? See the full user manual in the app's help.", error: "The questions couldn't be loaded. Check your connection and try again.", clear: "Clear", offline: "Offline: these are the questions saved last time and may not be up to date." },
-    fr: { title: "Questions fréquentes", subtitle: "Comment trouver et faire chaque chose dans l'app, pas à pas : quel onglet, quelle section et quel graphique.", search: "Rechercher une question", all: "Toutes", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "Aucune question ne correspond. Essayez d'autres mots.", foot: "Vous ne trouvez pas ? Consultez le manuel d'utilisation complet dans l'aide de l'app.", error: "Impossible de charger les questions. Vérifiez la connexion et réessayez.", clear: "Effacer", offline: "Hors connexion : ce sont les questions enregistrées la dernière fois, elles peuvent ne pas être à jour." },
-    de: { title: "Häufige Fragen", subtitle: "Wie du alles in der App findest und machst, Schritt für Schritt: welcher Tab, welcher Bereich und welches Diagramm.", search: "Frage suchen", all: "Alle", results: n => n === 1 ? "1 Frage" : `${n} Fragen`, empty: "Keine passenden Fragen. Versuche andere Wörter.", foot: "Nicht gefunden, was du suchst? Sieh dir das vollständige Benutzerhandbuch in der Hilfe der App an.", error: "Die Fragen konnten nicht geladen werden. Prüfe die Verbindung und versuche es erneut.", clear: "Löschen", offline: "Offline: Das sind die zuletzt gespeicherten Fragen, sie sind eventuell nicht aktuell." },
-    pt: { title: "Perguntas frequentes", subtitle: "Como encontrar e fazer cada coisa na app, passo a passo: que separador, que secção e que gráfico.", search: "Procura uma pergunta", all: "Todas", results: n => n === 1 ? "1 pergunta" : `${n} perguntas`, empty: "Não há perguntas que coincidam. Experimenta outras palavras.", foot: "Não encontras o que procuras? Vê o manual do utilizador completo na ajuda da app.", error: "Não foi possível carregar as perguntas. Verifica a ligação e tenta de novo.", clear: "Apagar", offline: "Sem ligação: estas são as perguntas guardadas da última vez e podem não estar atualizadas." },
-    it: { title: "Domande frequenti", subtitle: "Come trovare e fare ogni cosa nell'app, passo dopo passo: quale scheda, quale sezione e quale grafico.", search: "Cerca una domanda", all: "Tutte", results: n => n === 1 ? "1 domanda" : `${n} domande`, empty: "Nessuna domanda corrisponde. Prova con altre parole.", foot: "Non trovi quello che cerchi? Guarda il manuale d'uso completo nell'aiuto dell'app.", error: "Impossibile caricare le domande. Controlla la connessione e riprova.", clear: "Cancella", offline: "Offline: sono le domande salvate l'ultima volta e potrebbero non essere aggiornate." },
-    nl: { title: "Veelgestelde vragen", subtitle: "Hoe je alles in de app vindt en doet, stap voor stap: welk tabblad, welk onderdeel en welke grafiek.", search: "Zoek een vraag", all: "Alle", results: n => n === 1 ? "1 vraag" : `${n} vragen`, empty: "Geen vragen gevonden. Probeer andere woorden.", foot: "Niet gevonden wat je zoekt? Bekijk de volledige handleiding in de hulp van de app.", error: "De vragen konden niet worden geladen. Controleer de verbinding en probeer het opnieuw.", clear: "Wissen", offline: "Offline: dit zijn de vragen die de vorige keer zijn bewaard; ze zijn misschien niet actueel." },
-    "zh-Hans": { title: "常见问题", subtitle: "一步步教你在应用中找到并完成各项操作：哪个标签页、哪个板块、哪张图表。", search: "搜索问题", all: "全部", results: n => `${n} 个问题`, empty: "没有匹配的问题。试试其他词语。", foot: "没找到想要的内容？请查看应用帮助中的完整用户手册。", error: "无法加载问题。请检查网络连接后重试。", clear: "清除", offline: "无网络连接：这是上次保存的问题，可能不是最新内容。" },
+    es: { title: "Preguntas frecuentes", subtitle: "Cómo encontrar y hacer cada cosa en la app, paso a paso: qué pestaña, qué sección y qué gráfica.", search: "Busca una pregunta", all: "Todas", results: n => n === 1 ? "1 pregunta" : `${n} preguntas`, empty: "No hay preguntas que coincidan. Prueba con otras palabras.", foot: "¿No encuentras lo que buscas? Mira el manual de usuario completo en la ayuda de la app.", error: "No se han podido cargar las preguntas. Comprueba la conexión e inténtalo de nuevo.", clear: "Borrar", offline: "Sin conexión: estas son las preguntas guardadas la última vez y pueden no estar al día.", top: "Volver arriba" },
+    en: { title: "Frequently asked questions", subtitle: "How to find and do everything in the app, step by step: which tab, which section and which chart.", search: "Search for a question", all: "All", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "No questions match. Try other words.", foot: "Can't find what you're looking for? See the full user manual in the app's help.", error: "The questions couldn't be loaded. Check your connection and try again.", clear: "Clear", offline: "Offline: these are the questions saved last time and may not be up to date.", top: "Back to top" },
+    fr: { title: "Questions fréquentes", subtitle: "Comment trouver et faire chaque chose dans l'app, pas à pas : quel onglet, quelle section et quel graphique.", search: "Rechercher une question", all: "Toutes", results: n => n === 1 ? "1 question" : `${n} questions`, empty: "Aucune question ne correspond. Essayez d'autres mots.", foot: "Vous ne trouvez pas ? Consultez le manuel d'utilisation complet dans l'aide de l'app.", error: "Impossible de charger les questions. Vérifiez la connexion et réessayez.", clear: "Effacer", offline: "Hors connexion : ce sont les questions enregistrées la dernière fois, elles peuvent ne pas être à jour.", top: "Retour en haut" },
+    de: { title: "Häufige Fragen", subtitle: "Wie du alles in der App findest und machst, Schritt für Schritt: welcher Tab, welcher Bereich und welches Diagramm.", search: "Frage suchen", all: "Alle", results: n => n === 1 ? "1 Frage" : `${n} Fragen`, empty: "Keine passenden Fragen. Versuche andere Wörter.", foot: "Nicht gefunden, was du suchst? Sieh dir das vollständige Benutzerhandbuch in der Hilfe der App an.", error: "Die Fragen konnten nicht geladen werden. Prüfe die Verbindung und versuche es erneut.", clear: "Löschen", offline: "Offline: Das sind die zuletzt gespeicherten Fragen, sie sind eventuell nicht aktuell.", top: "Nach oben" },
+    pt: { title: "Perguntas frequentes", subtitle: "Como encontrar e fazer cada coisa na app, passo a passo: que separador, que secção e que gráfico.", search: "Procura uma pergunta", all: "Todas", results: n => n === 1 ? "1 pergunta" : `${n} perguntas`, empty: "Não há perguntas que coincidam. Experimenta outras palavras.", foot: "Não encontras o que procuras? Vê o manual do utilizador completo na ajuda da app.", error: "Não foi possível carregar as perguntas. Verifica a ligação e tenta de novo.", clear: "Apagar", offline: "Sem ligação: estas são as perguntas guardadas da última vez e podem não estar atualizadas.", top: "Voltar ao início" },
+    it: { title: "Domande frequenti", subtitle: "Come trovare e fare ogni cosa nell'app, passo dopo passo: quale scheda, quale sezione e quale grafico.", search: "Cerca una domanda", all: "Tutte", results: n => n === 1 ? "1 domanda" : `${n} domande`, empty: "Nessuna domanda corrisponde. Prova con altre parole.", foot: "Non trovi quello che cerchi? Guarda il manuale d'uso completo nell'aiuto dell'app.", error: "Impossibile caricare le domande. Controlla la connessione e riprova.", clear: "Cancella", offline: "Offline: sono le domande salvate l'ultima volta e potrebbero non essere aggiornate.", top: "Torna su" },
+    nl: { title: "Veelgestelde vragen", subtitle: "Hoe je alles in de app vindt en doet, stap voor stap: welk tabblad, welk onderdeel en welke grafiek.", search: "Zoek een vraag", all: "Alle", results: n => n === 1 ? "1 vraag" : `${n} vragen`, empty: "Geen vragen gevonden. Probeer andere woorden.", foot: "Niet gevonden wat je zoekt? Bekijk de volledige handleiding in de hulp van de app.", error: "De vragen konden niet worden geladen. Controleer de verbinding en probeer het opnieuw.", clear: "Wissen", offline: "Offline: dit zijn de vragen die de vorige keer zijn bewaard; ze zijn misschien niet actueel.", top: "Terug naar boven" },
+    "zh-Hans": { title: "常见问题", subtitle: "一步步教你在应用中找到并完成各项操作：哪个标签页、哪个板块、哪张图表。", search: "搜索问题", all: "全部", results: n => `${n} 个问题`, empty: "没有匹配的问题。试试其他词语。", foot: "没找到想要的内容？请查看应用帮助中的完整用户手册。", error: "无法加载问题。请检查网络连接后重试。", clear: "清除", offline: "无网络连接：这是上次保存的问题，可能不是最新内容。", top: "返回顶部" },
   };
 
   // Iconos de las categorías (el JSON dice cuál usa cada una)
@@ -486,6 +493,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     wind: '<path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
     question: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/>',
   };
   const CHEVRON = '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
@@ -697,7 +705,12 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     el.innerHTML =
       `<h3 style="margin:0"><button class="q" type="button" aria-expanded="false" aria-controls="${answerId}">` +
       `<span class="q-text">${q.platform && !app ? badge(q.platform) : ""}${highlight(escapeHtml(q.q), words)}</span><span class="chev">${CHEVRON}</span></button></h3>` +
-      `<div class="a" id="${answerId}" role="region"><div class="a-inner">${highlight(forPlatform(q.a), words)}</div></div>`;
+      `<div class="a" id="${answerId}" role="region"><div class="a-inner">${highlight(forPlatform(q.a), words)}` +
+      `<p class="to-top"><button type="button">${UI[lang].top}</button></p></div></div>`;
+    // Cerrada, la respuesta no recibe el foco ni la leen los lectores de pantalla
+    el.querySelector(".a").inert = true;
+    // Al final de cada respuesta: volver al principio de la página
+    el.querySelector(".to-top button").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
     el.querySelector("button").addEventListener("click", () => {
       const open = !el.classList.contains("open");
       if (open) closeOthers(el);
@@ -712,6 +725,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     const a = el.querySelector(".a");
     el.classList.toggle("open", open);
     el.querySelector("button").setAttribute("aria-expanded", String(open));
+    a.inert = !open;
     if (!animate) { a.style.height = open ? "auto" : "0"; return; }
     const full = a.scrollHeight;
     if (open) {
