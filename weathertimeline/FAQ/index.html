@@ -201,38 +201,39 @@ h1 {
 
 /* ---------- Categorías ---------- */
 
+/* Todos los temas a la vista, arriba: una cuadrícula (dos columnas en el móvil, más en pantallas anchas) */
 .chips {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 5;
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
   gap: 8px;
-  overflow-x: auto;
-  scrollbar-width: none;
   max-width: 800px;
   margin: -26px auto 0;
   padding: 10px 20px;
-  background: transparent;
 }
-.chips::-webkit-scrollbar { display: none; }
-.chips.stuck { background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
 .chip {
-  flex: none;
-  display: inline-flex; align-items: center; gap: 6px;
+  display: flex; align-items: center; gap: 8px;
+  text-align: left; line-height: 1.25;
   border: 0;
   background: var(--card);
   color: var(--text);
   font: inherit; font-size: 15px; font-weight: 500;
-  padding: 9px 15px;
-  border-radius: 999px;
+  padding: 9px 12px;
+  min-height: 44px;
+  border-radius: 14px;
   box-shadow: var(--shadow);
   cursor: pointer;
   transition: background 0.2s, color 0.2s, transform 0.15s;
 }
-.chip svg { width: 16px; height: 16px; color: var(--accent); }
+.chip svg { flex: none; width: 17px; height: 17px; color: var(--accent); }
 .chip:active { transform: scale(0.96); }
 .chip[aria-pressed="true"] { background: var(--accent); color: #fff; }
 .chip[aria-pressed="true"] svg { color: #fff; }
+@media (max-width: 480px) {
+  .chips { grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px 16px; }
+  .chip { font-size: 13.5px; padding: 8px 10px; gap: 7px; }
+}
 
 /* ---------- Lista ---------- */
 
@@ -484,6 +485,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     wind: '<path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     question: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/>',
   };
   const CHEVRON = '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
@@ -754,9 +756,6 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
   search.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 120); });
   $("clear").addEventListener("click", () => { search.value = ""; render(); search.focus(); });
   window.addEventListener("hashchange", openFromHash);
-  // Fondo de la barra de categorías cuando queda pegada arriba
-  const onScroll = () => chips.classList.toggle("stuck", chips.getBoundingClientRect().top <= 0.5 && window.scrollY > 40);
-  window.addEventListener("scroll", onScroll, { passive: true });
 
   load();
 })();
