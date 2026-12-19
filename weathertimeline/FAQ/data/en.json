@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "datos",
+      "title": "Data and sources",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "de-donde-salen-los-datos",
+          "q": "Where does the data come from?",
+          "a": "<p>Example question: the final answer will go here.</p><p>Answers can include <strong>bold</strong>, links, lists and notes:</p><ul><li>A list item.</li><li>Another item.</li></ul><p class=\"tip\">This is a highlighted note.</p>"
+        },
+        {
+          "id": "desde-cuando-hay-datos",
+          "q": "Since when is there data on past weather?",
+          "a": "<p>Example question: the final answer will go here.</p>"
+        }
+      ]
+    },
+    {
+      "id": "prevision",
+      "title": "Forecast",
+      "icon": "cloud",
+      "questions": [
+        {
+          "id": "por-que-cambia-la-prevision",
+          "q": "Why does the forecast change from one day to the next?",
+          "a": "<p>Example question: the final answer will go here.</p>"
+        }
+      ]
+    },
+    {
+      "id": "avisos",
+      "title": "Alerts",
+      "icon": "bell",
+      "questions": [
+        {
+          "id": "que-avisos-salen-arriba",
+          "q": "Which alerts appear at the top of Today?",
+          "a": "<p>Example question: the final answer will go here.</p>"
+        }
+      ]
+    }
+  ]
+}

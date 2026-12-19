@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "datos",
+      "title": "Dados e fontes",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "de-donde-salen-los-datos",
+          "q": "De onde vêm os dados?",
+          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p><p>As respostas podem ter <strong>negrito</strong>, ligações, listas e notas:</p><ul><li>Um ponto de uma lista.</li><li>Outro ponto.</li></ul><p class=\"tip\">Isto é uma nota em destaque.</p>"
+        },
+        {
+          "id": "desde-cuando-hay-datos",
+          "q": "Desde quando há dados do tempo passado?",
+          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p>"
+        }
+      ]
+    },
+    {
+      "id": "prevision",
+      "title": "Previsão",
+      "icon": "cloud",
+      "questions": [
+        {
+          "id": "por-que-cambia-la-prevision",
+          "q": "Porque muda a previsão de um dia para o outro?",
+          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p>"
+        }
+      ]
+    },
+    {
+      "id": "avisos",
+      "title": "Avisos",
+      "icon": "bell",
+      "questions": [
+        {
+          "id": "que-avisos-salen-arriba",
+          "q": "Que avisos aparecem em cima em Hoje?",
+          "a": "<p>Pergunta de exemplo: aqui ficará a resposta definitiva.</p>"
+        }
+      ]
+    }
+  ]
+}

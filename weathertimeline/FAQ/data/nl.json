@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "datos",
+      "title": "Gegevens en bronnen",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "de-donde-salen-los-datos",
+          "q": "Waar komen de gegevens vandaan?",
+          "a": "<p>Voorbeeldvraag: hier komt het definitieve antwoord.</p><p>Antwoorden kunnen <strong>vet</strong>, links, lijsten en opmerkingen bevatten:</p><ul><li>Een punt van een lijst.</li><li>Nog een punt.</li></ul><p class=\"tip\">Dit is een uitgelichte opmerking.</p>"
+        },
+        {
+          "id": "desde-cuando-hay-datos",
+          "q": "Sinds wanneer zijn er gegevens over het weer van vroeger?",
+          "a": "<p>Voorbeeldvraag: hier komt het definitieve antwoord.</p>"
+        }
+      ]
+    },
+    {
+      "id": "prevision",
+      "title": "Verwachting",
+      "icon": "cloud",
+      "questions": [
+        {
+          "id": "por-que-cambia-la-prevision",
+          "q": "Waarom verandert de verwachting van dag tot dag?",
+          "a": "<p>Voorbeeldvraag: hier komt het definitieve antwoord.</p>"
+        }
+      ]
+    },
+    {
+      "id": "avisos",
+      "title": "Waarschuwingen",
+      "icon": "bell",
+      "questions": [
+        {
+          "id": "que-avisos-salen-arriba",
+          "q": "Welke waarschuwingen staan bovenaan bij Vandaag?",
+          "a": "<p>Voorbeeldvraag: hier komt het definitieve antwoord.</p>"
+        }
+      ]
+    }
+  ]
+}

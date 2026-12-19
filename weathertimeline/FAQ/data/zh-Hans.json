@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "datos",
+      "title": "数据与来源",
+      "icon": "data",
+      "questions": [
+        {
+          "id": "de-donde-salen-los-datos",
+          "q": "数据来自哪里？",
+          "a": "<p>示例问题：这里将放上正式回答。</p><p>回答可以包含<strong>粗体</strong>、链接、列表和提示：</p><ul><li>列表中的一项。</li><li>另一项。</li></ul><p class=\"tip\">这是一条醒目的提示。</p>"
+        },
+        {
+          "id": "desde-cuando-hay-datos",
+          "q": "过去的天气数据从什么时候开始？",
+          "a": "<p>示例问题：这里将放上正式回答。</p>"
+        }
+      ]
+    },
+    {
+      "id": "prevision",
+      "title": "预报",
+      "icon": "cloud",
+      "questions": [
+        {
+          "id": "por-que-cambia-la-prevision",
+          "q": "为什么预报每天都会变化？",
+          "a": "<p>示例问题：这里将放上正式回答。</p>"
+        }
+      ]
+    },
+    {
+      "id": "avisos",
+      "title": "预警",
+      "icon": "bell",
+      "questions": [
+        {
+          "id": "que-avisos-salen-arriba",
+          "q": "“今天”顶部显示哪些预警？",
+          "a": "<p>示例问题：这里将放上正式回答。</p>"
+        }
+      ]
+    }
+  ]
+}
