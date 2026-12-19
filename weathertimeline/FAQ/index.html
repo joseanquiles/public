@@ -683,8 +683,8 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     }
     $("empty").hidden = total > 0;
     status.textContent = words.length ? ui.results(total) : "";
-    // Con una búsqueda y pocas respuestas, se abren solas
-    if (words.length && total <= 3) list.querySelectorAll(".qa").forEach(el => toggle(el, true, false));
+    // Si la búsqueda deja una sola pregunta, se abre sola
+    if (words.length && total === 1) toggle(list.querySelector(".qa"), true, false);
   }
 
   function item(q, words) {
@@ -698,6 +698,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
       `<div class="a" id="${answerId}" role="region"><div class="a-inner">${highlight(forPlatform(q.a), words)}</div></div>`;
     el.querySelector("button").addEventListener("click", () => {
       const open = !el.classList.contains("open");
+      if (open) closeOthers(el);
       toggle(el, open, true);
       if (open) history.replaceState(null, "", `${location.search}#${q.id}`);
     });
@@ -720,10 +721,25 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
     }
   }
 
+  // Solo una pregunta abierta a la vez: cierra las demás. Las de encima se cierran sin animación y se
+  // compensa el desplazamiento, para que la pregunta tocada no se mueva de donde estaba en la pantalla
+  function closeOthers(el) {
+    const before = el.getBoundingClientRect().top;
+    let above = false;
+    list.querySelectorAll(".qa.open").forEach(other => {
+      if (other === el) return;
+      const isAbove = other.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING;
+      toggle(other, false, !isAbove);
+      if (isAbove) above = true;
+    });
+    if (above) window.scrollBy(0, el.getBoundingClientRect().top - before);
+  }
+
   function openFromHash() {
     const id = decodeURIComponent(location.hash.slice(1));
     const el = id && document.getElementById(id);
     if (el && el.classList.contains("qa")) {
+      closeOthers(el);
       toggle(el, true, false);
       setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
     }
