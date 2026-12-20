@@ -1249,6 +1249,11 @@
           "id": "ensenar-una-pregunta-frecuente",
           "q": "怎么把这里的某个常见问题发给别人看？",
           "a": "<p>常见问题页面右上角有 <span class=\"ui\">分享</span> 按钮：可以复制链接、通过邮件发送，或交给其他 App。如果当前打开了某个问题，链接会直接打开这个问题，即使对方没有安装 App 也可以。</p><ol class=\"steps\"><li>打开常见问题：在 App 中，点 ? › 常见问题；或在手机或电脑的浏览器中打开 https://joseanquiles.github.io/public/weathertimeline/FAQ/</li><li>在顶部选择部分：<span class=\"ui\">如何操作</span>（每种情况的分步指南）或 <span class=\"ui\">工作原理</span>（数据从哪里来、代表什么）。</li><li>找到问题：在顶部搜索框输入几个词，或点一个主题只看它的问题。如果要找的内容也在另一部分，会出现一个按钮带你过去。</li><li>点问题将其打开。</li><li>点 <span class=\"ui\">分享</span>，选择 <span class=\"ui\">复制链接</span>、<span class=\"ui\">通过邮件发送</span> 或 <span class=\"ui\">更多选项…</span>（通过消息或其他 App 发送）。在 App 内还有 <span class=\"ui\">在浏览器中打开</span>。</li></ol><p class=\"tip\">没有打开任何问题时，分享的是整个页面。页面会以打开者浏览器的语言显示，顶部有切换语言的选择器。要让它以中文显示，请在 # 之前加上 ?lang=zh-Hans：…/FAQ/?lang=zh-Hans#va-a-helar-esta-noche。在网页上，iPhone 和 Android 不同的步骤会带有各自的标记。</p>"
+        },
+        {
+          "id": "abrir-preguntas-frecuentes-en-el-navegador",
+          "q": "可以在浏览器中打开常见问题吗？",
+          "a": "<p>可以。在 App 内常见问题页面顶部的栏中，有“<span class=\"ui\">在浏览器中打开</span>”按钮：它会在设备的浏览器中打开同样的问题，使用 App 的语言；如果你打开了某个问题，就直接打开这个问题。</p><ul><li class=\"only-ios\">在 iPhone 和 iPad 上，是右上角的指南针按钮。</li><li class=\"only-android\">在 Android 上，是右上角带箭头的窗口按钮。</li></ul><p>在浏览器中，你可以把页面加入书签或添加到主屏幕，在页面中搜索文字或翻译页面。问题和 App 中的完全一样。</p><p class=\"tip\">你也可以在任何浏览器（手机或电脑）中输入网址：https://joseanquiles.github.io/public/weathertimeline/FAQ/</p>"
         }
       ]
     },
