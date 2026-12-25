@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica de Palabras</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fábrica de Palabras">
+<meta property="og:description" content="¿Puedes superarme? · Can you beat me? · Peux-tu me battre ?">
+<meta property="og:image" content="https://joseanquiles.github.io/public/fabricadepalabras/reto/icono.jpg">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<link rel="icon" href="icono.jpg">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; min-height: 100dvh; padding: 24px 16px;
+    display: flex; align-items: center; justify-content: center;
+    background: #101a2e linear-gradient(160deg, #1d3157, #0b1220) fixed;
+    color: #fff; font: 18px/1.45 system-ui, -apple-system, Roboto, sans-serif; text-align: center;
+  }
+  main { width: 100%; max-width: 420px; }
+  img { width: 112px; height: 112px; border-radius: 25px; }
+  h1 { margin: 16px 0 4px; font-size: 28px; line-height: 1.2; }
+  p { margin: 8px 0; }
+  .marca { color: #ffd60a; font-size: 22px; font-weight: 700; }
+  a.boton {
+    display: block; margin: 12px 0; padding: 14px 18px; border-radius: 14px;
+    font-weight: 700; text-decoration: none;
+  }
+  .jugar { background: #ff8c1a; color: #1a0d00; font-size: 22px; }
+  .tienda { border: 2px solid rgba(255, 255, 255, .55); color: #fff; }
+  a.boton:focus-visible { outline: 3px solid #ffd60a; outline-offset: 3px; }
+  section { margin-top: 28px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, .2); }
+  .nota { color: rgba(255, 255, 255, .8); font-size: 16px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icono.jpg" alt="">
+  <h1 id="titulo">Te han retado en Fábrica de Palabras</h1>
+  <p id="marca" class="marca" hidden></p>
+  <p id="explicacion">Un juego de palabras: siete letras y a formar todas las que puedas.</p>
+  <a id="jugar" class="boton jugar" hidden>Jugar el reto</a>
+  <section>
+    <p id="descarga">¿No tienes la app? Descárgala y vuelve a tocar el enlace.</p>
+    <a id="apple" class="boton tienda" href="https://apps.apple.com/app/id1668645006">App Store (iPhone y iPad)</a>
+    <a id="google" class="boton tienda" href="https://play.google.com/store/apps/details?id=com.joseanquiles.fabrica.de.palabras" hidden>Google Play (Android)</a>
+    <p id="pronto" class="nota">Para Android, muy pronto en Google Play.</p>
+    <p id="version" class="nota">Si ya la tienes y no se abre, actualízala: hace falta la versión 27 o posterior.</p>
+  </section>
+</main>
+<script>
+(function () {
+  "use strict";
+  // Poner true cuando Google apruebe la app: hasta entonces su página de Google Play no existe.
+  var EN_GOOGLE_PLAY = false;
+
+  var TEXTOS = {
+    es: {
+      titulo: "Te han retado en Fábrica de Palabras", marca: "Puntos que tienes que superar: ",
+      explicacion: "Un juego de palabras: siete letras y a formar todas las que puedas.",
+      jugar: "Jugar el reto", descarga: "¿No tienes la app? Descárgala y vuelve a tocar el enlace.",
+      apple: "App Store (iPhone y iPad)", google: "Google Play (Android)",
+      pronto: "Para Android, muy pronto en Google Play.",
+      version: "Si ya la tienes y no se abre, actualízala: hace falta la versión 27 o posterior.",
+      malo: "Este enlace no está completo. Pide que te lo envíen otra vez."
+    },
+    en: {
+      titulo: "You’ve been challenged in Fábrica de Palabras", marca: "Points to beat: ",
+      explicacion: "A word game: seven letters, and as many words as you can make.",
+      jugar: "Play the challenge", descarga: "Don’t have the app? Download it and tap the link again.",
+      apple: "App Store (iPhone and iPad)", google: "Google Play (Android)",
+      pronto: "For Android, coming soon to Google Play.",
+      version: "If you have it and it won’t open, update it: you need version 27 or later.",
+      malo: "This link is incomplete. Ask for it to be sent again."
+    },
+    fr: {
+      titulo: "On te défie à Fábrica de Palabras", marca: "Points à battre : ",
+      explicacion: "Un jeu de mots : sept lettres, et autant de mots que possible.",
+      jugar: "Jouer le défi", descarga: "Tu n’as pas l’appli ? Télécharge-la, puis touche à nouveau le lien.",
+      apple: "App Store (iPhone et iPad)", google: "Google Play (Android)",
+      pronto: "Pour Android, bientôt sur Google Play.",
+      version: "Si tu l’as déjà et qu’elle ne s’ouvre pas, mets-la à jour : il faut la version 27 ou plus récente.",
+      malo: "Ce lien est incomplet. Demande qu’on te l’envoie à nouveau."
+    }
+  };
+
+  function el(id) { return document.getElementById(id); }
+
+  var idioma = (navigator.language || "es").slice(0, 2).toLowerCase();
+  var textos = TEXTOS[idioma] || TEXTOS.en;
+  document.documentElement.lang = TEXTOS[idioma] ? idioma : "en";
+  ["titulo", "explicacion", "jugar", "descarga", "apple", "google", "pronto", "version"].forEach(function (id) {
+    el(id).textContent = textos[id];
+  });
+
+  var datos = new URLSearchParams(location.search);
+  var i = datos.get("i"), l = datos.get("l"), p = datos.get("p");
+  if (/^(es|en|fr)$/.test(i) && /^[A-Z]{7}$/.test(l) && /^\d{1,6}$/.test(p)) {
+    // Las letras no se enseñan: verlas antes de empezar daría ventaja.
+    el("marca").textContent = textos.marca + Number(p);
+    el("marca").hidden = false;
+    el("jugar").href = "fabricadepalabras://reto?i=" + i + "&l=" + l + "&p=" + p;
+    el("jugar").hidden = false;
+  } else {
+    el("explicacion").textContent = textos.malo;
+  }
+
+  // En el móvil solo sale su tienda; en un ordenador, las dos.
+  var android = /Android/i.test(navigator.userAgent);
+  var apple = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  el("apple").hidden = android;
+  el("google").hidden = apple || !EN_GOOGLE_PLAY;
+  el("pronto").hidden = apple || EN_GOOGLE_PLAY;
+})();
+</script>
+</body>
+</html>
